@@ -1,0 +1,74 @@
+{
+  "channel": "https://t.me/aicreators_page",
+  "channel_title": "AI CREATORS | SEGMENT",
+  "timezone": "Asia/Tashkent",
+  "slot_hours": [
+    2,
+    6,
+    10,
+    14,
+    18,
+    22
+  ],
+  "last_scheduled_slot": "2026-12-10T22:00:00+05:00",
+  "topics_done": [
+    "Claude Fable 5.2 va Mythos 5.2 chiqishi (9-noyabr)",
+    "Claude'dan yaxshi javob olishning 5 qoidasi (prompt formulasi)",
+    "Claude + FFmpeg: 4 ta buyruq",
+    "Claude Sheets, Whiteboards, Data, Meetings (10-noyabr)",
+    "Qaysi Claude modelini tanlash (Haiku/Sonnet/Opus/Fable 5.5/5.2)",
+    "Claude Motion animatsion video",
+    "Claude Skills nima va montaj skill'lari",
+    "Dekabr yangiliklari: Apple Watch ilovasi, yangi yon panel/Library, AWS on-prem",
+    "1 soatlik videodan 10 ta Shorts (AI montaj zanjiri)",
+    "Kreatorlar uchun 5 ta tayyor prompt",
+    "ElevenLabs'ni Claude'ga ulash (connector, custom URL, Claude Code)",
+    "ElevenLabs bepul 10 000 kredit va cheklovlari",
+    "Claude limitini tejash: 8 usul",
+    "Claude Slides bilan professional taqdimot",
+    "Startapni Claude bilan 8 bosqichda qurish",
+    "SMM bot: Claude Code Channels + Telegram",
+    "Administrator bot (aiogram) Claude yordamida",
+    "Reels ssenariy formulasi (ilmoq-muammo-yechim-chaqiriq)",
+    "Claude'ga 6 ta xato prompt",
+    "Anthropic kriptoanaliz taqiqi (8-dekabr, Usage Policy)",
+    "Claude Projects qo'llanmasi",
+    "Anthropic wellbeing tadqiqoti (2 192 foydalanuvchi, 2-dekabr)",
+    "Mijozlarga javob: 5 ta sotuv shabloni"
+  ],
+  "history": [
+    {
+      "published_or_scheduled": "2026-12-07T13:50+05:00",
+      "posts": [
+        "01_fable-5-2 (kanalga joylangan)"
+      ]
+    },
+    {
+      "scheduled_from": "2026-12-07T18:00+05:00",
+      "to": "2026-12-08T18:00+05:00",
+      "posts": [
+        "11_elevenlabs-ulash",
+        "12_elevenlabs-bepul-10000",
+        "13_claude-limit-tejash",
+        "14_professional-taqdimot",
+        "15_startap-bosqichlari",
+        "16_smm-bot",
+        "17_admin-bot"
+      ]
+    },
+    {
+      "scheduled_from": "2026-12-10T02:00+05:00",
+      "to": "2026-12-10T22:00+05:00",
+      "method": "telegram_web_hidden",
+      "posts": [
+        "21_reels-ssenariy",
+        "22_xato-promptlar",
+        "23_kriptoanaliz-taqiqi",
+        "24_claude-projects",
+        "25_ongli-foydalanish",
+        "26_mijoz-javoblari"
+      ]
+    }
+  ],
+  "note": "Rasmlar: github.com/Umarkhujaev/ai-creators-assets (posts/<slug>). Rejalashtirish: Telegram Web (Claude ichki brauzeri), computer use EMAS. Gap: 8-dek 22:00 – 9-dek 22:00 oralig'ida post chiqmagan."
+}
