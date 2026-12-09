@@ -3,14 +3,12 @@
   "channel_title": "AI CREATORS | SEGMENT",
   "timezone": "Asia/Tashkent",
   "slot_hours": [
-    2,
-    6,
-    10,
-    14,
-    18,
-    22
+    8,
+    12,
+    16,
+    20
   ],
-  "last_scheduled_slot": "2026-12-10T22:00:00+05:00",
+  "last_scheduled_slot": "2026-12-11T12:00:00+05:00",
   "topics_done": [
     "Claude Fable 5.2 va Mythos 5.2 chiqishi (9-noyabr)",
     "Claude'dan yaxshi javob olishning 5 qoidasi (prompt formulasi)",
@@ -68,7 +66,11 @@
         "25_ongli-foydalanish",
         "26_mijoz-javoblari"
       ]
+    },
+    {
+      "change": "2026-12-09: tungi slotlar bekor qilindi; 21_reels -> 11-dek 08:00, 22_xato-promptlar -> 11-dek 12:00. Yangi jadval 08/12/16/20."
     }
   ],
-  "note": "Rasmlar: github.com/Umarkhujaev/ai-creators-assets (posts/<slug>). Rejalashtirish: Telegram Web (Claude ichki brauzeri), computer use EMAS. Gap: 8-dek 22:00 – 9-dek 22:00 oralig'ida post chiqmagan."
+  "note": "Rasmlar: github.com/Umarkhujaev/ai-creators-assets (posts/<slug>). Rejalashtirish: Telegram Web (Claude ichki brauzeri), computer use EMAS. Gap: 8-dek 22:00 – 9-dek 22:00 oralig'ida post chiqmagan.",
+  "quiet_hours": "23:00-07:00 — post qo'yilmaydi"
 }

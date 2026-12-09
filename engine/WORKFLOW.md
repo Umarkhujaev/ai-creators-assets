@@ -2,7 +2,7 @@
 
 Kanal: **AI CREATORS | SEGMENT** — https://t.me/aicreators_page (Telegram Desktop'da "Kanallar" papkasida).
 Til: o'zbekcha (lotin). Auditoriya: AI bilan ishlaydigan kreatorlar, SMMchilar, startapchilar, o'quvchilar.
-Jadval: har 4 soatda bitta post — 02:00, 06:00, 10:00, 14:00, 18:00, 22:00 (Asia/Tashkent). Har ishga tushishda 6 ta post (24 soat).
+Jadval: har 4 soatda bitta post — **08:00, 12:00, 16:00, 20:00** (Asia/Tashkent). **23:00 dan 07:00 gacha hech qachon post qo'ymang** (foydalanuvchi talabi). Kuniga 4 ta post; har ishga tushishda keyingi 4 ta slot.
 
 Bu papkadagi fayllar:
 - `kit.py` — dizayn tizimi + `render(posts, outdir)` + `contact_sheet(outdir, png)`. 1080×1350 PNG.
@@ -13,7 +13,7 @@ Bu papkadagi fayllar:
 ## 1. Qaysi vaqtlarni to'ldirish (kanal sarlavhasi: "AI CREATORS | SEGMENT")
 
 1. `state.json` dan `last_scheduled_slot` ni o'qing.
-2. Keyingi 6 ta slot: `last_scheduled_slot` dan keyingi 02/06/10/14/18/22 lar. Agar u o'tmishda bo'lsa (yoki 1 soatdan kam qolgan bo'lsa), hozirgi vaqtdan kamida 1 soat keyingi birinchi slotdan boshlang.
+2. Keyingi 4 ta slot: `last_scheduled_slot` dan keyingi 08/12/16/20 lar. Agar u o'tmishda bo'lsa (yoki 1 soatdan kam qolgan bo'lsa), hozirgi vaqtdan kamida 1 soat keyingi birinchi slotdan boshlang.
 3. Agar `last_scheduled_slot` hozirdan **30 soatdan ko'proq** oldinda bo'lsa — yangi partiya yaratmang (yangiliklar eskirmasin). Faqat qisqa hisobot bering.
 
 ## 2. Tadqiqot va tahlil (eng muhim qism)
@@ -21,7 +21,7 @@ Bu papkadagi fayllar:
 - WebSearch bilan oxirgi 1–3 kunlik Claude/Anthropic yangiliklarini qidiring (bir nechta so'rov: "Anthropic Claude news", "Claude new feature", "Claude Code update", releasebot.io/updates/anthropic, support.claude.com release notes, anthropic.com/news). Rasmiy manbalarni afzal ko'ring.
 - Har bir faktni (sana, narx, tarif, qadamlar, menyu yo'li) kamida bitta ishonchli manbada tekshiring. Tekshirib bo'lmagan narsani yozmang.
 - `topics_done` dagi mavzularni takrorlamang (yangi burchak bo'lsa — mumkin).
-- 6 ta postning aralashmasi: **2 ta yangilik** (eng muhim/foydali yangilanishlar, kreatorga nima beradi — tahlil bilan), **4 ta foydali** (qo'llanma, workflow, prompt to'plami, integratsiya, montaj, bot, biznes/startap, xatolar va ularni tuzatish, taqqoslash). Agar muhim yangilik ko'p bo'lsa, 3 taga oshirish mumkin.
+- 4 ta postning aralashmasi: **1–2 ta yangilik** (eng muhim/foydali yangilanishlar, kreatorga nima beradi — tahlil bilan), **2–3 ta foydali** (qo'llanma, workflow, prompt to'plami, integratsiya, montaj, bot, biznes/startap, xatolar va ularni tuzatish, taqqoslash). 
 - Har post: aniq va'da beruvchi sarlavha, amaliy qadamlar, tayyor prompt yoki buyruq, "nega muhim" tahlili.
 
 ## 3. Karusel yaratish
@@ -53,8 +53,9 @@ Foydalanuvchi talabi: ekraniga, sichqoncha/klaviaturasiga va Telegram Desktop il
    c. `await __setTime('December 2026', kun, 'HH', '00')` → `confirm` matni aynan `SEND ON DEC <kun> AT HH:00` bo'lishi kerak. Oy nomi inglizcha, yil bilan (masalan `January 2027`).
    d. `await __confirm('SEND ON DEC <kun> AT HH:00')`, so'ng 2–3 soniya kuting.
 4. Oxirida 30 soniya kuting (yuklash tugashi uchun), sahifani yangi `r` bilan qayta yuklang, `.btn-scheduled` ni bosib, har bir rejalashtirilgan albomning rasm soni (`.album-item`), vaqti va caption boshini tekshiring. Kamchilik bo'lsa: kontekst menyu → Select → albom doirasini bosib butun albomni tanlang → o'chiring → qayta rejalashtiring.
-5. Bubble/menu bilan ishlashda: yashirin panelda taymerlar sekinlashadi — har doim `__waitFor` bilan kuting; `offsetParent` ga tayanmang (menyular `position:fixed`). Albomdagi bitta rasmni "Delete" qilmang — u faqat o'sha rasmni o'chiradi.
-6. Ish oxirida `resize_window(preset="desktop")` (agar o'lcham o'zgartirilgan bo'lsa). Foydalanuvchining shaxsiy chatlarini o'qimang.
+5. Menyu bandlari matni oldida ikonka belgisi bor — `textContent.includes('Reschedule')` kabi tekshiring, `=== ` emas. Rejalashtirilgan postni boshqa vaqtga ko'chirish: Scheduled ko'rinishida caption elementiga `contextmenu` → `Reschedule` (butun albom ko'chadi) → `__setTime` → tasdiq.
+6. Bubble/menu bilan ishlashda: yashirin panelda taymerlar sekinlashadi — har doim `__waitFor` bilan kuting; `offsetParent` ga tayanmang (menyular `position:fixed`). Albomdagi bitta rasmni "Delete" qilmang — u faqat o'sha rasmni o'chiradi.
+7. Ish oxirida `resize_window(preset="desktop")` (agar o'lcham o'zgartirilgan bo'lsa). Foydalanuvchining shaxsiy chatlarini o'qimang.
 
 ## 6. Yakun
 
