@@ -49,7 +49,8 @@ Foydalanuvchi talabi: ekraniga, sichqoncha/klaviaturasiga va Telegram Desktop il
 2. `javascript_tool` bilan `wk_helpers.js` dagi butun kodni sahifaga o'rnating (u `window.__prep, __open, __setTime, __confirm, __back, __title, __waitFor` ni yaratadi). Sahifa qayta yuklansa — qayta o'rnating.
 3. Har post uchun (bitta chaqiruv 45 soniyadan oshmasin, shuning uchun bo'lib bajaring):
    a. `__back()` (Scheduled ko'rinishdan chiqish) → `__prep(slug, N)` → keyingi chaqiruvda `await __waitFor(()=>__files||__perr, 40000)` — `__files.length===N` ekanini tekshiring.
-   b. `await __open(caption)` → `{head:"Send N Photos"}`. Caption — JSON-escaped JS string (\n bilan).
+   b. `await __open(caption)` → `{head:"Send N Photos"}`. Caption — JSON-escaped JS string (\n bilan). Agar `no media popup` xatosi chiqsa (yashirin panelda popup 15 s+ ochiladi): `await __paste()` → `"Send N Photos"`, so'ng `await __cap(caption)`.
+   - Scheduled ro'yxati dangasa yuklanadi: tekshirishda ro'yxatni tepaga aylantiring (`scrollTop=0`) va 5 s kuting, aks holda bugungi postlar ko'rinmasligi mumkin.
    c. `await __setTime('December 2026', kun, 'HH', '00')` → `confirm` matni aynan `SEND ON DEC <kun> AT HH:00` bo'lishi kerak. Oy nomi inglizcha, yil bilan (masalan `January 2027`).
    d. `await __confirm('SEND ON DEC <kun> AT HH:00')`, so'ng 2–3 soniya kuting.
 4. Oxirida 30 soniya kuting (yuklash tugashi uchun), sahifani yangi `r` bilan qayta yuklang, `.btn-scheduled` ni bosib, har bir rejalashtirilgan albomning rasm soni (`.album-item`), vaqti va caption boshini tekshiring. Kamchilik bo'lsa: kontekst menyu → Select → albom doirasini bosib butun albomni tanlang → o'chiring → qayta rejalashtiring.

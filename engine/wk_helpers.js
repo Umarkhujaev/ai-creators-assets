@@ -45,3 +45,29 @@ window.__confirm=async(expect)=>{
 };
 window.__back=async()=>{const c=document.querySelector('.chat.active'); if(!c.querySelector('.top')?.innerText.includes('Scheduled')) return 'normal'; c.querySelector('.btn-icon.sidebar-close-button').click(); const ok=await window.__waitFor(()=>!document.querySelector('.chat.active .top')?.innerText.includes('Scheduled')&&window.__title()==='AI CREATORS | SEGMENT',10000); return ok?'back':'fail';};
 'helpers ok';
+// 2026-12-10: yashirin panelda media popup sekin ochiladi (15 s+). __open o'rniga ikki bosqich:
+// 1) await __paste()  -> "Send N Photos" (40 s gacha kutadi)   2) await __cap(caption) -> schedule popup ochiladi
+window.__paste=async()=>{
+  if(window.__title()!=='AI CREATORS | SEGMENT') throw new Error('wrong chat');
+  if(document.querySelector('.chat.active .top')?.innerText.includes('Scheduled')) throw new Error('in scheduled view');
+  const dt=new DataTransfer(); window.__files.forEach(f=>dt.items.add(f));
+  const input=document.querySelector('.chat.active .chat-input .input-message-input[contenteditable="true"]');
+  input.focus(); input.dispatchEvent(new ClipboardEvent('paste',{clipboardData:dt,bubbles:true,cancelable:true}));
+  const pop=await window.__waitFor(()=>document.querySelector('.popup-new-media.active'),40000);
+  return pop? pop.querySelector('.popup-title')?.innerText : 'pending';
+};
+window.__cap=async(caption)=>{
+  const pop=document.querySelector('.popup-new-media.active'); if(!pop) throw new Error('no active popup');
+  const ed=pop.querySelector('[contenteditable="true"]'); ed.focus();
+  const d2=new DataTransfer(); d2.setData('text/plain', caption);
+  ed.dispatchEvent(new ClipboardEvent('paste',{clipboardData:d2,bubbles:true,cancelable:true}));
+  await window.__sleep(800);
+  const btn=pop.querySelector('.simple-message-input-confirm'); const r=btn.getBoundingClientRect();
+  btn.dispatchEvent(new MouseEvent('contextmenu',{bubbles:true,cancelable:true,clientX:r.x+r.width/2,clientY:r.y+r.height/2,button:2}));
+  const item=await window.__waitFor(()=>[...document.querySelectorAll('.btn-menu.active .btn-menu-item')].find(e=>e.innerText.includes('Schedule Message')),30000);
+  if(!item) throw new Error('no schedule menu'); item.click();
+  const sp=await window.__waitFor(()=>document.querySelector('.popup-schedule.active'),30000);
+  if(!sp) throw new Error('no schedule popup');
+  return {head: pop.querySelector('.popup-title')?.innerText, capLen: ed.innerText.length};
+};
+'helpers ok';
