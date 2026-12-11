@@ -8,7 +8,7 @@
     16,
     20
   ],
-  "last_scheduled_slot": "2026-12-12T12:00:00+05:00",
+  "last_scheduled_slot": "2026-12-13T12:00:00+05:00",
   "topics_done": [
     "Claude Fable 5.2 va Mythos 5.2 chiqishi (9-noyabr)",
     "Claude'dan yaxshi javob olishning 5 qoidasi (prompt formulasi)",
@@ -36,7 +36,11 @@
     "Claude Explore sahifasi (artefaktlar galereyasi, 9-dekabr)",
     "30 kunlik kontent-reja: 5 ta prompt",
     "Claude Design ko'chishi: claude.ai/design 14-dekabrda yopiladi",
-    "Bitta videodan YouTube paketi (sarlavha, tavsif, taymkod, Shorts)"
+    "Bitta videodan YouTube paketi (sarlavha, tavsif, taymkod, Shorts)",
+    "Claude Duet tadqiqot rejimidan chiqdi (10-dekabr)",
+    "Excel formulalari: 5 ta prompt",
+    "Claude Fable 5.2 mitti sayyora nomzodi (TESS TNO-2, 9-dekabr)",
+    "Startap g'oyasini landing sahifa bilan 1 kunda sinash"
   ],
   "history": [
     {
@@ -85,6 +89,19 @@
         "34_youtube-paket"
       ],
       "verified": "Scheduled ro'yxatida 4 ta albom, har biri 8 rasm, vaqtlar to'g'ri (2026-12-10 10:03)",
+      "note": "Kompyuter papkasi (Downloads) bu ishga ulanmagan edi — state faqat GitHub engine/ ga saqlandi."
+    },
+    {
+      "scheduled_from": "2026-12-12T16:00+05:00",
+      "to": "2026-12-13T12:00+05:00",
+      "method": "telegram_web_hidden",
+      "posts": [
+        "41_claude-duet",
+        "42_excel-promptlar",
+        "43_mitti-sayyora",
+        "44_landing-sinov"
+      ],
+      "verified": "Qayta yuklangandan keyin Scheduled ro'yxatida 4 ta albom: 9/9/8/9 rasm, vaqtlar 12-dek 16:00, 20:00; 13-dek 08:00, 12:00, captionlar to'g'ri (2026-12-11 12:00 Toshkent)",
       "note": "Kompyuter papkasi (Downloads) bu ishga ulanmagan edi — state faqat GitHub engine/ ga saqlandi."
     }
   ],
