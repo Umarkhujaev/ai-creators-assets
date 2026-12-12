@@ -1,4 +1,4 @@
-# AI CREATORS SMM — holat (11-dekabr 2026, 12:00 Toshkent)
+# AI CREATORS SMM — holat (12-dekabr 2026, ~10:30 Toshkent)
 
 ## Vazifa
 "AI CREATORS | SEGMENT" (https://t.me/aicreators_page) kanaliga Claude/Anthropic yangiliklari va foydali qo'llanmalar bo'yicha karusel postlar (rasm + caption). Kuniga 4 marta: 08:00, 12:00, 16:00, 20:00 (Asia/Tashkent). 23:00–07:00 post yo'q. Hammasi jim: ekran, sichqoncha, Telegram Desktop'ga tegmaslik, foydalanuvchiga bildirishnoma yubormaslik. Rejali vazifa har 6 soatda ishga tushadi (trigger_id: trig_01UwduMcFPzEu6i7wLLDha2Q).
@@ -15,12 +15,14 @@
 - Kompyuterdagi `C:\Users\Owner\Downloads\AI_CREATORS_engine\` — rejali vazifaga ulanmagan, shuning uchun state faqat GitHub'da.
 
 ## Hozirgi holat
-- `last_scheduled_slot`: **2026-12-13T12:00+05:00**
+- `last_scheduled_slot`: **2026-12-14T12:00+05:00**
 - Rejalashtirilgan (Scheduled ro'yxatida tekshirilgan):
   - 11-dek 12:00 — 22_xato-promptlar (5 rasm, hozir chiqdi), 16:00 — 31_claude-explore, 20:00 — 32_kontent-reja-30kun
   - 12-dek 08:00 — 33_design-14-dekabr, 12:00 — 34_youtube-paket, 16:00 — 41_claude-duet (9), 20:00 — 42_excel-promptlar (9)
-  - 13-dek 08:00 — 43_mitti-sayyora (8), 12:00 — 44_landing-sinov (9)
-- Keyingi bo'sh slot: **13-dek 16:00**. Keyingi slug raqami: **51_...**
+  - 13-dek 08:00 — 43_mitti-sayyora (8), 12:00 — 44_landing-sinov (9), 16:00 — 51_xavf-hisoboti (8), 20:00 — 52_dispatch-yopildi (8)
+  - 14-dek 08:00 — 53_til-organish (10), 12:00 — 54_tijoriy-taklif (9)
+- Keyingi bo'sh slot: **14-dek 16:00**. Keyingi slug raqami: **61_...** (namuna: batch6.py, captions6.py)
+- Ogohlantirish: oxirgi albom serverga sekin yetib borishi mumkin. Qayta yuklab ko'rinmasa — darhol qayta rejalashtirmang, 2–3 daqiqa kutib yana tekshiring (12-dek dublikat bo'lgan, o'chirildi).
 
 ## Usul (ishlaydi)
 1. WebSearch: claude.com/changelog, releasebot.io/updates/anthropic/claude, anthropic.com/news — faktlarni tekshirish.
@@ -31,6 +33,8 @@
 
 ## Mavzu g'oyalari (hali qilinmagan)
 - Claude Tag Slack'da (8-dek, Team/Enterprise), QuickBooks plagini (faqat AQSh), Async tools (dasturchilar uchun)
-- Qo'llanmalar: Claude bilan til o'rganish, matn tahriri promptlari, Telegram bot + to'lov, Reels subtitr, CV/rezyume, mijoz uchun taklif (KP) yozish
-- 14-dekabr: claude.ai/design yopilishi — eslatma posti mumkin
+- Qo'llanmalar: matn tahriri promptlari, Telegram bot + to'lov, Reels subtitr, CV/rezyume
+- Claude Code dekabr: /plugin install <git>, skill'larni fonda ishga tushirish, bulutli rejali vazifalar (cron)
+- Artifact taklifini boshqa email bilan qabul qilish (10-dek); Status sahifasi yangilandi (11-dek)
+- 14-dekabr design eslatmasi 52 caption'ida berildi
 - 17-dekabr: Claude Duet vebinari (11:00 PT)

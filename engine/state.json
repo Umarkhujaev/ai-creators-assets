@@ -1,110 +1,127 @@
 {
-  "channel": "https://t.me/aicreators_page",
-  "channel_title": "AI CREATORS | SEGMENT",
-  "timezone": "Asia/Tashkent",
-  "slot_hours": [
-    8,
-    12,
-    16,
-    20
-  ],
-  "last_scheduled_slot": "2026-12-13T12:00:00+05:00",
-  "topics_done": [
-    "Claude Fable 5.2 va Mythos 5.2 chiqishi (9-noyabr)",
-    "Claude'dan yaxshi javob olishning 5 qoidasi (prompt formulasi)",
-    "Claude + FFmpeg: 4 ta buyruq",
-    "Claude Sheets, Whiteboards, Data, Meetings (10-noyabr)",
-    "Qaysi Claude modelini tanlash (Haiku/Sonnet/Opus/Fable 5.5/5.2)",
-    "Claude Motion animatsion video",
-    "Claude Skills nima va montaj skill'lari",
-    "Dekabr yangiliklari: Apple Watch ilovasi, yangi yon panel/Library, AWS on-prem",
-    "1 soatlik videodan 10 ta Shorts (AI montaj zanjiri)",
-    "Kreatorlar uchun 5 ta tayyor prompt",
-    "ElevenLabs'ni Claude'ga ulash (connector, custom URL, Claude Code)",
-    "ElevenLabs bepul 10 000 kredit va cheklovlari",
-    "Claude limitini tejash: 8 usul",
-    "Claude Slides bilan professional taqdimot",
-    "Startapni Claude bilan 8 bosqichda qurish",
-    "SMM bot: Claude Code Channels + Telegram",
-    "Administrator bot (aiogram) Claude yordamida",
-    "Reels ssenariy formulasi (ilmoq-muammo-yechim-chaqiriq)",
-    "Claude'ga 6 ta xato prompt",
-    "Anthropic kriptoanaliz taqiqi (8-dekabr, Usage Policy)",
-    "Claude Projects qo'llanmasi",
-    "Anthropic wellbeing tadqiqoti (2 192 foydalanuvchi, 2-dekabr)",
-    "Mijozlarga javob: 5 ta sotuv shabloni",
-    "Claude Explore sahifasi (artefaktlar galereyasi, 9-dekabr)",
-    "30 kunlik kontent-reja: 5 ta prompt",
-    "Claude Design ko'chishi: claude.ai/design 14-dekabrda yopiladi",
-    "Bitta videodan YouTube paketi (sarlavha, tavsif, taymkod, Shorts)",
-    "Claude Duet tadqiqot rejimidan chiqdi (10-dekabr)",
-    "Excel formulalari: 5 ta prompt",
-    "Claude Fable 5.2 mitti sayyora nomzodi (TESS TNO-2, 9-dekabr)",
-    "Startap g'oyasini landing sahifa bilan 1 kunda sinash"
-  ],
-  "history": [
-    {
-      "published_or_scheduled": "2026-12-07T13:50+05:00",
-      "posts": [
-        "01_fable-5-2 (kanalga joylangan)"
-      ]
-    },
-    {
-      "scheduled_from": "2026-12-07T18:00+05:00",
-      "to": "2026-12-08T18:00+05:00",
-      "posts": [
-        "11_elevenlabs-ulash",
-        "12_elevenlabs-bepul-10000",
-        "13_claude-limit-tejash",
-        "14_professional-taqdimot",
-        "15_startap-bosqichlari",
-        "16_smm-bot",
-        "17_admin-bot"
-      ]
-    },
-    {
-      "scheduled_from": "2026-12-10T02:00+05:00",
-      "to": "2026-12-10T22:00+05:00",
-      "method": "telegram_web_hidden",
-      "posts": [
-        "21_reels-ssenariy",
-        "22_xato-promptlar",
-        "23_kriptoanaliz-taqiqi",
-        "24_claude-projects",
-        "25_ongli-foydalanish",
-        "26_mijoz-javoblari"
-      ]
-    },
-    {
-      "change": "2026-12-09: tungi slotlar bekor qilindi; 21_reels -> 11-dek 08:00, 22_xato-promptlar -> 11-dek 12:00. Yangi jadval 08/12/16/20."
-    },
-    {
-      "scheduled_from": "2026-12-11T16:00+05:00",
-      "to": "2026-12-12T12:00+05:00",
-      "method": "telegram_web_hidden",
-      "posts": [
-        "31_claude-explore",
-        "32_kontent-reja-30kun",
-        "33_design-14-dekabr",
-        "34_youtube-paket"
-      ],
-      "verified": "Scheduled ro'yxatida 4 ta albom, har biri 8 rasm, vaqtlar to'g'ri (2026-12-10 10:03)",
-      "note": "Kompyuter papkasi (Downloads) bu ishga ulanmagan edi — state faqat GitHub engine/ ga saqlandi."
-    },
-    {
-      "scheduled_from": "2026-12-12T16:00+05:00",
-      "to": "2026-12-13T12:00+05:00",
-      "method": "telegram_web_hidden",
-      "posts": [
-        "41_claude-duet",
-        "42_excel-promptlar",
-        "43_mitti-sayyora",
-        "44_landing-sinov"
-      ],
-      "verified": "Qayta yuklangandan keyin Scheduled ro'yxatida 4 ta albom: 9/9/8/9 rasm, vaqtlar 12-dek 16:00, 20:00; 13-dek 08:00, 12:00, captionlar to'g'ri (2026-12-11 12:00 Toshkent)",
-      "note": "Kompyuter papkasi (Downloads) bu ishga ulanmagan edi — state faqat GitHub engine/ ga saqlandi."
-    }
-  ],
-  "note": "Rasmlar: github.com/Umarkhujaev/ai-creators-assets (posts/<slug>). Rejalashtirish: Telegram Web (Claude ichki brauzeri), computer use EMAS. Gap: 8-dek 22:00 – 9-dek 22:00 oralig'ida post chiqmagan. 10-dek: yashirin panelda media popup 15 s dan ko'p ochilishi mumkin — __paste()/__cap() (40 s kutish) ishlating.",
-  "quiet_hours": "23:00-07:00 — post qo'yilmaydi"
+ "channel": "https://t.me/aicreators_page",
+ "channel_title": "AI CREATORS | SEGMENT",
+ "timezone": "Asia/Tashkent",
+ "slot_hours": [
+  8,
+  12,
+  16,
+  20
+ ],
+ "last_scheduled_slot": "2026-12-14T12:00:00+05:00",
+ "topics_done": [
+  "Claude Fable 5.2 va Mythos 5.2 chiqishi (9-noyabr)",
+  "Claude'dan yaxshi javob olishning 5 qoidasi (prompt formulasi)",
+  "Claude + FFmpeg: 4 ta buyruq",
+  "Claude Sheets, Whiteboards, Data, Meetings (10-noyabr)",
+  "Qaysi Claude modelini tanlash (Haiku/Sonnet/Opus/Fable 5.5/5.2)",
+  "Claude Motion animatsion video",
+  "Claude Skills nima va montaj skill'lari",
+  "Dekabr yangiliklari: Apple Watch ilovasi, yangi yon panel/Library, AWS on-prem",
+  "1 soatlik videodan 10 ta Shorts (AI montaj zanjiri)",
+  "Kreatorlar uchun 5 ta tayyor prompt",
+  "ElevenLabs'ni Claude'ga ulash (connector, custom URL, Claude Code)",
+  "ElevenLabs bepul 10 000 kredit va cheklovlari",
+  "Claude limitini tejash: 8 usul",
+  "Claude Slides bilan professional taqdimot",
+  "Startapni Claude bilan 8 bosqichda qurish",
+  "SMM bot: Claude Code Channels + Telegram",
+  "Administrator bot (aiogram) Claude yordamida",
+  "Reels ssenariy formulasi (ilmoq-muammo-yechim-chaqiriq)",
+  "Claude'ga 6 ta xato prompt",
+  "Anthropic kriptoanaliz taqiqi (8-dekabr, Usage Policy)",
+  "Claude Projects qo'llanmasi",
+  "Anthropic wellbeing tadqiqoti (2 192 foydalanuvchi, 2-dekabr)",
+  "Mijozlarga javob: 5 ta sotuv shabloni",
+  "Claude Explore sahifasi (artefaktlar galereyasi, 9-dekabr)",
+  "30 kunlik kontent-reja: 5 ta prompt",
+  "Claude Design ko'chishi: claude.ai/design 14-dekabrda yopiladi",
+  "Bitta videodan YouTube paketi (sarlavha, tavsif, taymkod, Shorts)",
+  "Claude Duet tadqiqot rejimidan chiqdi (10-dekabr)",
+  "Excel formulalari: 5 ta prompt",
+  "Claude Fable 5.2 mitti sayyora nomzodi (TESS TNO-2, 9-dekabr)",
+  "Startap g'oyasini landing sahifa bilan 1 kunda sinash",
+  "Anthropic xavf hisoboti yangilanishi (10-dek: nomuvofiqlik 'past', AI R&D 'noaniq', Model 7)",
+  "Dispatch yopildi (11-dek): ma'lumotni saqlash va muqobillar",
+  "Claude bilan ingliz tili o'rganish: 6 prompt",
+  "Tijoriy taklif (KP) Claude bilan: tuzilish + 4 prompt"
+ ],
+ "history": [
+  {
+   "published_or_scheduled": "2026-12-07T13:50+05:00",
+   "posts": [
+    "01_fable-5-2 (kanalga joylangan)"
+   ]
+  },
+  {
+   "scheduled_from": "2026-12-07T18:00+05:00",
+   "to": "2026-12-08T18:00+05:00",
+   "posts": [
+    "11_elevenlabs-ulash",
+    "12_elevenlabs-bepul-10000",
+    "13_claude-limit-tejash",
+    "14_professional-taqdimot",
+    "15_startap-bosqichlari",
+    "16_smm-bot",
+    "17_admin-bot"
+   ]
+  },
+  {
+   "scheduled_from": "2026-12-10T02:00+05:00",
+   "to": "2026-12-10T22:00+05:00",
+   "method": "telegram_web_hidden",
+   "posts": [
+    "21_reels-ssenariy",
+    "22_xato-promptlar",
+    "23_kriptoanaliz-taqiqi",
+    "24_claude-projects",
+    "25_ongli-foydalanish",
+    "26_mijoz-javoblari"
+   ]
+  },
+  {
+   "change": "2026-12-09: tungi slotlar bekor qilindi; 21_reels -> 11-dek 08:00, 22_xato-promptlar -> 11-dek 12:00. Yangi jadval 08/12/16/20."
+  },
+  {
+   "scheduled_from": "2026-12-11T16:00+05:00",
+   "to": "2026-12-12T12:00+05:00",
+   "method": "telegram_web_hidden",
+   "posts": [
+    "31_claude-explore",
+    "32_kontent-reja-30kun",
+    "33_design-14-dekabr",
+    "34_youtube-paket"
+   ],
+   "verified": "Scheduled ro'yxatida 4 ta albom, har biri 8 rasm, vaqtlar to'g'ri (2026-12-10 10:03)",
+   "note": "Kompyuter papkasi (Downloads) bu ishga ulanmagan edi — state faqat GitHub engine/ ga saqlandi."
+  },
+  {
+   "scheduled_from": "2026-12-12T16:00+05:00",
+   "to": "2026-12-13T12:00+05:00",
+   "method": "telegram_web_hidden",
+   "posts": [
+    "41_claude-duet",
+    "42_excel-promptlar",
+    "43_mitti-sayyora",
+    "44_landing-sinov"
+   ],
+   "verified": "Qayta yuklangandan keyin Scheduled ro'yxatida 4 ta albom: 9/9/8/9 rasm, vaqtlar 12-dek 16:00, 20:00; 13-dek 08:00, 12:00, captionlar to'g'ri (2026-12-11 12:00 Toshkent)",
+   "note": "Kompyuter papkasi (Downloads) bu ishga ulanmagan edi — state faqat GitHub engine/ ga saqlandi."
+  },
+  {
+   "scheduled_from": "2026-12-13T16:00+05:00",
+   "to": "2026-12-14T12:00+05:00",
+   "method": "telegram_web_hidden",
+   "posts": [
+    "51_xavf-hisoboti",
+    "52_dispatch-yopildi",
+    "53_til-organish",
+    "54_tijoriy-taklif"
+   ],
+   "verified": "Qayta yuklangandan keyin Scheduled ro'yxatida 8/8/10/9 rasm, vaqtlar 13-dek 16:00, 20:00; 14-dek 08:00, 12:00, captionlar to'g'ri (2026-12-12 ~10:30 Toshkent)",
+   "note": "54 birinchi urinishda 30 s kutib qayta yuklanganda ro'yxatda ko'rinmadi, qayta rejalashtirildi — keyin birinchisi ham paydo bo'ldi (sekin yuklash). Dublikat albom Select -> Delete bilan o'chirildi. Saboq: oxirgi postdan keyin 60-90 s kuting va Scheduled ko'rinishini qayta yuklamasdan tekshiring."
+  }
+ ],
+ "note": "Rasmlar: github.com/Umarkhujaev/ai-creators-assets (posts/<slug>). Rejalashtirish: Telegram Web (Claude ichki brauzeri), computer use EMAS. Gap: 8-dek 22:00 – 9-dek 22:00 oralig'ida post chiqmagan. 10-dek: yashirin panelda media popup 15 s dan ko'p ochilishi mumkin — __paste()/__cap() (40 s kutish) ishlating. 12-dek: oxirgi albom yuklanishi 30 s dan uzoq davom etishi mumkin — qayta rejalashtirishdan oldin 2-3 daqiqa kutib, yana tekshiring (dublikat xavfi).",
+ "quiet_hours": "23:00-07:00 — post qo'yilmaydi"
 }
