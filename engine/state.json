@@ -8,7 +8,7 @@
   16,
   20
  ],
- "last_scheduled_slot": "2026-12-14T12:00:00+05:00",
+ "last_scheduled_slot": "2026-12-15T12:00:00+05:00",
  "topics_done": [
   "Claude Fable 5.2 va Mythos 5.2 chiqishi (9-noyabr)",
   "Claude'dan yaxshi javob olishning 5 qoidasi (prompt formulasi)",
@@ -44,7 +44,11 @@
   "Anthropic xavf hisoboti yangilanishi (10-dek: nomuvofiqlik 'past', AI R&D 'noaniq', Model 7)",
   "Dispatch yopildi (11-dek): ma'lumotni saqlash va muqobillar",
   "Claude bilan ingliz tili o'rganish: 6 prompt",
-  "Tijoriy taklif (KP) Claude bilan: tuzilish + 4 prompt"
+  "Tijoriy taklif (KP) Claude bilan: tuzilish + 4 prompt",
+  "Dario Amodei TIME 2026-yil odami (10-dek) + 60 Minutes intervyusi (13-dek)",
+  "Claude bilan qaror qabul qilish: 5 prompt (pre-mortem, vaznli jadval, 10-10-10)",
+  "Rezyume/CV Claude bilan: 5 prompt",
+  "Reels subtitr: Whisper/ElevenLabs STT + Claude + FFmpeg"
  ],
  "history": [
   {
@@ -120,8 +124,22 @@
    ],
    "verified": "Qayta yuklangandan keyin Scheduled ro'yxatida 8/8/10/9 rasm, vaqtlar 13-dek 16:00, 20:00; 14-dek 08:00, 12:00, captionlar to'g'ri (2026-12-12 ~10:30 Toshkent)",
    "note": "54 birinchi urinishda 30 s kutib qayta yuklanganda ro'yxatda ko'rinmadi, qayta rejalashtirildi — keyin birinchisi ham paydo bo'ldi (sekin yuklash). Dublikat albom Select -> Delete bilan o'chirildi. Saboq: oxirgi postdan keyin 60-90 s kuting va Scheduled ko'rinishini qayta yuklamasdan tekshiring."
+  },
+  {
+   "scheduled_from": "2026-12-14T16:00+05:00",
+   "to": "2026-12-15T12:00+05:00",
+   "method": "telegram_web_hidden",
+   "posts": [
+    "61_amodei-yil-odami",
+    "62_qaror-qabul-qilish",
+    "63_rezyume-cv",
+    "64_reels-subtitr"
+   ],
+   "verified": "Qayta yuklangandan keyin Scheduled ro'yxatida 8/9/10/9 rasm, vaqtlar 14-dek 16:00, 20:00; 15-dek 08:00, 12:00, captionlar to'g'ri (2026-12-13 ~11:15 Toshkent)",
+   "note": "Birinchi qayta yuklashda 15-dek guruhi ko'rinmadi (dangasa yuklash) — qayta rejalashtirilmadi; ikkinchi qayta yuklashda (scrollTop=0 so'ng pastga) hammasi ko'rindi. Dublikat yo'q."
   }
  ],
  "note": "Rasmlar: github.com/Umarkhujaev/ai-creators-assets (posts/<slug>). Rejalashtirish: Telegram Web (Claude ichki brauzeri), computer use EMAS. Gap: 8-dek 22:00 – 9-dek 22:00 oralig'ida post chiqmagan. 10-dek: yashirin panelda media popup 15 s dan ko'p ochilishi mumkin — __paste()/__cap() (40 s kutish) ishlating. 12-dek: oxirgi albom yuklanishi 30 s dan uzoq davom etishi mumkin — qayta rejalashtirishdan oldin 2-3 daqiqa kutib, yana tekshiring (dublikat xavfi).",
- "quiet_hours": "23:00-07:00 — post qo'yilmaydi"
+ "quiet_hours": "23:00-07:00 — post qo'yilmaydi",
+ "next_slug_prefix": 71
 }
