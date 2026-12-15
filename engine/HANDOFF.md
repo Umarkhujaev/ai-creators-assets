@@ -1,4 +1,4 @@
-# AI CREATORS SMM — holat (13-dekabr 2026, ~11:15 Toshkent)
+# AI CREATORS SMM — holat (15-dekabr 2026, ~09:50 Toshkent)
 
 ## Vazifa
 "AI CREATORS | SEGMENT" (https://t.me/aicreators_page) kanaliga Claude/Anthropic yangiliklari va foydali qo'llanmalar bo'yicha karusel postlar (rasm + caption). Kuniga 4 marta: 08:00, 12:00, 16:00, 20:00 (Asia/Tashkent). 23:00–07:00 post yo'q. Hammasi jim: ekran, sichqoncha, Telegram Desktop'ga tegmaslik, foydalanuvchiga bildirishnoma yubormaslik. Rejali vazifa har 6 soatda ishga tushadi (trigger_id: trig_01UwduMcFPzEu6i7wLLDha2Q).
@@ -15,16 +15,18 @@
 - Kompyuterdagi `C:\Users\Owner\Downloads\AI_CREATORS_engine\` — rejali vazifaga ulanmagan, shuning uchun state faqat GitHub'da.
 
 ## Hozirgi holat
-- `last_scheduled_slot`: **2026-12-15T12:00+05:00**
-- Rejalashtirilgan (Scheduled ro'yxatida tekshirilgan):
-  - 11-dek 12:00 — 22_xato-promptlar (5 rasm, hozir chiqdi), 16:00 — 31_claude-explore, 20:00 — 32_kontent-reja-30kun
-  - 12-dek 08:00 — 33_design-14-dekabr, 12:00 — 34_youtube-paket, 16:00 — 41_claude-duet (9), 20:00 — 42_excel-promptlar (9)
-  - 13-dek 08:00 — 43_mitti-sayyora (8), 12:00 — 44_landing-sinov (9), 16:00 — 51_xavf-hisoboti (8), 20:00 — 52_dispatch-yopildi (8)
-  - 14-dek 08:00 — 53_til-organish (10), 12:00 — 54_tijoriy-taklif (9), 16:00 — 61_amodei-yil-odami (8), 20:00 — 62_qaror-qabul-qilish (9)
-  - 15-dek 08:00 — 63_rezyume-cv (10), 12:00 — 64_reels-subtitr (9)
-- Keyingi bo'sh slot: **15-dek 16:00**. Keyingi slug raqami: **71_...** (namuna: batch7.py, captions7.py)
-- Scheduled ro'yxati dangasa: kunlar guruhi ko'rinmasa, `scrollTop=0` → 4 s → `scrollTop=scrollHeight` → 4 s, kerak bo'lsa yana qayta yuklang (13-dek: 2-urinishda ko'rindi).
-- Ogohlantirish: oxirgi albom serverga sekin yetib borishi mumkin. Qayta yuklab ko'rinmasa — darhol qayta rejalashtirmang, 2–3 daqiqa kutib yana tekshiring (12-dek dublikat bo'lgan, o'chirildi).
+- `last_scheduled_slot`: **2026-12-16T12:00+05:00**
+- Bu partiya (8, `batch8.py`, `captions8.py`), Scheduled ro'yxatida qayta yuklab tekshirilgan:
+  - 15-dek 16:00 — 71_claude-vidjetlar (8), 20:00 — 72_claude-science-16dek (7)
+  - 16-dek 08:00 — 73_matn-tahriri (10), 12:00 — 74_stars-tolov-bot (9)
+- DIQQAT: Scheduled ro'yxatida foydalanuvchi/boshqa sessiya qo'ygan postlar ham bor (biz to'plami + ko'chirilgan eski postlar):
+  - 15-dek 12:00 Jarayon xaritasi (6), 18:00 Tijoriy taklif (9)
+  - 16-dek 06:00 SOP (5) ⚠️ tungi oraliqqa yaqin (07:00 dan oldin), 12:01 PDF, 18:00 62_qaror-qabul-qilish (9)
+  - 17-dek 12:01 PDF, 18:00 63_rezyume-cv (10); 18-dek 06:00 64_reels-subtitr (9) ⚠️
+  - Ularga TEGMANG (foydalanuvchi qarori). Keyingi partiya bilan vaqt to'qnashmasin: 16-dek 18:00 band.
+- Keyingi bo'sh slotlar: **16-dek 16:00, 20:00; 17-dek 08:00, 12:00**. Keyingi slug raqami: **81_...** (namuna: batch8.py, captions8.py)
+- Scheduled ro'yxati virtual/dangasa: to'liq ro'yxat uchun scrollTop=0 → 4 s, so'ng 500 px qadam bilan pastga aylantirib, har qadamda bubble'larni yig'ing (Map) — bir martada hammasi DOM'da bo'lmaydi.
+- Ogohlantirish: oxirgi albom serverga sekin yetib borishi mumkin. Qayta yuklab ko'rinmasa — darhol qayta rejalashtirmang, 2–3 daqiqa kutib yana tekshiring.
 
 ## Usul (ishlaydi)
 1. WebSearch: claude.com/changelog, releasebot.io/updates/anthropic/claude, anthropic.com/news — faktlarni tekshirish.
@@ -34,10 +36,9 @@
 5. state.json yangilash va push.
 
 ## Mavzu g'oyalari (hali qilinmagan)
-- 60 Minutes intervyusining to'liq mazmuni (efirdan keyin yangi iqtiboslar bo'lsa), Claude Code 2.1.345–346 (resumable workflows, Entra ID), Async tools
-- Claude Tag Slack'da (8-dek, Team/Enterprise), QuickBooks plagini (faqat AQSh), Async tools (dasturchilar uchun)
-- Qo'llanmalar: matn tahriri promptlari, Telegram bot + to'lov (Reels subtitr va CV qilindi)
-- Claude Code dekabr: /plugin install <git>, skill'larni fonda ishga tushirish, bulutli rejali vazifalar (cron)
-- Artifact taklifini boshqa email bilan qabul qilish (10-dek); Status sahifasi yangilandi (11-dek)
-- 14-dekabr design eslatmasi 52 caption'ida berildi
-- 17-dekabr: Claude Duet vebinari (11:00 PT)
+- 17-dekabr: Claude Duet vebinari (11:00 PT) — eslatma 16-dek kechgacha
+- Claude Code 2.1.345–346 (resumable workflows `p` in /workflows, /changelog, Entra ID/Workforce Identity login), VS Code build xatosini terminalni nusxalamasdan so'rash (13-dek)
+- Vidjetlar uchun 8 ta tayyor g'oya/prompt (davomi), Anthropic Russell/Nasdaq-100 ga kirishi (21-dek, ehtiyotkor — moliyaviy maslahat emas)
+- Claude Tag Slack'da (8-dek, Team/Enterprise), QuickBooks plagini (faqat AQSh)
+- Qo'llanmalar: email marketing, YouTube tavsif SEO, Claude bilan o'qish/konspekt, Notion/Gmail konnektor workflow
+- Status sahifasi yangilandi (11-dek), Compliance API loyiha o'chirish
