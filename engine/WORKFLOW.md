@@ -45,6 +45,32 @@ Bu papkadagi fayllar:
 
 Foydalanuvchi talabi: ekraniga, sichqoncha/klaviaturasiga va Telegram Desktop ilovasiga tegmaslik, bildirishnoma yubormaslik. Shuning uchun **computer use ishlatilmaydi** — faqat Claude ilovasining ichki brauzeri (`mcp__remote-devices__Claude_Browser__*`, yashirin panel). Telegram Web u yerda allaqachon foydalanuvchi akkauntida ochiq (web.telegram.org/k).
 
+### 5.0 MUHIM (15-dek 2026 dan): yashirin panelda Telegram Web chizilmaydi — boot usuli
+
+Yashirin panelda `requestAnimationFrame`, IntersectionObserver va ResizeObserver ishlamaydi, shuning uchun oddiy yuklashda sahifa bo'sh qoladi (body.innerText = ""). Ishlaydigan usul:
+1. `navigate` → `https://web.telegram.org/robots.txt` (toza kontekst).
+2. `javascript_tool`:
+```js
+const html = await (await fetch('/k/?r=<yangi>', {cache:'no-store'})).text();
+const poly = `<script>(function(){let id=0;const m=new Map();window.requestAnimationFrame=function(cb){const i=++id;m.set(i,setTimeout(()=>{m.delete(i);cb(performance.now())},16));return i};window.cancelAnimationFrame=function(i){clearTimeout(m.get(i));m.delete(i)};})();</script>`;
+let mod = html.replace(/<script>\s*\/\/ \* the browsers everything works in[\s\S]*?<\/script>/, ''); // brauzer tekshiruvini olib tashlash
+mod = mod.replace(/<head([^>]*)>/i, m => m + poly);
+history.replaceState(null, '', '/k/?r=<yangi>#@aicreators_page');
+document.open(); document.write(mod); document.close(); 'ok'
+```
+3. **Kadr "pompalash":** har bir UI qadamidan keyin `computer` → `screenshot` (`scale: 0.1`) chaqiring — har skrinshot bitta render kadrini majburlaydi (IntersectionObserver, popup'lar shundan keyin ishlaydi). Shaxsiy chatlarni ko'rmaslik uchun doim `scale: 0.1`.
+4. Helperlar: wk_helpers.js ni `(0,eval)(await (await fetch('https://raw.githubusercontent.com/Umarkhujaev/ai-creators-assets/main/engine/wk_helpers.js',{cache:'no-store'})).text())` bilan o'rnating. Captionlarni ham raw.githubusercontent'dan JSON qilib oling (`captionsN.json`).
+5. Bu rejimda Solid tugmalari (sana katagi, SEND, Scheduled'dan chiqish) `.click()` ga javob bermaydi → **`__setTime2`, `__confirm2`, `__cap2`, `__sclick`** dan foydalaning.
+6. Ketma-ketlik (har post): `__prep(slug,N)` + `__waitFor` → `window.__pr=__paste()` → screenshot → `await __pr` ("Send N Photos") → `window.__cr=__cap2(caption)` → 2 ta screenshot → `await __cr` → `__setTime2('December 2026', kun, 'HH','00')` → `confirm` aynan `SEND ON DEC <kun> AT HH:00` → `__confirm2(...)` → screenshot.
+7. **Yuklash tugashini kuting**: albom yuklanishi ~40–60 s. Tugamasdan sahifani qayta yuklamang (yuklash yo'qoladi). Tekshirish — faqat `await __sched()` (server API; DOM ro'yxati dangasa va to'liq emas).
+
+### 5.0.1 Telegram limiti: 100 ta rejalashtirilgan xabar
+Kanalda bir vaqtda ko'pi bilan **100 ta** rejalashtirilgan xabar bo'lishi mumkin; albomdagi **har bir rasm = 1 xabar**. Oshsa — `SCHEDULE_TOO_MUCH` (bubble `is-error`, konsolda ko'rinadi). Foydalanuvchi ham o'z postlarini rejalashtiradi. Shuning uchun:
+- Rejalashtirishdan oldin `(await __sched()).free` ni tekshiring; sig'masa — karuselni 6–8 slaydga qisqartiring (yangi slug bilan qayta render) yoki `state.json` → `pending_schedule` ga yozib, keyingi ishga tushishga qoldiring.
+- Yangi karusellarni imkon qadar **6–8 slayd** qiling.
+- Ishga tushganda avval `pending_schedule` dagi postlarni (sig'im bo'lsa) o'z vaqtiga joylang, keyin qolgan slotlar uchun yangi post tayyorlang.
+
+
 1. `preview_start` yoki `navigate`: `https://web.telegram.org/k/?r=<tasodifiy>#@aicreators_page` (har safar yangi `r` — hash bilan to'liq qayta yuklash kanalni ishonchli ochadi). Agar sahifa QR-kod/login ko'rsatsa — TO'XTANG, postlarni tayyor holda qoldiring va hisobotda "Telegram Web'ga qayta kirish kerak" deb yozing.
 2. `javascript_tool` bilan `wk_helpers.js` dagi butun kodni sahifaga o'rnating (u `window.__prep, __open, __setTime, __confirm, __back, __title, __waitFor` ni yaratadi). Sahifa qayta yuklansa — qayta o'rnating.
 3. Har post uchun (bitta chaqiruv 45 soniyadan oshmasin, shuning uchun bo'lib bajaring):
