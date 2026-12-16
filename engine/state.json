@@ -8,7 +8,7 @@
   16,
   20
  ],
- "last_scheduled_slot": "2026-12-16T20:00:00+05:00",
+ "last_scheduled_slot": "2026-12-17T20:00:00+05:00",
  "topics_done": [
   "Claude Fable 5.2 va Mythos 5.2 chiqishi (9-noyabr)",
   "Claude'dan yaxshi javob olishning 5 qoidasi (prompt formulasi)",
@@ -56,7 +56,9 @@
   "Anthropic 490 074 suhbat: odamlar AI'dan nima istaydi (10-dek)",
   "Claude Duet sozlash: qoidalar, tasdiqlar, Team 17-dek avtomatik yoqilishi",
   "Claude bilan o'qish: 6 prompt (konspekt, Feynman, test, kartochka)",
-  "Email marketing: 5 prompt (mavzu satri, welcome seriya, aksiya)"
+  "Email marketing: 5 prompt (mavzu satri, welcome seriya, aksiya)",
+  "Claude haftalik dayjest 10–15-dek (chat→loyiha, VS Code terminal, Claude Code 2.1.345/347, Auto router, Plugins API GA, Claude Tag GA)",
+  "Instagram caption: 6 prompt (ovoz, ilmoq, PAS, karusel, CTA, heshteg/alt)"
  ],
  "history": [
   {
@@ -169,25 +171,23 @@
    ],
    "verified": "messages.getScheduledHistory API orqali: 16-dek 16:00 — 8 rasm + caption, 16-dek 20:00 — 8 rasm + caption (2026-12-15 ~11:40 Toshkent). Jami rejalashtirilgan: 100/100.",
    "note": "83 va 84 SCHEDULE_TOO_MUCH (Telegram limiti: kanalda 100 ta rejalashtirilgan xabar, albomdagi har rasm = 1 xabar) sababli joylanmadi — pending_schedule ga qarang. Rasmlar va captionlar GitHub'da tayyor."
+  },
+  {
+   "scheduled_from": "2026-12-17T08:00+05:00",
+   "to": "2026-12-17T20:00+05:00",
+   "method": "telegram_web_hidden (document.write + rAF polyfill, screenshot frame pump)",
+   "posts": [
+    "83_oqish-konspekt (pending)",
+    "84_email-marketing (pending)",
+    "86_hafta-dayjest",
+    "87_instagram-caption"
+   ],
+   "verified": "messages.getScheduledHistory API: 17-dek 08:00 — 10 rasm, 12:00 — 9, 16:00 — 8, 20:00 — 8, captionlar to'g'ri (2026-12-16 ~09:45 Toshkent). Jami 90/100, dublikat yo'q.",
+   "note": "Ishga tushganda 55/100 edi (foydalanuvchi ba'zi postlarini olib tashlagan). Kompyuter papkasi zaxirasi alohida yozildi (agar mumkin bo'lsa)."
   }
  ],
  "note": "Rasmlar: github.com/Umarkhujaev/ai-creators-assets (posts/<slug>). Rejalashtirish: Telegram Web (Claude ichki brauzeri), computer use EMAS. Gap: 8-dek 22:00 – 9-dek 22:00 oralig'ida post chiqmagan. 10-dek: yashirin panelda media popup 15 s dan ko'p ochilishi mumkin — __paste()/__cap() (40 s kutish) ishlating. 12-dek: oxirgi albom yuklanishi 30 s dan uzoq davom etishi mumkin — qayta rejalashtirishdan oldin 2-3 daqiqa kutib, yana tekshiring (dublikat xavfi). 15-dek: Telegram Web yashirin panelda umuman chizilmaydi (rAF/IntersectionObserver ishlamaydi) — WORKFLOW 5.0 dagi boot usuli. Solid tugmalari (sana, SEND) .click() ga javob bermaydi — __sclick ($$click). Rejalashtirilgan xabarlar limiti 100 — har partiyadan oldin __schedCount().",
  "quiet_hours": "23:00-07:00 — post qo'yilmaydi",
- "next_slug_prefix": 86,
- "pending_schedule": [
-  {
-   "slug": "83_oqish-konspekt",
-   "photos": 10,
-   "slot": "2026-12-17T08:00:00+05:00",
-   "caption_key": "83_oqish-konspekt",
-   "captions_file": "engine/captions9.json"
-  },
-  {
-   "slug": "84_email-marketing",
-   "photos": 9,
-   "slot": "2026-12-17T12:00:00+05:00",
-   "caption_key": "84_email-marketing",
-   "captions_file": "engine/captions9.json"
-  }
- ]
+ "next_slug_prefix": 88,
+ "pending_schedule": []
 }
