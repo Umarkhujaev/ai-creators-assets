@@ -64,6 +64,15 @@ document.open(); document.write(mod); document.close(); 'ok'
 6. Ketma-ketlik (har post): `__prep(slug,N)` + `__waitFor` → `window.__pr=__paste()` → screenshot → `await __pr` ("Send N Photos") → `window.__cr=__cap2(caption)` → 2 ta screenshot → `await __cr` → `__setTime2('December 2026', kun, 'HH','00')` → `confirm` aynan `SEND ON DEC <kun> AT HH:00` → `__confirm2(...)` → screenshot.
 7. **Yuklash tugashini kuting**: albom yuklanishi ~40–60 s. Tugamasdan sahifani qayta yuklamang (yuklash yo'qoladi). Tekshirish — faqat `await __sched()` (server API; DOM ro'yxati dangasa va to'liq emas).
 
+### 5.0.A ENG ISHONCHLI (16-dek 2026 dan): UI'siz API usuli — AVVAL SHUNI ISHLATING
+16-dek kechqurun UI usuli osilib qoldi: albom "Send" qilingach rasmlar yuklanishi 0% da 4+ daqiqa turdi (preloader `0 119.38`), server'ga hech narsa bormadi. Sahifani qayta yuklab, rejalashtirishni to'g'ridan-to'g'ri MTProto API orqali qilish 100% ishladi va kadr pompalash ham, Solid tugmalar ham kerak emas:
+1. Boot (5.0 dagi 1–2-qadam), lekin URL'ga `#@aicreators_page` qo'shmasangiz ham bo'ladi (chat ochilishi shart emas). 2 ta `screenshot scale 0.1` → helperlar + `captionsN.json` ni yuklang.
+2. `(await __sched()).free` ni tekshiring.
+3. `__upPar(slug, N)` ni har post uchun chaqiring (hammasini birdaniga) → `await __waitFor(()=>Object.values(__P).every(s=>s.done||s.err),40000)` ni takrorlang. Qurilma interneti sekin: ~280 KB rasm ~7 s; 4 post (30 rasm) ≈ 6–8 daqiqa.
+4. Har post: `await __sendAlbum(__P[slug].media, __CAPS[slug], <unix_ts>)` → `"updates"`. Unix vaqtni Python'da hisoblang (`datetime(2026,12,18,8,0,tzinfo=+05:00).timestamp()`).
+5. Tekshiruv: `messages.getScheduledHistory` → har slot uchun rasm soni, bitta `grouped_id`, `message === caption` (16-dek run'idagi kod HANDOFF'da tasvirlangan).
+- **Dublikat xavfi:** agar avval UI orqali yuborilgan albom osilib qolgan bo'lsa — API bilan qayta yuborishdan OLDIN sahifani qayta yuklang (osilgan yuklash bekor bo'ladi) va `__sched()` sonini tekshiring.
+
 ### 5.0.1 Telegram limiti: 100 ta rejalashtirilgan xabar
 Kanalda bir vaqtda ko'pi bilan **100 ta** rejalashtirilgan xabar bo'lishi mumkin; albomdagi **har bir rasm = 1 xabar**. Oshsa — `SCHEDULE_TOO_MUCH` (bubble `is-error`, konsolda ko'rinadi). Foydalanuvchi ham o'z postlarini rejalashtiradi. Shuning uchun:
 - Rejalashtirishdan oldin `(await __sched()).free` ni tekshiring; sig'masa — karuselni 6–8 slaydga qisqartiring (yangi slug bilan qayta render) yoki `state.json` → `pending_schedule` ga yozib, keyingi ishga tushishga qoldiring.

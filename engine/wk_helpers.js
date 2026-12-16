@@ -81,3 +81,20 @@ window.__cap2=async(caption,ms=40000)=>{const pop=document.querySelector('.popup
 window.__sched=async()=>{const m=rootScope.managers; const ip=await m.appPeersManager.getInputPeerById(-4450294652); const r=await m.apiManager.invokeApi('messages.getScheduledHistory',{peer:ip,hash:0}); const g={}; (r.messages||[]).forEach(x=>{const k=new Date(x.date*1000).toLocaleString('en-GB',{timeZone:'Asia/Tashkent',month:'short',day:'2-digit',hour:'2-digit',minute:'2-digit'}); g[k]=g[k]||{n:0,photos:0,cap:''}; g[k].n++; if(x.media?._==='messageMediaPhoto') g[k].photos++; if(x.message) g[k].cap=x.message.slice(0,30);}); return {total:(r.messages||[]).length, free:100-(r.messages||[]).length, byTime:g};};
 window.__schedCount=async()=>(await window.__sched()).total;
 'helpers2 ok';
+// ---- 16-dek 2026: UI'siz API usuli (yashirin panelda UI yuklashi osilib qolsa) ----
+window.__rid=()=>{const a=new Uint32Array(2);crypto.getRandomValues(a);return (BigInt(a[0]&0x7fffffff)*4294967296n+BigInt(a[1])).toString();};
+window.__ents=(t)=>{const out=[];const re=/#[\p{L}\p{N}_]+/gu;let m;while((m=re.exec(t))){out.push({_:'messageEntityHashtag',offset:m.index,length:m[0].length});}return out;};
+window.__api=(method,params,opts)=>rootScope.managers.apiManager.invokeApi(method,params,opts);
+window.__upPhoto=async(slug,i)=>{const f=String(i).padStart(2,'0')+'.png';let b;try{b=await window.__get('https://cdn.jsdelivr.net/gh/Umarkhujaev/ai-creators-assets@main/posts/'+slug+'/'+f,25000);}catch(e){b=await window.__get('https://raw.githubusercontent.com/Umarkhujaev/ai-creators-assets/main/posts/'+slug+'/'+f,25000);}
+ const bytes=new Uint8Array(await b.arrayBuffer());const PART=512*1024;const parts=Math.ceil(bytes.length/PART);const id=window.__rid();
+ for(let p=0;p<parts;p++){await window.__api('upload.saveFilePart',{file_id:id,file_part:p,bytes:bytes.slice(p*PART,(p+1)*PART)},{fileUpload:true});}
+ const ip=await rootScope.managers.appPeersManager.getInputPeerById(-4450294652);
+ const mm=await window.__api('messages.uploadMedia',{peer:ip,media:{_:'inputMediaUploadedPhoto',file:{_:'inputFile',id,parts,name:f,md5_checksum:''}}});
+ const ph=mm.photo; return {_:'inputMediaPhoto',id:{_:'inputPhoto',id:ph.id,access_hash:ph.access_hash,file_reference:ph.file_reference}};};
+// Bir nechta postni parallel yuklash: __upPar(slug,n) -> window.__P[slug] = {done, err, media}
+window.__P=window.__P||{};
+window.__upPar=(slug,n)=>{const st={done:false,err:null,media:null,t0:Date.now()};window.__P[slug]=st;Promise.all(Array.from({length:n},(_,k)=>window.__upPhoto(slug,k+1))).then(m=>{st.media=m;st.done=true;st.t=Date.now()-st.t0}).catch(e=>st.err=String(e?.type||e?.message||JSON.stringify(e)));return 'started';};
+// Albomni rejalashtirish (ts = Unix soniya). Caption birinchi rasmda, heshteglar entity bilan.
+window.__sendAlbum=async(media,caption,ts)=>{const ip=await rootScope.managers.appPeersManager.getInputPeerById(-4450294652);
+ const mm=media.map((m,i)=>{const o={_:'inputSingleMedia',media:m,random_id:window.__rid(),message:i===0?caption:''}; if(i===0){const e=window.__ents(caption); if(e.length) o.entities=e;} return o;});
+ const r=await window.__api('messages.sendMultiMedia',{peer:ip,multi_media:mm,schedule_date:ts}); return r?._;};
