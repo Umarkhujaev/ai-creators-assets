@@ -1,4 +1,4 @@
-# AI CREATORS SMM — holat (16-dekabr 2026, ~22:00 Toshkent)
+# AI CREATORS SMM — holat (17-dekabr 2026, ~22:30 Toshkent)
 
 ## Vazifa
 "AI CREATORS | SEGMENT" (https://t.me/aicreators_page) kanaliga Claude/Anthropic yangiliklari va foydali qo'llanmalar bo'yicha karusel postlar (rasm + caption). Kuniga 4 marta: 08:00, 12:00, 16:00, 20:00 (Asia/Tashkent). 23:00–07:00 post yo'q. Hammasi jim: ekran, sichqoncha, Telegram Desktop'ga tegmaslik, foydalanuvchiga bildirishnoma yubormaslik. Rejali vazifa har 6 soatda ishga tushadi (trigger_id: trig_01UwduMcFPzEu6i7wLLDha2Q).
@@ -7,16 +7,17 @@
 - Repo: `Umarkhujaev/ai-creators-assets` (main)
   - `engine/WORKFLOW.md` — to'liq yo'riqnoma (**5.0.A — yangi API usuli, birinchi shuni ishlating**)
   - `engine/kit.py` — dizayn + `render()` + `contact_sheet()` (1080×1350 PNG)
-  - `engine/batch11.py`, `captions11.py/.json` — oxirgi namunalar (`hd()`, `pb()` — raw HTML'da `*urg'u*` ishlashi uchun)
+  - `engine/batch12.py`, `captions12.py/.json` — oxirgi namunalar (+ `groups()`, `two_cols()`) (`hd()`, `pb()` — raw HTML'da `*urg'u*` ishlashi uchun)
   - `engine/wk_helpers.js` — Telegram Web helperlari (+ yangi: `__upPhoto, __upPar, __sendAlbum, __api, __rid, __ents`)
   - `engine/state.json` — last_scheduled_slot, pending_schedule, topics_done, history
   - `posts/<slug>/NN.png` — rasmlar
 
 ## Hozirgi holat
-- `last_scheduled_slot`: **2026-12-18T20:00+05:00** (server API bilan tekshirilgan)
-- 16-dek kechki run joyladi: 18-dek 08:00 — 88_claude-code-ovoz (7), 12:00 — 89_vite-xavfsizlik (8), 16:00 — 90_43k-agent (7), 20:00 — 91_narx-belgilash (8).
-- Rejalashtirilgan jami: **85/100** (free 15). 17-dek postlari chiqqach (~45 ta) sig'im bo'shaydi. 18-dek 06:00 — foydalanuvchining 64_reels-subtitr posti, 17-dek 12:01 PDF, 18:00 rezyume — TEGMANG.
-- Keyingi bo'sh slotlar: **19-dek 08:00, 12:00, 16:00, 20:00**. Keyingi slug: **92_...**
+- `last_scheduled_slot`: **2026-12-19T20:00+05:00** (server API bilan tekshirilgan)
+- 17-dek kechki run joyladi: 19-dek 08:00 — 92_claude-bilan-kirish (8), 12:00 — 93_youtube-ab-sarlavha (8), 16:00 — 94_claude-izni-yashirdi (8), 20:00 — 95_yil-yakuni-reja (8).
+- Rejalashtirilgan jami: **71/100** (free 29). 18-dek 06:00 — foydalanuvchining 64_reels-subtitr posti — TEGMANG.
+- Keyingi bo'sh slotlar: **20-dek 08:00, 12:00, 16:00, 20:00**. Keyingi slug: **96_...**
+- Qurilma interneti juda sekin bo'lishi mumkin: avval `__prefetch(slugs, 8)` (wk_helpers.js oxirida), `__PF.done` ni kuting, keyin `__upPar`.
 
 ## Usul
 1. WebSearch: releasebot.io/updates/anthropic (+ /claude, /claude-code), aiweekly.co/ai-news-today/anthropic-news, ikkinchi manba bilan tekshiring. support.claude.com va claude.com/changelog WebFetch'da ko'pincha ruxsat so'raydi — WebSearch natijasidagi havolalardan foydalaning.
@@ -27,6 +28,11 @@
 6. state.json, HANDOFF yangilash va push.
 
 ## Mavzu g'oyalari (hali qilinmagan)
+- Claude profillari va @username (15-dek, Max/Ultra beta, claude.ai/u/<nom>, 100 tagacha artefakt) — support.claude.com/en/articles/18519800
+- Claude for Word redlining (16-dek, tracked changes, Pro+) va MCP tunnels GA (Enterprise)
+- /buddy Claude Code'ga qaytdi (15-dek, 3-yanvargacha)
+- Shtatlar Anthropic va boshqalarga qarshi da'vo (16-dek, Nyu-Meksiko boshchiligida) — ehtiyotkor, neytral
+- Anthropic 'HHH robots' va 'pretraining misalignment' tadqiqotlari (dek, alignment.anthropic.com)
 - Claude Partner Network: Samsung SDS, LG CNS, SK AX rezellerlar (15-dek) — tekshirib yozing
 - Artefaktni desktop ilova sifatida o'rnatish ("Install as app", beta) — tekshirib yozing
 - Claude Desktop v19.28495.1: Design va Slides GA (admin sozlamalari), MCP fayl yuklash — tekshirib yozing

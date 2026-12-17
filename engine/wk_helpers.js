@@ -98,3 +98,12 @@ window.__upPar=(slug,n)=>{const st={done:false,err:null,media:null,t0:Date.now()
 window.__sendAlbum=async(media,caption,ts)=>{const ip=await rootScope.managers.appPeersManager.getInputPeerById(-4450294652);
  const mm=media.map((m,i)=>{const o={_:'inputSingleMedia',media:m,random_id:window.__rid(),message:i===0?caption:''}; if(i===0){const e=window.__ents(caption); if(e.length) o.entities=e;} return o;});
  const r=await window.__api('messages.sendMultiMedia',{peer:ip,multi_media:mm,schedule_date:ts}); return r?._;};
+// 17-dek: qurilma interneti juda sekin (260 KB ~10 s) — 32 ta parallel fetch 25 s timeout bilan uziladi.
+// Avval rasmlarni 3 ta oqimda keshga oling: __prefetch([...slugs], 8) -> await __waitFor(()=>__PF.done,40000) (bir necha marta), keyin __upPar.
+window.__B=window.__B||{};
+window.__prefetch=(slugs,n)=>{const q=[];for(const s of slugs)for(let i=1;i<=n;i++){const k=s+'/'+String(i).padStart(2,'0')+'.png';if(!window.__B[k])q.push(k);}
+ const st={done:false,err:[],total:q.length};window.__PF=st;
+ const w=async()=>{while(q.length){const k=q.shift();for(let a=0;a<4&&!window.__B[k];a++){const base=a%2?'https://raw.githubusercontent.com/Umarkhujaev/ai-creators-assets/main/posts/':'https://cdn.jsdelivr.net/gh/Umarkhujaev/ai-creators-assets@main/posts/';try{const r=await fetch(base+k);if(r.ok)window.__B[k]=await r.blob();}catch(e){}}if(!window.__B[k])st.err.push(k);}};
+ Promise.all([w(),w(),w()]).then(()=>st.done=true);
+ if(!window.__get.__cached){const og=window.__get;window.__get=async(u,ms)=>{const m=u.match(/posts\/(.+)$/);if(m&&window.__B[m[1]])return window.__B[m[1]];return og(u,Math.max(ms||0,120000));};window.__get.__cached=true;}
+ return 'prefetch '+q.length;};
