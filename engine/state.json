@@ -7,7 +7,7 @@
   12,
   18
  ],
- "last_scheduled_slot": "2026-12-22T12:00:00+05:00",
+ "last_scheduled_slot": "2026-12-22T20:00:00+05:00",
  "topics_done": [
   "Claude Fable 5.2 va Mythos 5.2 chiqishi (9-noyabr)",
   "Claude'dan yaxshi javob olishning 5 qoidasi (prompt formulasi)",
@@ -69,7 +69,11 @@
   "Quick write (17-dek, beta): kompyuterda ovozli diktovka, 60 til, o'zbekcha bor; voice mode va jonli tarjimada o'zbekcha yo'q",
   "Podkast montaji (audio): Claude + FFmpeg, 4 buyruq (afftdn, aselect, silenceremove, loudnorm -16 LUFS)",
   "Claude Conjectures (17-dek): 270 biologik taxmin, $100 mln gacha grant",
-  "Yangi yil savdosi: 11 kun, 6 prompt (taklif, reja, eski mijozlar, sovg'a qo'llanmasi, savollar, yanvar)"
+  "Yangi yil savdosi: 11 kun, 6 prompt (taklif, reja, eski mijozlar, sovg'a qo'llanmasi, savollar, yanvar)",
+  "Claude for Microsoft 365: Word redlining, PowerPoint parallel, Outlook uslub xotirasi (16-dek)",
+  "Biznesni avtomatlashtirish: 5 ta rejali vazifa (scheduled tasks) + promptlar, ishonch bosqichlari, foyda formulasi",
+  "Claude profil va @username (15-dek, Max/Ultra beta)",
+  "Claude for Small Business plagini: 43 jarayon, buyruqlar, O'zbekistonda nimasi ishlaydi"
  ],
  "history": [
   {
@@ -260,12 +264,36 @@
    },
    "verified": "messages.getScheduledHistory: 11 slot, jami 79 xabar (2026-12-18 ~23:15 Toshkent)",
    "note": "13-17 dek: eski trigger 08/12/16/20 + biznes postlari 06/12/18 bir vaqtda ishlagan — kuniga 6-7 post chiqqan. Endi faqat 06/12/18."
+  },
+  {
+   "scheduled_from": "2026-12-22T16:00+05:00",
+   "to": "2026-12-22T20:00+05:00",
+   "method": "telegram_web_hidden API",
+   "posts": [
+    "100_claude-office (8)",
+    "101_biznes-avtopilot (10)"
+   ],
+   "verified": "messages.getScheduledHistory: rasm soni, bitta grouped_id, caption to'liq mos (2026-12-18 ~23:20 Toshkent). Jami 97/100.",
+   "note": "Foydalanuvchi jonli so'ragani uchun 30 soat qoidasidan tashqari tayyorlandi. 18-dek 23:05-23:10 da jadval BOSHQA joydan o'zgartirildi: 92-99 postlar 06/12/18 ga ko'chdi, biznes postlari (B4, B5, B6) qo'shildi, navbat 22-dek 12:00 gacha. Ularga tegilmadi. Foydalanuvchi yangi postlarni navbat oxiriga 08-20 slotlarda qo'yishni tanladi. 102 va 103 limit sababli sig'madi -> pending_schedule. 4 ta karusel ko'rib chiqish uchun @segment_SMM_bot ga yuborildi."
   }
  ],
  "note": "Rasmlar: github.com/Umarkhujaev/ai-creators-assets (posts/<slug>). Rejalashtirish: Telegram Web (Claude ichki brauzeri), computer use EMAS. Gap: 8-dek 22:00 – 9-dek 22:00 oralig'ida post chiqmagan. 10-dek: yashirin panelda media popup 15 s dan ko'p ochilishi mumkin — __paste()/__cap() (40 s kutish) ishlating. 12-dek: oxirgi albom yuklanishi 30 s dan uzoq davom etishi mumkin — qayta rejalashtirishdan oldin 2-3 daqiqa kutib, yana tekshiring (dublikat xavfi). 15-dek: Telegram Web yashirin panelda umuman chizilmaydi (rAF/IntersectionObserver ishlamaydi) — WORKFLOW 5.0 dagi boot usuli. Solid tugmalari (sana, SEND) .click() ga javob bermaydi — __sclick ($$click). Rejalashtirilgan xabarlar limiti 100 — har partiyadan oldin __schedCount(). 16-dek: UI yuklash osilib qolishi mumkin — WORKFLOW 5.0.A (API usuli: __upPar + __sendAlbum) ni birinchi ishlating.",
  "quiet_hours": "23:00-06:00 — post qo'yilmaydi (18-dek dan: kuniga 3 ta post, 06/12/18)",
- "next_slug_prefix": 100,
- "pending_schedule": 0,
+ "next_slug_prefix": 104,
+ "pending_schedule": [
+  {
+   "slug": "102_claude-username",
+   "slides": 8,
+   "slot": "2026-12-23T08:00:00+05:00",
+   "captions": "captions14.json"
+  },
+  {
+   "slug": "103_kichik-biznes-plagini",
+   "slides": 8,
+   "slot": "2026-12-23T12:00:00+05:00",
+   "captions": "captions14.json"
+  }
+ ],
  "last_competitor_analysis": "2026-12-18",
  "competitors": {
   "Mahmudjon_Inomjonov": "Mahmudjon Inomjonov (AI kontent)",
