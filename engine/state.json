@@ -8,7 +8,7 @@
   16,
   20
  ],
- "last_scheduled_slot": "2026-12-19T20:00:00+05:00",
+ "last_scheduled_slot": "2026-12-20T20:00:00+05:00",
  "topics_done": [
   "Claude Fable 5.2 va Mythos 5.2 chiqishi (9-noyabr)",
   "Claude'dan yaxshi javob olishning 5 qoidasi (prompt formulasi)",
@@ -66,7 +66,11 @@
   "Sign in with Claude (16-dek beta, 22 plagin, faqat login)",
   "YouTube Test & Compare: sarlavha/muqova A/B + 4 prompt",
   "Anthropic 'Active concealment of information' hisoboti (15-dek): javob kaliti, git assume-unchanged, 0.25%/0.002%",
-  "2026 yakuni va 2027 rejasi: 6 prompt (Jack Clark '10x' iqtibosi, 17-dek)"
+  "2026 yakuni va 2027 rejasi: 6 prompt (Jack Clark '10x' iqtibosi, 17-dek)",
+  "Quick write (17-dek, beta): kompyuterda ovozli diktovka, 60 til, o'zbekcha bor; voice mode va jonli tarjimada o'zbekcha yo'q",
+  "Podkast montaji (audio): Claude + FFmpeg, 4 buyruq (afftdn, aselect, silenceremove, loudnorm -16 LUFS)",
+  "Claude Conjectures (17-dek): 270 biologik taxmin, $100 mln gacha grant",
+  "Yangi yil savdosi: 11 kun, 6 prompt (taklif, reja, eski mijozlar, sovg'a qo'llanmasi, savollar, yanvar)"
  ],
  "history": [
   {
@@ -218,10 +222,23 @@
    ],
    "verified": "messages.getScheduledHistory: 19-dek 08:00, 12:00, 16:00, 20:00 — har biri 8 rasm, bitta grouped_id, caption to'liq mos (2026-12-17 ~22:30 Toshkent). Jami 71/100, dublikat yo'q.",
    "note": "Qurilma interneti juda sekin: 32 ta parallel fetch 25 s timeout bilan uzildi. Rasmlar 3 oqimda keshga olinib (__prefetch), keyin Telegram'ga yuklandi (~3.5 daqiqa)."
+  },
+  {
+   "scheduled_from": "2026-12-20T08:00+05:00",
+   "to": "2026-12-20T20:00+05:00",
+   "method": "telegram_web_hidden API (__prefetch + __upPar + __sendAlbum)",
+   "posts": [
+    "96_quick-write-ovoz",
+    "97_podkast-montaj",
+    "98_claude-conjectures",
+    "99_yangi-yil-savdosi"
+   ],
+   "verified": "messages.getScheduledHistory: 20-dek 08:00, 12:00, 16:00, 20:00 — har biri 8 rasm, bitta grouped_id, caption to'liq mos (2026-12-18 ~17:30 Toshkent). Jami 72/100, dublikat yo'q.",
+   "note": "Internet tez edi: 32 rasm ~8 s. Downloads papkasi ulanmagan (connectedFolders bo'sh) — zaxira nusxa yozilmadi."
   }
  ],
  "note": "Rasmlar: github.com/Umarkhujaev/ai-creators-assets (posts/<slug>). Rejalashtirish: Telegram Web (Claude ichki brauzeri), computer use EMAS. Gap: 8-dek 22:00 – 9-dek 22:00 oralig'ida post chiqmagan. 10-dek: yashirin panelda media popup 15 s dan ko'p ochilishi mumkin — __paste()/__cap() (40 s kutish) ishlating. 12-dek: oxirgi albom yuklanishi 30 s dan uzoq davom etishi mumkin — qayta rejalashtirishdan oldin 2-3 daqiqa kutib, yana tekshiring (dublikat xavfi). 15-dek: Telegram Web yashirin panelda umuman chizilmaydi (rAF/IntersectionObserver ishlamaydi) — WORKFLOW 5.0 dagi boot usuli. Solid tugmalari (sana, SEND) .click() ga javob bermaydi — __sclick ($$click). Rejalashtirilgan xabarlar limiti 100 — har partiyadan oldin __schedCount(). 16-dek: UI yuklash osilib qolishi mumkin — WORKFLOW 5.0.A (API usuli: __upPar + __sendAlbum) ni birinchi ishlating.",
  "quiet_hours": "23:00-07:00 — post qo'yilmaydi",
- "next_slug_prefix": 96,
+ "next_slug_prefix": 100,
  "pending_schedule": 0
 }
