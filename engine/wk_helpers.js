@@ -115,6 +115,6 @@ window.__compet=async(users=['Mahmudjon_Inomjonov','vibecodingkurs','pulatovjura
   const seen={}; const posts=[]; (h.messages||[]).filter(m=>m.date>=since&&m._==='message').forEach(m=>{const k=m.grouped_id||m.id; if(!seen[k]){seen[k]={v:0,t:'',type:(m.media?._||'text').replace('messageMedia',''),doc:m.media?.document?.attributes?.find(a=>a._==='documentAttributeFilename')?.file_name}; posts.push(seen[k]);} const s=seen[k]; s.v=Math.max(s.v,m.views||0); if(m.message&&!s.t) s.t=m.message.replace(/\s+/g,' ').slice(0,80);});
   posts.sort((a,b)=>b.v-a.v); out[u]={subs:ch.participants_count,posts:posts.length,avg:posts.length?Math.round(posts.reduce((x,p)=>x+p.v,0)/posts.length):0,top:posts.slice(0,3).map(p=>p.v+' ['+p.type+(p.doc?':'+p.doc:'')+'] '+p.t)};
  }catch(e){out[u]='ERR '+(e?.type||e)}} return out;};
-window.__botSend=async(text)=>{const rr=await window.__api('contacts.resolveUsername',{username:'segment_SMM_bot'}); const u=rr.users[0]; if(!u||!u.bot) throw new Error('not bot');
+window.__botSend=async(text)=>{const rr=await window.__api('contacts.resolveUsername',{username:'segment_SMM_bot'}); const u=rr.users[0]; if(!u||!(u.bot||u.pFlags?.bot)) throw new Error('not bot');
  const r=await window.__api('messages.sendMessage',{peer:{_:'inputPeerUser',user_id:u.id,access_hash:u.access_hash},message:text,random_id:window.__rid(),no_webpage:true}); return r?._;};
 'helpers3 ok';
