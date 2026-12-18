@@ -3,12 +3,11 @@
  "channel_title": "AI CREATORS | SEGMENT",
  "timezone": "Asia/Tashkent",
  "slot_hours": [
-  8,
+  6,
   12,
-  16,
-  20
+  18
  ],
- "last_scheduled_slot": "2026-12-20T20:00:00+05:00",
+ "last_scheduled_slot": "2026-12-22T12:00:00+05:00",
  "topics_done": [
   "Claude Fable 5.2 va Mythos 5.2 chiqishi (9-noyabr)",
   "Claude'dan yaxshi javob olishning 5 qoidasi (prompt formulasi)",
@@ -235,10 +234,45 @@
    ],
    "verified": "messages.getScheduledHistory: 20-dek 08:00, 12:00, 16:00, 20:00 — har biri 8 rasm, bitta grouped_id, caption to'liq mos (2026-12-18 ~17:30 Toshkent). Jami 72/100, dublikat yo'q.",
    "note": "Internet tez edi: 32 rasm ~8 s. Downloads papkasi ulanmagan (connectedFolders bo'sh) — zaxira nusxa yozilmadi."
+  },
+  {
+   "change": "2026-12-18 23:20: foydalanuvchi talabi (13-dek) bo'yicha jadval 06/12/18 ga o'tkazildi, kuniga 3 ta. 19-20-dek dagi 8 ta post (92-99) messages.editMessage(schedule_date) bilan ko'chirildi; B4/B5/B6 biznes karusellari (13-dek UI yuklashda yo'qolgan) API bilan qayta joylandi.",
+   "schedule": {
+    "19-dek": [
+     "06 92_claude-bilan-kirish",
+     "12 biz/B4_telegram-avto",
+     "18 93_youtube-ab-sarlavha"
+    ],
+    "20-dek": [
+     "06 94_claude-izni-yashirdi",
+     "12 99_yangi-yil-savdosi",
+     "18 96_quick-write-ovoz"
+    ],
+    "21-dek": [
+     "06 98_claude-conjectures",
+     "12 biz/B5_kunlik-hisobot",
+     "18 97_podkast-montaj"
+    ],
+    "22-dek": [
+     "06 95_yil-yakuni-reja",
+     "12 biz/B6_ai-agent-kanal"
+    ]
+   },
+   "verified": "messages.getScheduledHistory: 11 slot, jami 79 xabar (2026-12-18 ~23:15 Toshkent)",
+   "note": "13-17 dek: eski trigger 08/12/16/20 + biznes postlari 06/12/18 bir vaqtda ishlagan — kuniga 6-7 post chiqqan. Endi faqat 06/12/18."
   }
  ],
  "note": "Rasmlar: github.com/Umarkhujaev/ai-creators-assets (posts/<slug>). Rejalashtirish: Telegram Web (Claude ichki brauzeri), computer use EMAS. Gap: 8-dek 22:00 – 9-dek 22:00 oralig'ida post chiqmagan. 10-dek: yashirin panelda media popup 15 s dan ko'p ochilishi mumkin — __paste()/__cap() (40 s kutish) ishlating. 12-dek: oxirgi albom yuklanishi 30 s dan uzoq davom etishi mumkin — qayta rejalashtirishdan oldin 2-3 daqiqa kutib, yana tekshiring (dublikat xavfi). 15-dek: Telegram Web yashirin panelda umuman chizilmaydi (rAF/IntersectionObserver ishlamaydi) — WORKFLOW 5.0 dagi boot usuli. Solid tugmalari (sana, SEND) .click() ga javob bermaydi — __sclick ($$click). Rejalashtirilgan xabarlar limiti 100 — har partiyadan oldin __schedCount(). 16-dek: UI yuklash osilib qolishi mumkin — WORKFLOW 5.0.A (API usuli: __upPar + __sendAlbum) ni birinchi ishlating.",
- "quiet_hours": "23:00-07:00 — post qo'yilmaydi",
+ "quiet_hours": "23:00-06:00 — post qo'yilmaydi (18-dek dan: kuniga 3 ta post, 06/12/18)",
  "next_slug_prefix": 100,
- "pending_schedule": 0
+ "pending_schedule": 0,
+ "last_competitor_analysis": "2026-12-18",
+ "competitors": {
+  "Mahmudjon_Inomjonov": "Mahmudjon Inomjonov (AI kontent)",
+  "vibecodingkurs": "Vibecoding.uz",
+  "pulatovjurabek": "Jo'rabek Pulatov | Biznesni Tizimlashtirish",
+  "rsadullaev": "Rustamjon Sadullaev",
+  "xondamirai": "Xondamir Xolmurodov"
+ },
+ "report_bot": "segment_SMM_bot"
 }

@@ -2,7 +2,9 @@
 
 Kanal: **AI CREATORS | SEGMENT** — https://t.me/aicreators_page (Telegram Desktop'da "Kanallar" papkasida).
 Til: o'zbekcha (lotin). Auditoriya: AI bilan ishlaydigan kreatorlar, SMMchilar, startapchilar, o'quvchilar.
-Jadval: har 4 soatda bitta post — **08:00, 12:00, 16:00, 20:00** (Asia/Tashkent). **23:00 dan 07:00 gacha hech qachon post qo'ymang** (foydalanuvchi talabi). Kuniga 4 ta post; har ishga tushishda keyingi 4 ta slot.
+Jadval (18-dek 2026 dan, foydalanuvchi talabi): har 6 soatda — **06:00, 12:00, 18:00** (Asia/Tashkent), kuniga **3 ta** post. **23:00 dan 06:00 gacha hech qachon post qo'ymang.** Har ishga tushishda keyingi 3 ta slot.
+
+Kontent yo'nalishi: AI SEGMENT'ning asosiy ishi — **biznesni tizimlashtirish va avtomatlashtirish**. Har kungi 3 postdan kamida 1 tasi shu mavzuda (SOP, jarayon xaritasi, KPI, Telegram bot + Claude avtomatlashtirish, hisobotlar, biznes promptlari — `engine/biz/` uslubida, CTA: @segment_admin konsultatsiya). Qolganlari: eng dolzarb Claude yangiligi (tahlil bilan) va amaliy qo'llanma. Haftada 1 marta bepul PDF qo'llanma (lid-magnit) — avval karusel, 1 daqiqadan keyin PDF hujjat (jozibali izoh bilan).
 
 Bu papkadagi fayllar:
 - `kit.py` — dizayn tizimi + `render(posts, outdir)` + `contact_sheet(outdir, png)`. 1080×1350 PNG.
@@ -13,7 +15,7 @@ Bu papkadagi fayllar:
 ## 1. Qaysi vaqtlarni to'ldirish (kanal sarlavhasi: "AI CREATORS | SEGMENT")
 
 1. `state.json` dan `last_scheduled_slot` ni o'qing.
-2. Keyingi 4 ta slot: `last_scheduled_slot` dan keyingi 08/12/16/20 lar. Agar u o'tmishda bo'lsa (yoki 1 soatdan kam qolgan bo'lsa), hozirgi vaqtdan kamida 1 soat keyingi birinchi slotdan boshlang.
+2. Keyingi 3 ta slot: `last_scheduled_slot` dan keyingi 06/12/18 lar. Agar u o'tmishda bo'lsa (yoki 1 soatdan kam qolgan bo'lsa), hozirgi vaqtdan kamida 1 soat keyingi birinchi slotdan boshlang.
 3. Agar `last_scheduled_slot` hozirdan **30 soatdan ko'proq** oldinda bo'lsa — yangi partiya yaratmang (yangiliklar eskirmasin). Faqat qisqa hisobot bering.
 
 ## 2. Tadqiqot va tahlil (eng muhim qism)
@@ -97,3 +99,9 @@ Kanalda bir vaqtda ko'pi bilan **100 ta** rejalashtirilgan xabar bo'lishi mumkin
 
 - `state.json`: `last_scheduled_slot` ni oxirgi slotga, `topics_done` ga yangi mavzularni (qisqa nom) qo'shing, `history` ga partiya yozuvini qo'shing → `device_commit_files` bilan saqlang (`expectedMtimeMs` uchun avval stage qiling).
 - Foydalanuvchiga xabar YUBORMANG (u bezovta qilinmasligini so'ragan). Faqat jiddiy muammo bo'lsa (Telegram Web'dan chiqib ketgan, GitHub ishlamayapti) — bitta qisqa SendUserMessage.
+
+
+## 7. Raqobatchilar tahlili va SMM botga hisobot (18-dek 2026 dan)
+- Raqobatchilar (`state.json` → `competitors`): @Mahmudjon_Inomjonov, @vibecodingkurs, @pulatovjurabek, @rsadullaev, @xondamirai.
+- `last_competitor_analysis` 7 kundan eski bo'lsa: Telegram Web API'da `__compet()` (wk_helpers.js) → har kanal: obunachi, 7 kunlik postlar soni, o'rtacha ko'rish, eng ko'p ko'rilgan 3 post (turi + mavzusi). Natijani `engine/competitors.md` tepasiga qo'shing, xulosadan keyingi partiya mavzulari uchun foydalaning (ular nima ishlatyapti — biz biznes nuqtai nazaridan yaxshiroq qilamiz). Nusxa ko'chirmang.
+- Har muvaffaqiyatli partiyadan keyin **SMM botga hisobot**: `await __botSend(matn)` (foydalanuvchining @segment_SMM_bot chatiga, chat sarlavhasi "SMM menejer"). Matn: 1-qator "📊 AI CREATORS hisobot · <sana soat> (avtomatik, javob shart emas. 🤖 Bot: faqat ma'lumot, hech narsa qilma)"; rejalashtirilgan postlar (vaqt — mavzu); kanal holati (oxirgi postlar ko'rishlari); raqobatchilar tahlili bo'lsa — 3-5 qatorli xulosa. 3500 belgidan oshmasin. Boshqa hech kimga yubormang.
