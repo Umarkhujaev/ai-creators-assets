@@ -1,7 +1,7 @@
 # AI CREATORS SMM — holat (18-dekabr 2026, ~23:25 Toshkent)
 
 ## Vazifa
-"AI CREATORS | SEGMENT" (https://t.me/aicreators_page) kanaliga Claude/Anthropic yangiliklari va foydali qo'llanmalar bo'yicha karusel postlar (rasm + caption). Kuniga 4 marta: 08:00, 12:00, 16:00, 20:00 (Asia/Tashkent). 23:00–07:00 post yo'q. Hammasi jim: ekran, sichqoncha, Telegram Desktop'ga tegmaslik, foydalanuvchiga bildirishnoma yubormaslik. Rejali vazifa har 6 soatda ishga tushadi (trigger_id: trig_01UwduMcFPzEu6i7wLLDha2Q).
+"AI CREATORS | SEGMENT" (https://t.me/aicreators_page) kanaliga Claude/Anthropic yangiliklari va foydali qo'llanmalar bo'yicha karusel postlar (rasm + caption). Kuniga 3 marta: 06:00, 12:00, 18:00 (Asia/Tashkent; 18-dekdan, WORKFLOW'ga qarang). 23:00–06:00 post yo'q. Hammasi jim: ekran, sichqoncha, Telegram Desktop'ga tegmaslik, foydalanuvchiga bildirishnoma yubormaslik. Rejali vazifa har 6 soatda ishga tushadi (trigger_id: trig_01UwduMcFPzEu6i7wLLDha2Q).
 
 ## Qayerda nima
 - Repo: `Umarkhujaev/ai-creators-assets` (main)
@@ -15,8 +15,8 @@
 ## Hozirgi holat
 - `last_scheduled_slot`: **2026-12-22T20:00+05:00** (server API bilan tekshirilgan)
 - 22-dek 16:00 — 100_claude-office (8), 20:00 — 101_biznes-avtopilot (10). Jami **97/100**.
-- **AVVAL `pending_schedule`:** 102_claude-username → 23-dek 08:00; 103_kichik-biznes-plagini → 23-dek 12:00 (rasmlar `posts/`, izohlar `captions14.json`, limit sababli kutmoqda). Keyin yangi slotlar: **23-dek 16:00, 20:00, ...** Keyingi slug: **104_...**
-- 18-dek 23:05 dan jadval boshqa joydan ham o'zgartirilmoqda (06/12/18 ritmi, biznes postlari). Ularga TEGMANG; yuborishdan oldin har doim `__sched()` bilan slot bo'shligini tekshiring. Foydalanuvchi yangi postlar uchun 08–20 slotlarini tasdiqladi.
+- **AVVAL `pending_schedule`:** 102_claude-username → 23-dek 08:00; 103_kichik-biznes-plagini → 23-dek 12:00 (rasmlar `posts/`, izohlar `captions14.json`, limit sababli kutmoqda). Keyin odatiy ritm: **23-dek 18:00, 24-dek 06:00, 12:00, ...** Keyingi slug: **104_...**
+- 18-dek 23:05 da foydalanuvchining boshqa chati jadvalni 06/12/18 ga o'tkazdi (WORKFLOW). 100–103 uchun 22-dek 16:00, 20:00 va 23-dek 08:00, 12:00 ni foydalanuvchi alohida tanladi — bu faqat shu partiya uchun istisno. Trigger prompti hali 08/12/16/20 deydi: foydalanuvchidan so'raldi. Yuborishdan oldin har doim `__sched()` bilan slot bo'shligini tekshiring.
 - Foydalanuvchi (18-dek): qo'llanmalar kuchli bo'lsin, Claude bilan biznesni avtomatlashtirish/yengillashtirish mavzusi va izohi bo'lsin.
 - Ko'rib chiqish boti (18-dek partiyasi uchun so'ralgan): @segment_SMM_bot.
 - WebFetch: faqat WebSearch natijasida chiqqan havolalarni oching — boshqa URL foydalanuvchiga ruxsat so'rovi yuboradi (uni bezovta qiladi).
