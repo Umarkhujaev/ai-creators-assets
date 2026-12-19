@@ -1,15 +1,5 @@
 {
- "ready": [
-  {
-   "slug": "f01_buqa"
-  },
-  {
-   "slug": "f02_tovuq"
-  },
-  {
-   "slug": "f03_qoy"
-  }
- ],
+ "ready": [],
  "posted": [],
  "skipped": [],
  "done_sources": [
@@ -26,5 +16,27 @@
    "src": "IMG_8845.MOV",
    "note": "ofis, ota va yigit — mavzu noaniq"
   }
- ]
+ ],
+ "sent": [
+  {
+   "slug": "f01_buqa",
+   "n": 1,
+   "suggest": "2026-12-19T20:00+05:00",
+   "sent_at": "2026-12-19T15:05+05:00"
+  },
+  {
+   "slug": "f02_tovuq",
+   "n": 2,
+   "suggest": "2026-12-20T09:00+05:00",
+   "sent_at": "2026-12-19T15:06+05:00"
+  },
+  {
+   "slug": "f03_qoy",
+   "n": 3,
+   "suggest": "2026-12-20T20:00+05:00",
+   "sent_at": "2026-12-19T15:07+05:00"
+  }
+ ],
+ "next_suggest": "2026-12-21T09:00+05:00",
+ "mode": "Botga yuborish (foydalanuvchi Instagram'ga o'zi joylaydi). Zapier/Meta ulanmagan."
 }
