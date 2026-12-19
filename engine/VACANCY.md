@@ -14,6 +14,6 @@ Aloqa: @segment_mijozlar · +998 93 169 30 70 · Instagram: @ai_tadbirkor, @ai_s
 4. Har mos e'lon: kompaniya — lavozim, maosh, ish turi (ONLINE/ofis) · Talab (1 qator) · Taklif (xizmat raqami + qisqa yondashuv) · Aloqa (@username, telefon, forma yoki "postdagi «Bog'lanish» tugmasi") + t.me/<kanal>/<id>. Onlayn/masofaviylar 🔥 bilan birinchi. Ko'pi bilan 12 ta.
 5. Oxirida 💡 MASLAHAT (2–4 qator: qanday yondashish, eng katta lid, agentliklar = hamkor) va ✅ TOPSHIRIQ (har PM 2–3 lid oladi, natijani guruhga yozadi). Oddiy matn, ≤ 3800 belgi.
 6. Mos e'lon bo'lmasa — yubormang (jim). `await __pmSend(matn)`.
-7. `vacancy_state.json` ga yuborilganlarni yozib, push qiling.
+7. `vacancy_state.json` ga yuborilganlarni yozib, yuborilgan to'liq matnni `engine/vacancy_log.md` ning TEPASIGA (sana-soat sarlavhasi bilan) qo'shing va push qiling. Mos e'lon bo'lmasa ham logga bitta qator yozing: "<sana soat> — yangi mos e'lon yo'q (N ta post ko'rildi)".
 
 Namuna: 19-dek 17:30 da yuborilgan birinchi tahlil (vacancy_state.json → first_digest).
