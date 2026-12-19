@@ -3,9 +3,37 @@
  "posted": [],
  "skipped": [],
  "done_sources": [
+  "1.mp4",
   "2.mp4",
   "3.MOV",
-  "4.MOV"
+  "4.MOV",
+  "IMG_8106.MOV",
+  "IMG_8180.MOV",
+  "IMG_8249.MOV",
+  "IMG_8311.MOV",
+  "IMG_8353.MOV",
+  "IMG_8377.MOV",
+  "IMG_8417.MOV",
+  "IMG_8418.MOV",
+  "IMG_8442.MOV",
+  "IMG_8478.MOV",
+  "IMG_8511.MOV",
+  "IMG_8569.MOV",
+  "IMG_8621.MOV",
+  "IMG_8835.MOV",
+  "IMG_8836.MOV",
+  "IMG_8845.MOV",
+  "IMG_8914.MOV",
+  "IMG_8987.MOV",
+  "IMG_9101.MOV",
+  "IMG_9177.MOV",
+  "IMG_9209.MOV",
+  "IMG_9226.MOV",
+  "IMG_9393.MOV",
+  "lv_0_20260410131001.mp4",
+  "lv_0_20260912224117.mp4",
+  "lv_0_20260912224554.mp4",
+  "lv_0_20260912225018.mp4"
  ],
  "pending_review": [
   {
@@ -38,5 +66,194 @@
   }
  ],
  "next_suggest": "2026-12-21T09:00+05:00",
- "mode": "Botga yuborish (foydalanuvchi Instagram'ga o'zi joylaydi). Zapier/Meta ulanmagan."
+ "mode": "Botga yuborish (foydalanuvchi Instagram'ga o'zi joylaydi). Zapier/Meta ulanmagan.",
+ "sent_originals": [
+  {
+   "n": 1,
+   "source": "2.mp4",
+   "title": "Buqa parvarishi",
+   "note": ""
+  },
+  {
+   "n": 2,
+   "source": "3.MOV",
+   "title": "Tovuq parvarishi",
+   "note": ""
+  },
+  {
+   "n": 3,
+   "source": "4.MOV",
+   "title": "Qo'y boqish",
+   "note": ""
+  },
+  {
+   "n": 4,
+   "source": "IMG_8106.MOV",
+   "title": "Qo'y zotlari",
+   "note": ""
+  },
+  {
+   "n": 5,
+   "source": "1.mp4",
+   "title": "Uy olishdan oldin",
+   "note": ""
+  },
+  {
+   "n": 6,
+   "source": "IMG_8845.MOV",
+   "title": "Ota tajribasi",
+   "note": ""
+  },
+  {
+   "n": 7,
+   "source": "IMG_8311.MOV",
+   "title": "Qo'yning foydasi",
+   "note": ""
+  },
+  {
+   "n": 8,
+   "source": "IMG_8180.MOV",
+   "title": "Mol bozori",
+   "note": ""
+  },
+  {
+   "n": 9,
+   "source": "IMG_8249.MOV",
+   "title": "Otaxon Afrikada!",
+   "note": ""
+  },
+  {
+   "n": 10,
+   "source": "IMG_8353.MOV",
+   "title": "Qo'y boqib daromad",
+   "note": ""
+  },
+  {
+   "n": 11,
+   "source": "IMG_8418.MOV",
+   "title": "Qovoq bilan boqish",
+   "note": ""
+  },
+  {
+   "n": 12,
+   "source": "IMG_8417.MOV",
+   "title": "Qishda qo'ra",
+   "note": ""
+  },
+  {
+   "n": 13,
+   "source": "IMG_8442.MOV",
+   "title": "Qo'zilash payti",
+   "note": ""
+  },
+  {
+   "n": 14,
+   "source": "IMG_8478.MOV",
+   "title": "Qo'zichoq parvarishi",
+   "note": ""
+  },
+  {
+   "n": 15,
+   "source": "IMG_8511.MOV",
+   "title": "Go'shtni saqlash",
+   "note": ""
+  },
+  {
+   "n": 16,
+   "source": "IMG_8569.MOV",
+   "title": "Qo'y narxi",
+   "note": ""
+  },
+  {
+   "n": 17,
+   "source": "IMG_8621.MOV",
+   "title": "Raps shroti",
+   "note": ""
+  },
+  {
+   "n": 18,
+   "source": "IMG_8835.MOV",
+   "title": "Qo'y yoki sigir?",
+   "note": ""
+  },
+  {
+   "n": 19,
+   "source": "IMG_8836.MOV",
+   "title": "Semirtirish ratsioni",
+   "note": ""
+  },
+  {
+   "n": 20,
+   "source": "IMG_8914.MOV",
+   "title": "Sifatli yem",
+   "note": ""
+  },
+  {
+   "n": 21,
+   "source": "IMG_9101.MOV",
+   "title": "Naslli qo'chqor",
+   "note": ""
+  },
+  {
+   "n": 22,
+   "source": "IMG_8987.MOV",
+   "title": "Ferma siri",
+   "note": ""
+  },
+  {
+   "n": 23,
+   "source": "IMG_9177.MOV",
+   "title": "Arashan qo'yini boqish",
+   "note": ""
+  },
+  {
+   "n": 24,
+   "source": "IMG_9393.MOV",
+   "title": "Qo'y parvarishi",
+   "note": ""
+  },
+  {
+   "n": 25,
+   "source": "IMG_9209.MOV",
+   "title": "Narxi oshyapti!",
+   "note": ""
+  },
+  {
+   "n": 26,
+   "source": "IMG_9226.MOV",
+   "title": "Tez o'sadigan zot",
+   "note": ""
+  },
+  {
+   "n": 27,
+   "source": "lv_0_20260410131001.mp4",
+   "title": "Tomorqa sirlari",
+   "note": ""
+  },
+  {
+   "n": 28,
+   "source": "lv_0_20260912224117.mp4",
+   "title": "Arashan qo'yini boqish",
+   "note": "#23 videoning boshqa versiyasi"
+  },
+  {
+   "n": 29,
+   "source": "lv_0_20260912224554.mp4",
+   "title": "Naslli qo'chqor",
+   "note": "#21 videoning boshqa versiyasi"
+  },
+  {
+   "n": 30,
+   "source": "lv_0_20260912225018.mp4",
+   "title": "Semirtirish ratsioni",
+   "note": "#19 videoning boshqa versiyasi"
+  },
+  {
+   "n": 31,
+   "source": "IMG_8377.MOV",
+   "title": "Qovoq bilan boqish",
+   "note": "#11 videoning boshqa versiyasi"
+  }
+ ],
+ "history_note": "19-dek 15:10–17:00: foydalanuvchi so'roviga ko'ra papkadagi barcha videolar ASL holida (o'zgartirilmasdan) muqova fayli va izoh bilan @segment_SMM_bot ga yuborildi (v01–v31, manifest: reels/fermer/orig/manifest.json). Tavsiya qilingan jadval: 20-dek 09:00 dan kuniga 2 ta (09:00, 20:00)."
 }
