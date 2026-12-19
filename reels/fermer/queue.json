@@ -1,0 +1,30 @@
+{
+ "ready": [
+  {
+   "slug": "f01_buqa"
+  },
+  {
+   "slug": "f02_tovuq"
+  },
+  {
+   "slug": "f03_qoy"
+  }
+ ],
+ "posted": [],
+ "skipped": [],
+ "done_sources": [
+  "2.mp4",
+  "3.MOV",
+  "4.MOV"
+ ],
+ "pending_review": [
+  {
+   "src": "1.mp4",
+   "note": "uy sotib olish/ijara mavzusi (fermer emas)"
+  },
+  {
+   "src": "IMG_8845.MOV",
+   "note": "ofis, ota va yigit — mavzu noaniq"
+  }
+ ]
+}

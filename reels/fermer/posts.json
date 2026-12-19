@@ -1,10 +1,40 @@
 {
- "f01_buqa": {"src": "/mnt/user-data/uploads/fermer/2.mp4", "kicker": "FERMER MASLAHATI",
-   "hook": "Buqangizni to'g'ri parvarish qilyapsizmi?", "accent": ["to'g'ri"],
-   "cta": "Saqlab qo'ying va fermer do'stingizga yuboring", "cover_t": 1.5,
-   "cover_title": "Buqa parvarishi", "cover_sub": "DEHQON SIRLARI"},
- "f02_tovuq": {"src": "/mnt/user-data/uploads/fermer/3.MOV", "kicker": "FERMER MASLAHATI",
-   "hook": "Tovuqlaringiz kam tuxum qilyaptimi?", "accent": ["kam", "tuxum"],
-   "cta": "Saqlab qo'ying va fermer do'stingizga yuboring", "cover_t": 1.0,
-   "cover_title": "Tovuq parvarishi", "cover_sub": "KO'PROQ TUXUM SIRI"}
+ "f01_buqa": {
+  "src": "/mnt/user-data/uploads/fermer/2.mp4",
+  "kicker": "FERMER MASLAHATI",
+  "hook": "Buqangizni to'g'ri parvarish qilyapsizmi?",
+  "accent": [
+   "to'g'ri"
+  ],
+  "cta": "Saqlab qo'ying va fermer do'stingizga yuboring",
+  "cover_t": 1.5,
+  "cover_title": "Buqa parvarishi",
+  "cover_sub": "DEHQON SIRLARI"
+ },
+ "f02_tovuq": {
+  "src": "/mnt/user-data/uploads/fermer/3.MOV",
+  "kicker": "FERMER MASLAHATI",
+  "hook": "Tovuqlaringiz kam tuxum qilyaptimi?",
+  "accent": [
+   "kam",
+   "tuxum"
+  ],
+  "cta": "Saqlab qo'ying va fermer do'stingizga yuboring",
+  "cover_t": 1.0,
+  "cover_title": "Tovuq parvarishi",
+  "cover_sub": "KO'PROQ TUXUM SIRI"
+ },
+ "f03_qoy": {
+  "src": "/mnt/user-data/uploads/fermer/4.MOV",
+  "kicker": "FERMER MASLAHATI",
+  "hook": "Qo'ylaringiz tez semirsin desangiz…",
+  "accent": [
+   "tez",
+   "semirsin"
+  ],
+  "cta": "Saqlab qo'ying va fermer do'stingizga yuboring",
+  "cover_t": 1.0,
+  "cover_title": "Qo'y boqish",
+  "cover_sub": "TEZ SEMIRTIRISH SIRI"
+ }
 }
