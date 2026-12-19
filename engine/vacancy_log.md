@@ -1,6 +1,6 @@
 # Vakansiyalar tahlili — jurnal (eng yangisi tepada)
 
-## 2026-12-19 18:00 — 2 ta lid (52 ta post ko'rildi, 14 tasi kalit so'zga mos, 9 tasi yangi) → PROYEKT MENEJERLAR (sinovdagilar)
+## 2026-12-19 18:00 — 2 ta lid (53 ta post ko'rildi, 14 tasi kalit so'zga mos, 9 tasi yangi) → PROYEKT MENEJERLAR (sinovdagilar)
 📋 VAKANSIYALAR TAHLILI · 19-dekabr, 18:00
 (oxirgi 6 soat, 16 ta kanal. 17:30 dagi ro'yxatdan keyin 2 ta yangi lid)
 
