@@ -1,5 +1,27 @@
 # Vakansiyalar tahlili — jurnal (eng yangisi tepada)
 
+## 2026-12-19 18:00 — 2 ta lid (52 ta post ko'rildi, 14 tasi kalit so'zga mos, 9 tasi yangi) → PROYEKT MENEJERLAR (sinovdagilar)
+📋 VAKANSIYALAR TAHLILI · 19-dekabr, 18:00
+(oxirgi 6 soat, 16 ta kanal. 17:30 dagi ro'yxatdan keyin 2 ta yangi lid)
+
+1. iPOST — Sotuv bo'limi rahbari (ROP) + call-markaz operatori (4 mln + KPI) + sotuv menejeri (5–7 mln)
+Maosh (ROP): suhbatda kelishiladi. Ish turi postda yozilmagan.
+Talab: sotuv bo'limini boshqarish tajribasi, jamoa va reja bilan ishlash; operator va menejerga o'zbek va rus tili.
+Taklif: 10 Tizimlashtirish — skript, CRM, KPI, reja nazorati + kunlik hisobot boti (08). To'liq ROP emas, yangi sotuv bo'limiga tizimni o'rnatib beramiz.
+Aloqa: @menejer_shaxzoda · +998 77 161 88 82 · t.me/manavakansiya_uz/76444
+
+2. Najot Ta'lim (Andijon filiali) — SMM mentor, 5–8,5 mln, part time (joyida)
+Talab: SMM'da 2+ yil amaliy tajriba, kopirayting, target, mobilografiya, jamoa boshqarish.
+Taklif: 11 AI kurslar — SMM guruhlariga «AI bilan kontent» moduli yoki masofaviy master-klass; 02 SMM tajribamiz asosida.
+Aloqa: ariza havolasi https://topkan.uz/v/lnghAXndRx4qcb3Z · t.me/freelance_uzb/4779
+
+💡 MASLAHAT
+• iPOST birdan 3 ta sotuv lavozimini ochgan — sotuv bo'limini kengaytirayotgan bo'lishi mumkin. Birinchi savol: «Skript, CRM va KPI tizimingiz tayyormi?» Shundan keyin tizimlashtirishni taklif qiling.
+• Najot Ta'lim mentorni joyida izlayapti: xodim bo'lib emas, hamkor sifatida yozing (master-klass yoki modul).
+• FULFIL MCHJ (17:30 dagi 1-lid) bo'yicha yangi ma'lumot: montajchi maoshi $1000 gacha, masofaviy (t.me/hirelyuz/1741). Narx aytishda hisobga oling.
+
+✅ TOPSHIRIQ: 1 ta PM iPOST'ni, 1 ta PM Najot Ta'limni oladi va natijani shu guruhga yozadi (kim · kompaniya · natija). 17:30 dagi lidlar ham o'z kuchida.
+
 ## 2026-12-19 17:30 — 11 ta lid (3 ta onlayn) → PROYEKT MENEJERLAR (sinovdagilar)
 1. 🔥 FULFIL MCHJ — Video montajor (ONLINE). Taklif: 06 montaj. Aloqa: @mamatov05 · t.me/rizqimuz/10757
 2. 🔥 Romi Marketing Agency — SMM menejer, 7–10 mln (onlayn ham). Taklif: 02 SMM, subpodryad. Aloqa: Google-forma · t.me/FaqatOnlayn/2983
