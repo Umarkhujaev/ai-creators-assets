@@ -1,5 +1,26 @@
 # Vakansiyalar tahlili — jurnal (eng yangisi tepada)
 
+## 2026-12-20 18:00 — 2 ta lid + 1 ta aloqa yangilanishi (6 soat, 40 ta post ko'rildi, 10 tasi kalit so'zga mos) → PROYEKT MENEJERLAR (sinovdagilar)
+📋 Vakansiyalar · 20-dekabr, 18:00
+
+1. One Team marketing agentligi — SMM mutaxassisi, 6 mln dan, ofis, kamerada gapirish shart
+Taklif: SMM + brend face (agentlikka hamkor jamoa sifatida)
+Aloqa: @turayev99 · +998 95 797 01 10
+[manba: freelancer_Uzbek/11315]
+
+2. Mars IT School — Backend mentor (AI bilan ishlay oladigan), 3,3–10 mln, ofis
+Taklif: AI kurslar — vibe coding bo'yicha master-klass
+Aloqa: https://hirely.uz/j/7SVM8K
+[manba: hirelyuz/1744]
+
+📞 NEOSOCILA (13:00 dagi lid, montaj $600 + SMM $1000) aloqasi topildi: @mr_ikhromovich · +998 90 008 29 00
+[manba: freelancer_Uzbek/11313]
+
+💡 Avval NEOSOCILA'ga yozing: byudjeti aniq va bizga eng mosi. One Team portfolio so'ragan, birinchi xabardayoq namuna yuboring.
+✅ Har lidni 1 ta PM oladi, natijani shu yerga yozadi.
+
+(Takror, yuborilmadi: hirelyuz/1743, 1745 — NEOSOCILA; FaqatOnlayn/2985 — FULFIL; manavakansiya_uz/76494 — iPOST.)
+
 ## 2026-12-20 13:00 — 2 ta lid (19,2 soat, 70 ta post ko'rildi, 9 tasi kalit so'zga mos) → PROYEKT MENEJERLAR (sinovdagilar)
 📋 VAKANSIYALAR TAHLILI · 20-dekabr, 13:00
 (19-dekabr 18:00 dan beri, 16 ta kanal. Yakshanba, e'lon kam: 1 ta asosiy va 1 ta ehtimoliy lid)
