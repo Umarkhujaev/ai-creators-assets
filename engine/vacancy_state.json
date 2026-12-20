@@ -63,5 +63,13 @@
   "Najot Ta'lim (Andijon)"
  ],
  "last_sent": "2026-12-19T18:00+05:00",
- "first_digest": "19-dek 17:30: 11 ta lid (3 ta onlayn), aloqa ma'lumotlari bilan."
+ "first_digest": "19-dek 17:30: 11 ta lid (3 ta onlayn), aloqa ma'lumotlari bilan.",
+ "missed_runs": [
+  {
+   "slot": "2026-12-20T08:00+05:00",
+   "reason": "kompyuter (Claude desktop ilovasi) ulanmagan, kanallar o'qilmadi, guruhga hech narsa yuborilmadi"
+  }
+ ],
+ "catch_up_from": "2026-12-19T18:00+05:00",
+ "catch_up_note": "Keyingi ishga tushishda __vacScan(soat) ni shu vaqtdan hozirgacha bo'lgan soatga teng oling (odatiy 6 emas). Muvaffaqiyatli skanerdan keyin catch_up_from, catch_up_note va missed_runs ni o'chiring."
 }

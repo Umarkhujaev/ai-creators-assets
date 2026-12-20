@@ -1,5 +1,8 @@
 # Vakansiyalar tahlili — jurnal (eng yangisi tepada)
 
+## 2026-12-20 08:00 — tahlil qilinmadi (0 ta post ko'rildi)
+Ishga tushish 10:07 ga surildi, kompyuter ulanmagan edi: Telegram Web ochilmadi, guruhga hech narsa yuborilmadi. Keyingi safar 19-dek 18:00 dan beri chiqqan e'lonlar ham ko'rilsin (vacancy_state.json → catch_up_from).
+
 ## 2026-12-19 18:00 — 2 ta lid (53 ta post ko'rildi, 14 tasi kalit so'zga mos, 9 tasi yangi) → PROYEKT MENEJERLAR (sinovdagilar)
 📋 VAKANSIYALAR TAHLILI · 19-dekabr, 18:00
 (oxirgi 6 soat, 16 ta kanal. 17:30 dagi ro'yxatdan keyin 2 ta yangi lid)
