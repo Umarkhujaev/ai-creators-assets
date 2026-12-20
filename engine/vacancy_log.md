@@ -1,5 +1,27 @@
 # Vakansiyalar tahlili — jurnal (eng yangisi tepada)
 
+## 2026-12-20 13:00 — 2 ta lid (19,2 soat, 70 ta post ko'rildi, 9 tasi kalit so'zga mos) → PROYEKT MENEJERLAR (sinovdagilar)
+📋 VAKANSIYALAR TAHLILI · 20-dekabr, 13:00
+(19-dekabr 18:00 dan beri, 16 ta kanal. Yakshanba, e'lon kam: 1 ta asosiy va 1 ta ehtimoliy lid)
+
+1. NEOSOCILA — Video montajchi ($600) + SMM mutaxassisi ($1000)
+Ish turi: postda yozilmagan, manzil Olmazor City, ish vaqti kelishuv asosida.
+Talab: Senior daraja; SMM uchun Instagram, Telegram, Facebook; montaj uchun CapCut.
+Taklif: 02 SMM + 06 Video montaj — ikkita xodim o'rniga bitta masofaviy jamoa: kontent reja, yuritish va Reels montaji bir joyda.
+Aloqa: postdagi «Bog'lanish» tugmasi (telefon va username yozilmagan) · t.me/hirelyuz/1742
+
+2. INDOMED klinikasi (Yashnobod) — Community menejer, 4 mln, offline (ehtimoliy lid)
+Talab: klinika sharoitini tushunish, klinikada tajriba afzal. Vazifalari postda yozilmagan, avval aniqlashtiring.
+Taklif: ish izoh va xabarlarga javob berish bo'lsa — 08 Telegram bot / 07 AI yordamchi + 02 SMM. Xodim o'rniga emas, unga yordamchi sifatida.
+Aloqa: @dinaraalibekova · +998 95 980 91 49 · t.me/freelancer_Uzbek/11310
+
+💡 MASLAHAT
+• NEOSOCILA ikkala lavozimga jami $1600 ajratgan — narx aytishda shu chegarani hisobga oling. Birinchi savol: «Masofaviy jamoa bilan ishlashga tayyormisiz yoki ofisda bo'lish shartmi?»
+• Ular Senior izlayapti: birinchi xabardayoq 2–3 ta tayyor Reels va yuritilgan profil namunasini yuboring.
+• INDOMED'ga narx aytishdan oldin so'rang: «Community menejer aynan nima ish qiladi?» Javobga qarab taklif qiling.
+
+✅ TOPSHIRIQ: 1 ta PM NEOSOCILA'ni, 1 ta PM INDOMED'ni oladi va natijani shu guruhga yozadi (kim · kompaniya · natija). Kechagi lidlardan javob kelmaganlariga bugun qayta yozing.
+
 ## 2026-12-20 08:00 — tahlil qilinmadi (0 ta post ko'rildi)
 Ishga tushish 10:07 ga surildi, kompyuter ulanmagan edi: Telegram Web ochilmadi, guruhga hech narsa yuborilmadi. Keyingi safar 19-dek 18:00 dan beri chiqqan e'lonlar ham ko'rilsin (vacancy_state.json → catch_up_from).
 
