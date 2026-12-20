@@ -11,9 +11,23 @@ Aloqa: @segment_mijozlar · +998 93 169 30 70 · Instagram: @ai_tadbirkor, @ai_s
 1. Telegram Web (WORKFLOW.md 5.0 boot) → `wk_helpers.js` + `vacancy.js` ni o'rnating.
 2. `await __vacScan(soat)` — 08:00 da 14 soat (tungi e'lonlar), 13:00 va 18:00 da 6 soat. `__vacList(0,40)` bilan o'qing.
 3. `vacancy_state.json` → `sent` dagi (kanal/id) va bir xil kompaniyaning dublikat (cross-post) e'lonlarini o'tkazib yuboring. "xodim topildi" / yopilgan e'lonlar, rezyumelar, kurs reklamalari, foydali postlar, call-operator/sotuvchi kabi bizga mos bo'lmagan ishlar — o'tkazing.
-4. Har mos e'lon: kompaniya — lavozim, maosh, ish turi (ONLINE/ofis) · Talab (1 qator) · Taklif (xizmat raqami + qisqa yondashuv) · Aloqa (@username, telefon, forma yoki "postdagi «Bog'lanish» tugmasi") + t.me/<kanal>/<id>. Onlayn/masofaviylar 🔥 bilan birinchi. Ko'pi bilan 12 ta.
-5. Oxirida 💡 MASLAHAT (2–4 qator: qanday yondashish, eng katta lid, agentliklar = hamkor) va ✅ TOPSHIRIQ (har PM 2–3 lid oladi, natijani guruhga yozadi). Oddiy matn, ≤ 3800 belgi.
-6. Mos e'lon bo'lmasa — yubormang (jim). `await __pmSend(matn)`.
-7. `vacancy_state.json` ga yuborilganlarni yozib, yuborilgan to'liq matnni `engine/vacancy_log.md` ning TEPASIGA (sana-soat sarlavhasi bilan) qo'shing va push qiling. Mos e'lon bo'lmasa ham logga bitta qator yozing: "<sana soat> — yangi mos e'lon yo'q (N ta post ko'rildi)".
+4. **QISQA FORMAT (foydalanuvchi talabi, 20-dek 2026).** Har lid ko'pi bilan 3 qator:
+   `1. 🔥 Kompaniya — lavozim, maosh, onlayn/ofis`
+   `Taklif: 1 ta qisqa ibora (xizmat nomi)`
+   `Aloqa: @username · telefon`
+   Vakansiya manbasini YOZMANG: kanal nomi, t.me/<kanal>/<id> havolasi, "16 ta kanal", "N ta post ko'rildi" kabi gaplar kerak emas. Yagona istisno: postda boshqa aloqa umuman bo'lmasa (faqat «Bog'lanish» tugmasi), Aloqa qatorida post havolasini bering. "Talab" qatori kerak emas; faqat hal qiluvchi shart bo'lsa, 1-qatorga 2–3 so'z qo'shing. Onlayn/masofaviylar 🔥 bilan birinchi. Ko'pi bilan 12 ta.
+5. Sarlavha 1 qator: `📋 Vakansiyalar · 21-dekabr, 13:00`. Oxirida `💡` bilan 1 ta maslahat (1–2 qisqa gap) va `✅` bilan 1 qator topshiriq. Oddiy matn; 1–3 ta lid uchun taxminan 600 belgi, hech qachon 2000 dan oshmasin. Manba (kanal/id) faqat `vacancy_state.json` va `vacancy_log.md` da saqlanadi. Eski jurnaldagi uzun xabarlar namuna emas.
+   Namuna:
+   ```
+   📋 Vakansiyalar · 20-dekabr, 13:00
 
-Namuna: 19-dek 17:30 da yuborilgan birinchi tahlil (vacancy_state.json → first_digest).
+   1. INDOMED klinikasi — Community menejer, 4 mln, ofis
+   Taklif: Telegram bot + SMM
+   Aloqa: @dinaraalibekova · +998 95 980 91 49
+
+   💡 Avval vazifasini aniqlang, keyin narx ayting.
+   ✅ 1 ta PM oladi, natijani shu yerga yozadi.
+   ```
+6. Mos e'lon bo'lmasa — yubormang (jim). `await __pmSend(matn)`.
+7. `vacancy_state.json` ga yuborilganlarni yozib, yuborilgan to'liq matnni (har lid yoniga manba kanal/id ni ham qo'shib) `engine/vacancy_log.md` ning TEPASIGA (sana-soat sarlavhasi bilan) qo'shing va push qiling. Mos e'lon bo'lmasa ham logga bitta qator yozing: "<sana soat> — yangi mos e'lon yo'q (N ta post ko'rildi)".
+
