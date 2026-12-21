@@ -1,5 +1,39 @@
 # Vakansiyalar tahlili — jurnal (eng yangisi tepada)
 
+## 2026-12-21 18:00 — 5 ta lid (8,5 soat, 63 ta post ko'rildi, 14 tasi kalit so'zga mos) → PROYEKT MENEJERLAR (sinovdagilar)
+(Ishga tushish 21:05 ga surildi, taxminan 21:10 da yuborildi. 13:46 dan beri chiqqan hamma e'lon ko'rildi.)
+📋 Vakansiyalar · 21-dekabr, 21:10
+
+1. OSCAR — kontent maker va marketing menejeri, maosh yozilmagan
+Taklif: Kontent + SMM (bitta masofaviy jamoa)
+Aloqa: @oscar_rekruter
+[manba: freelancer_Uzbek/11324, hirelyuz/1750]
+
+2. erpilic.uz — brandface, 3–4 mln, haftada 2 kun syomka, Toshkent, 20–30 yosh
+Taklif: Brend face + ssenariy va montaj
+Aloqa: @rmx571
+[manba: rizqimuz/10763]
+
+3. Golden Team — mobilograf (futbol kontenti), maosh kelishiladi, Toshkent
+Taklif: Real video + Reels montaji
+Aloqa: @Muhammadnodir_qayumov
+[manba: freelancer_Uzbek/11322, hirelyuz/1747]
+
+4. Rimark marketing agentligi — SMM menejer, 5 mln dan, Toshkent
+Taklif: SMM (agentlikka hamkor jamoa sifatida)
+Aloqa: https://hirely.uz/j/B3TJKF
+[manba: hirelyuz/1751]
+
+5. Registan Lc — web dizayner/dasturchi, 5 mln, 14:00–20:00, Toshkent
+Taklif: Dasturlash (sayt, loyiha asosida)
+Aloqa: https://hirely.uz/j/YWCMNT
+[manba: hirelyuz/1749]
+
+💡 Avval OSCAR'ga yozing: ikkala lavozimni bitta jamoa yopishi mumkin. OSCAR va Golden Team portfolio so'ragan, birinchi xabarga @segment_mantaj havolasini qo'shing.
+✅ Har lidni 1 ta PM oladi, natijani shu yerga yozadi.
+
+(Yuborilmadi: manavakansiya_uz/76565 — iPOST takrori; freelancer_Uzbek/11321 — klining takrori; hirelyuz/1746 — Bloomshop takrori; hirelyuz/1748 — Neo Group, kazino/betting tahlilchisi; LIBRONIC — sotuv menejeri; teamwork_uz/2815 — maqola.)
+
 ## 2026-12-21 13:00 — 2 ta lid (20 soat, 84 ta post ko'rildi, 9 tasi kalit so'zga mos) → PROYEKT MENEJERLAR (sinovdagilar)
 (13:46 da yuborildi. 21-dek 08:00 tahlili jurnalda va guruhda yo'q, shuning uchun 20-dek 18:00 dan beri hammasi ko'rildi.)
 📋 Vakansiyalar · 21-dekabr, 13:00
