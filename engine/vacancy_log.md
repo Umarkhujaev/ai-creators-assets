@@ -1,7 +1,7 @@
 # Vakansiyalar tahlili — jurnal (eng yangisi tepada)
 
 ## 2026-12-21 18:00 — 5 ta lid (8,5 soat, 63 ta post ko'rildi, 14 tasi kalit so'zga mos) → PROYEKT MENEJERLAR (sinovdagilar)
-(Ishga tushish 21:05 ga surildi, taxminan 21:10 da yuborildi. 13:46 dan beri chiqqan hamma e'lon ko'rildi.)
+(Ishga tushish 21:05 ga surildi, 21:08 da yuborildi. 13:46 dan beri chiqqan hamma e'lon ko'rildi.)
 📋 Vakansiyalar · 21-dekabr, 21:10
 
 1. OSCAR — kontent maker va marketing menejeri, maosh yozilmagan
