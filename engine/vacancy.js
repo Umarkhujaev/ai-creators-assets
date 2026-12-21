@@ -10,7 +10,7 @@ window.__vacScan=async(hours=6)=>{const since=Date.now()/1000-hours*3600; const 
   for(const p of peers){ const c=chats.find(x=>String(x.id)===String(p.channel_id)); if(!c) continue; try{
     const h=await __api('messages.getHistory',{peer:p,offset_id:0,offset_date:0,add_offset:0,limit:100,max_id:0,min_id:0,hash:0});
     const ms=(h.messages||[]).filter(m=>m.date>=since&&m.message); stats[c.username||c.title]=ms.length;
-    for(const m of ms){ if(!__VAC_KW.test(m.message)) continue; const btn=(m.reply_markup?.rows||[]).flatMap(r=>r.buttons.map(b=>b.url||'')).filter(Boolean);
+    for(const m of ms){ if(!__VAC_KW.test(m.message)) continue; const btn=(m.reply_markup?.rows||[]).flatMap(r=>r.buttons.map(b=>b.url||b.type?.url||'')).filter(Boolean);
       const ct=[...new Set(m.message.match(__VAC_CT)||[])].filter(x=>!/(_ads|admin|shablon|_chat)$/i.test(x)&&x.toLowerCase()!=='@'+(c.username||'').toLowerCase());
       __VAC.push({ch:c.username||String(c.id), id:m.id, d:m.date, t:m.message, contacts:[...ct,...btn]}); }
   }catch(e){stats[c.title]='ERR '+(e?.type||e)} }

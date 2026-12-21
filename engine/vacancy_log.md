@@ -1,5 +1,24 @@
 # Vakansiyalar tahlili — jurnal (eng yangisi tepada)
 
+## 2026-12-21 13:00 — 2 ta lid (20 soat, 84 ta post ko'rildi, 9 tasi kalit so'zga mos) → PROYEKT MENEJERLAR (sinovdagilar)
+(13:46 da yuborildi. 21-dek 08:00 tahlili jurnalda va guruhda yo'q, shuning uchun 20-dek 18:00 dan beri hammasi ko'rildi.)
+📋 Vakansiyalar · 21-dekabr, 13:00
+
+1. Bloomshop — Full Stack dasturchi (PHP/JS), 15–19 mln, Toshkent, 3+ yil tajriba va rus tili
+Taklif: Dasturlash (loyiha asosida, masofaviy jamoa)
+Aloqa: https://hirely.uz/j/BWHQYB
+[manba: hirelyuz/1746]
+
+2. Klining kompaniyasi — call operator, haftasiga 2–3 marta videoda chiqadi, 4–7 mln, ofis
+Taklif: Telegram bot + Reels (kontent va montaj)
+Aloqa: @rukhss_ora
+[manba: rizqimuz/10760, ehtimoliy lid]
+
+💡 Bloomshop'dan avval masofaviy jamoa bilan ishlashini so'rang. Klining xodim izlayapti: o'rniga emas, unga yordamchi sifatida bot va tayyor Reels taklif qiling.
+✅ Har lidni 1 ta PM oladi, natijani shu yerga yozadi.
+
+(Yuborilmadi: manavakansiya_uz/76529 — iPOST takrori; qolgan mos kelganlar call-operator, reklama yoki maqola.)
+
 ## 2026-12-20 18:00 — 2 ta lid + 1 ta aloqa yangilanishi (6 soat, 40 ta post ko'rildi, 10 tasi kalit so'zga mos) → PROYEKT MENEJERLAR (sinovdagilar)
 📋 Vakansiyalar · 20-dekabr, 18:00
 
