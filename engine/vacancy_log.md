@@ -1,5 +1,29 @@
 # Vakansiyalar tahlili — jurnal (eng yangisi tepada)
 
+## 2026-12-22 18:00 — 3 ta lid (7 soat, 60 ta post ko'rildi, 22 tasi kalit so'zga mos) → PROYEKT MENEJERLAR (sinovdagilar)
+(Ishga tushish 20:14 ga surildi, 20:16 da yuborildi. 13:31 dan beri chiqqan e'lonlar ko'rildi.)
+📋 Vakansiyalar · 22-dekabr, 20:16
+
+1. UNICORP MCHJ — SMM menejer yordamchisi, 10–15 mln, ofis, Toshkent, 2 yil tajriba
+Taklif: SMM + target (kontent reja, Reels, reklama)
+Aloqa: @unicorp_admin
+[manba: freelancer_Uzbek/11338, kasbdoruz/5889, rizqimuz/10767]
+
+2. Deadline marketing agentligi — video montajor, 8–9 mln gacha, ofis, Yashnobod, 6/1
+Taklif: Video montaj + ssenariy (ssenariy uchun Junior PM ham izlashyapti)
+Aloqa: @deadline_mp
+[manba: freelancer_Uzbek/11336, hirelyuz/1758, marketingdaishla/2146; Junior PM: freelancer_Uzbek/11337, marketingdaishla/2148]
+
+3. CLASS A RECRUITING — Full Stack Developer (AI/Agentic Coding), shartlar yozilmagan
+Taklif: Dasturlash + vibe coding
+Aloqa: https://hirely.uz/j/GGDX5G
+[manba: hirelyuz/1757]
+
+💡 UNICORP'ga SMM'ni masofaviy paket (reja + Reels + reklama) qilib taklif qiling, Deadline'ga montaj namunalari bilan yozing. 13:30 dagi mehmonxona e'loni uchun qo'shimcha aloqa: @lavandahotels.
+✅ Har lidni 1 ta PM oladi, natijani shu yerga yozadi.
+
+(Yuborilmadi: freelancer_Uzbek/11335 — mehmonxona mobilografi ($300), 13:30 da rizqimuz/10765 orqali yuborilgan, faqat yangi aloqa @lavandahotels maslahatga qo'shildi; hirelyuz/1756 va freelancer_Uzbek/11332 — Ta'lim loyihasi videooperator, 19-dek yuborilgan; manavakansiya_uz/76624 — iPOST takrori; marketingbolimi/5629 — maqola; ish_qidiring/12097 — reklama; joblinkuz ZIN-NUR, BIOSHA, eshik savdosi, Biogenica call-markaz, silikon savdosi — sotuv/operator; ish_kerak_edu/6634 — arab tili o'qituvchisi.)
+
 ## 2026-12-22 13:00 — 2 ta lid (6 soat, 42 ta post ko'rildi, 9 tasi kalit so'zga mos) → PROYEKT MENEJERLAR (sinovdagilar)
 (Ishga tushish 13:28 ga surildi, 13:31 da yuborildi.)
 📋 Vakansiyalar · 22-dekabr, 13:30
