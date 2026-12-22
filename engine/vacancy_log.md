@@ -1,5 +1,19 @@
 # Vakansiyalar tahlili — jurnal (eng yangisi tepada)
 
+## 2026-12-22 08:00 — 1 ta lid (14 soat, 46 ta post ko'rildi, 10 tasi kalit so'zga mos) → PROYEKT MENEJERLAR (sinovdagilar)
+(Ishga tushish 09:21 ga surildi, 09:25 da yuborildi.)
+📋 Vakansiyalar · 22-dekabr, 09:25
+
+1. UYSOT TEAM — PHP/Laravel backend dasturchi (Middle), 15 mln gacha, Toshkent, 6/1
+Taklif: Dasturlash (ERP/CRM modullari, loyiha asosida)
+Aloqa: https://hirely.uz/j/D9CHTZ
+[manba: hirelyuz/1752]
+
+💡 Ular shtatga xodim izlayapti: avval loyiha yoki autsors formatiga ochiqligini so'rang.
+✅ 1 ta PM oladi, natijani shu yerga yozadi.
+
+(Yuborilmadi: hirelyuz/1750, hirelyuz/1751, rizqimuz/10763 — kecha yuborilgan; manavakansiya_uz/76592 — iPOST takrori (ROP/operator/sotuv); manavakansiya_uz/76593 — SMM Academy onlayn administrator; rizqimuz/10764 — marketing agentligiga sotuv menejeri; manavakansiya_uz/76603, 76596 — call-markaz; FaqatOnlayn/2986 — foydali post; qolganlari sotuvchi, operator, kuryer va h.k.)
+
 ## 2026-12-21 18:00 — 5 ta lid (8,5 soat, 63 ta post ko'rildi, 14 tasi kalit so'zga mos) → PROYEKT MENEJERLAR (sinovdagilar)
 (Ishga tushish 21:05 ga surildi, 21:08 da yuborildi. 13:46 dan beri chiqqan hamma e'lon ko'rildi.)
 📋 Vakansiyalar · 21-dekabr, 21:10
