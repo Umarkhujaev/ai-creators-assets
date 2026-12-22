@@ -1,5 +1,24 @@
 # Vakansiyalar tahlili — jurnal (eng yangisi tepada)
 
+## 2026-12-22 13:00 — 2 ta lid (6 soat, 42 ta post ko'rildi, 9 tasi kalit so'zga mos) → PROYEKT MENEJERLAR (sinovdagilar)
+(Ishga tushish 13:28 ga surildi, 13:31 da yuborildi.)
+📋 Vakansiyalar · 22-dekabr, 13:30
+
+1. Welmar Distribution — SMM mutaxassisi, 7 mln, Toshkent, haftasiga 4 kun 10:00–16:00, kamerada chiqish shart
+Taklif: SMM + brend face (kontent va syomka bilan)
+Aloqa: https://hirely.uz/j/FEVRHM
+[manba: hirelyuz/1755]
+
+2. Mehmonxona (nomi yozilmagan) — mobilograf (Instagram Reels), $300, ofis, Toshkent, 6 oy tajriba
+Taklif: Real video + Reels montaji
+Aloqa: @Saidjon_Saidkamolov
+[manba: rizqimuz/10765]
+
+💡 Welmar'ga SMM'ni masofaviy, syomkani haftada 1 kun joyida qilishni taklif qiling. Mehmonxonaga Reels namunalari bilan yozing.
+✅ Har lidni 1 ta PM oladi, natijani shu yerga yozadi.
+
+(Yuborilmadi: kasbdoruz/5885 — Ta'lim loyihasi (@behru_zssem) videooperator, 19-dek yuborilgan; freelancer_Uzbek/11328 — erpilic.uz takrori; hirelyuz/1753 Bellissimo va hirelyuz/1754 SOFTTEAM PRO — DevOps, bizning xizmat emas; manavakansiya_uz/76614 — sotuv menejeri; manavakansiya_uz/76603 — call-markaz; marketingbolimi/5628 — maqola; FaqatOnlayn/2986 — foydali post; qolganlari sotuvchi, operator, administrator va h.k.)
+
 ## 2026-12-22 08:00 — 1 ta lid (14 soat, 46 ta post ko'rildi, 10 tasi kalit so'zga mos) → PROYEKT MENEJERLAR (sinovdagilar)
 (Ishga tushish 09:21 ga surildi, 09:25 da yuborildi.)
 📋 Vakansiyalar · 22-dekabr, 09:25
