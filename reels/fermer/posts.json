@@ -36,5 +36,30 @@
   "cover_t": 1.0,
   "cover_title": "Qo'y boqish",
   "cover_sub": "TEZ SEMIRTIRISH SIRI"
+ },
+ "f04_qoy_zotlari": {
+  "src": "/home/claude/fermer/src/IMG_8106.MOV",
+  "kicker": "FERMER MASLAHATI",
+  "hook": "Qaysi qo'y zoti sizga mos keladi?",
+  "accent": [
+   "zoti",
+   "mos"
+  ],
+  "cta": "Saqlab qo'ying va fermer do'stingizga yuboring",
+  "cover_t": 38.0,
+  "cover_title": "Qo'y zotlari",
+  "cover_sub": "QAYSI BIRINI TANLAYSIZ?"
+ },
+ "f05_qoy_foydasi": {
+  "src": "/home/claude/fermer/src/IMG_8311.MOV",
+  "kicker": "FERMER MASLAHATI",
+  "hook": "Qo'yning hech narsasi isrof bo'lmaydi!",
+  "accent": [
+   "isrof"
+  ],
+  "cta": "Saqlab qo'ying va do'stlaringizga yuboring",
+  "cover_t": 3.7,
+  "cover_title": "Qo'yning foydasi",
+  "cover_sub": "HECH NARSASI ISROF BO'LMAYDI"
  }
 }
