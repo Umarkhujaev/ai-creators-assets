@@ -1,39 +1,40 @@
 {
- "ready": [],
+ "ready": [
+  {
+   "slug": "f05_qoy_foydasi",
+   "n": 5,
+   "src": "IMG_8311.MOV",
+   "mp4": "f05_qoy_foydasi.mp4",
+   "cover": "f05_qoy_foydasi_cover.jpg",
+   "caption": "f05_qoy_foydasi",
+   "dur": 44
+  }
+ ],
  "posted": [],
- "skipped": [],
+ "skipped": [
+  {
+   "src": "lv_0_20260912224117.mp4",
+   "note": "IMG_9177.MOV ning boshqa versiyasi (dublikat)"
+  },
+  {
+   "src": "lv_0_20260912224554.mp4",
+   "note": "IMG_9101.MOV ning boshqa versiyasi (dublikat)"
+  },
+  {
+   "src": "lv_0_20260912225018.mp4",
+   "note": "IMG_8836.MOV ning boshqa versiyasi (dublikat)"
+  },
+  {
+   "src": "IMG_8377.MOV",
+   "note": "IMG_8418.MOV ning boshqa versiyasi (dublikat)"
+  }
+ ],
  "done_sources": [
-  "1.mp4",
   "2.mp4",
   "3.MOV",
   "4.MOV",
   "IMG_8106.MOV",
-  "IMG_8180.MOV",
-  "IMG_8249.MOV",
-  "IMG_8311.MOV",
-  "IMG_8353.MOV",
-  "IMG_8377.MOV",
-  "IMG_8417.MOV",
-  "IMG_8418.MOV",
-  "IMG_8442.MOV",
-  "IMG_8478.MOV",
-  "IMG_8511.MOV",
-  "IMG_8569.MOV",
-  "IMG_8621.MOV",
-  "IMG_8835.MOV",
-  "IMG_8836.MOV",
-  "IMG_8845.MOV",
-  "IMG_8914.MOV",
-  "IMG_8987.MOV",
-  "IMG_9101.MOV",
-  "IMG_9177.MOV",
-  "IMG_9209.MOV",
-  "IMG_9226.MOV",
-  "IMG_9393.MOV",
-  "lv_0_20260410131001.mp4",
-  "lv_0_20260912224117.mp4",
-  "lv_0_20260912224554.mp4",
-  "lv_0_20260912225018.mp4"
+  "IMG_8311.MOV"
  ],
  "pending_review": [
   {
@@ -63,9 +64,15 @@
    "n": 3,
    "suggest": "2026-12-20T20:00+05:00",
    "sent_at": "2026-12-19T15:07+05:00"
+  },
+  {
+   "slug": "f04_qoy_zotlari",
+   "n": 4,
+   "suggest": "2026-12-22T20:00+05:00",
+   "sent_at": "2026-12-22T20:20+05:00"
   }
  ],
- "next_suggest": "2026-12-21T09:00+05:00",
+ "next_suggest": "2026-12-23T09:00+05:00",
  "mode": "Botga yuborish (foydalanuvchi Instagram'ga o'zi joylaydi). Zapier/Meta ulanmagan.",
  "sent_originals": [
   {
@@ -255,5 +262,39 @@
    "note": "#11 videoning boshqa versiyasi"
   }
  ],
- "history_note": "19-dek 15:10–17:00: foydalanuvchi so'roviga ko'ra papkadagi barcha videolar ASL holida (o'zgartirilmasdan) muqova fayli va izoh bilan @segment_SMM_bot ga yuborildi (v01–v31, manifest: reels/fermer/orig/manifest.json). Tavsiya qilingan jadval: 20-dek 09:00 dan kuniga 2 ta (09:00, 20:00)."
+ "history_note": "19-dek 15:10–17:00: foydalanuvchi so'roviga ko'ra papkadagi barcha videolar ASL holida (o'zgartirilmasdan) muqova fayli va izoh bilan @segment_SMM_bot ga yuborildi (v01–v31, manifest: reels/fermer/orig/manifest.json). Tavsiya qilingan jadval: 20-dek 09:00 dan kuniga 2 ta (09:00, 20:00). | 22-dek: done_sources endi faqat MONTAJ qilingan manbalar (tiniq Reels); asl holida yuborilganlar raw_sent_sources da. Manbalarni repo'dagi orig/vNN bo'laklaridan yig'ish mumkin (cat part0* > fayl) — qurilmadan staging shart emas.",
+ "raw_sent_sources": [
+  "1.mp4",
+  "2.mp4",
+  "3.MOV",
+  "4.MOV",
+  "IMG_8106.MOV",
+  "IMG_8180.MOV",
+  "IMG_8249.MOV",
+  "IMG_8311.MOV",
+  "IMG_8353.MOV",
+  "IMG_8377.MOV",
+  "IMG_8417.MOV",
+  "IMG_8418.MOV",
+  "IMG_8442.MOV",
+  "IMG_8478.MOV",
+  "IMG_8511.MOV",
+  "IMG_8569.MOV",
+  "IMG_8621.MOV",
+  "IMG_8835.MOV",
+  "IMG_8836.MOV",
+  "IMG_8845.MOV",
+  "IMG_8914.MOV",
+  "IMG_8987.MOV",
+  "IMG_9101.MOV",
+  "IMG_9177.MOV",
+  "IMG_9209.MOV",
+  "IMG_9226.MOV",
+  "IMG_9393.MOV",
+  "lv_0_20260410131001.mp4",
+  "lv_0_20260912224117.mp4",
+  "lv_0_20260912224554.mp4",
+  "lv_0_20260912225018.mp4"
+ ],
+ "next_n": 6
 }

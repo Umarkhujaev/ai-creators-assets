@@ -7,7 +7,9 @@ Jadval: kuniga 2 ta — **09:00** va **20:00** (Asia/Tashkent). **Rejim (19-dek 
 - `ready`: tayyor (montaj qilingan) videolar navbati: slug, mp4, cover, caption kaliti.
 - `posted`: joylangan (slug, vaqt, media_id).
 - `skipped`: mavzusi aniq bo'lmagani uchun o'tkazilgan fayllar (foydalanuvchidan so'raladi).
-- `done_sources`: ishlangan manba fayllar.
+- `done_sources`: MONTAJ qilingan (tiniq Reels) manba fayllar. `raw_sent_sources` — 19-dek asl holida yuborilganlar (qayta montaj qilish mumkin).
+- Manba olish: avval repo'dagi `orig/vNN/*.partNN` ni yig'ing (`cat part0* > /home/claude/fermer/src/<nom>`; `orig/manifest.json` da vNN↔nom); qurilma papkasi ro'yxatlanmasa ham ishlaydi.
+- `make.py` `/home/claude/fermer/posts.json` ni o'qiydi — avval `cp posts.json /home/claude/fermer/`; posts.json dagi `src` → `/home/claude/fermer/src/<nom>`.
 
 ## Montaj (make.py)
 1. `device_stage_files` bilan keyingi manba faylni oling (sekin: 1 faylga 1-3 daqiqa, 3 daqiqalik limit — qayta chaqiring).
