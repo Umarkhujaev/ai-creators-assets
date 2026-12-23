@@ -1,5 +1,24 @@
 # Vakansiyalar tahlili — jurnal (eng yangisi tepada)
 
+## 2026-12-23 18:00 — 2 ta lid (6 soat, 51 ta post ko'rildi, 15 tasi kalit so'zga mos) → PROYEKT MENEJERLAR (sinovdagilar)
+(Ishga tushish 20:19 ga surildi, 20:25 da yuborildi.)
+📋 Vakansiyalar · 23-dekabr, 20:25
+
+1. Klinika (nomi yozilmagan) — SMM menejer (target bilan), $500+, ofis, Toshkent; ayol mobilograf ham kerak, $500+, full time emas
+Taklif: SMM + target, Reels syomka va montaj bitta paketda
+Aloqa: @f_9073
+[manba: SMM — freelancer_Uzbek/11348, rizqimuz/10774; mobilograf — freelancer_Uzbek/11345, rizqimuz/10772]
+
+2. Flutter Developer (Strong Junior/Middle) — kompaniya va shartlar yozilmagan, portfolio so'raladi
+Taklif: Mobil ilovani loyiha sifatida ishlab berish (dasturlash)
+Aloqa: https://hirely.uz/j/GBT4JX
+[manba: hirelyuz/1766]
+
+💡 Klinikaga ikki xodim o'rniga bitta jamoani taklif qiling: SMM va reklama masofaviy, syomka haftada 1–2 kun joyida.
+✅ Har lidni 1 ta PM oladi, natijani shu yerga yozadi.
+
+(Yuborilmadi: hirelyuz/1767, rizqimuz/10773 — Ta'lim loyihasi videooperator, 19-dek yuborilgan; freelancer_Uzbek/11346 — Klining brand face, bugun 09:20 da yuborilgan; hirelyuz/1765 — Ko'z Nuri, 15:10 da yuborilgan; manavakansiya_uz/76682 — SMM Academy onlayn administrator; manavakansiya_uz/76681 — iPOST ROP/operator/sotuv; manavakansiya_uz/76683, 76677, 76674, jobmarket_uz/4652 — call-markaz/sotuv.)
+
 ## 2026-12-23 13:00 — 1 ta lid (6 soat, 52 ta post ko'rildi, 16 tasi kalit so'zga mos) → PROYEKT MENEJERLAR (sinovdagilar)
 (Ishga tushish 15:06 ga surildi, 15:10 da yuborildi.)
 📋 Vakansiyalar · 23-dekabr, 15:10
