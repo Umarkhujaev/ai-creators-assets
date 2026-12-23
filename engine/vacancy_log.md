@@ -1,5 +1,24 @@
 # Vakansiyalar tahlili — jurnal (eng yangisi tepada)
 
+## 2026-12-23 08:00 — 2 ta lid (14 soat, 31 ta post ko'rildi, 11 tasi kalit so'zga mos) → PROYEKT MENEJERLAR (sinovdagilar)
+(Ishga tushish 09:12 ga surildi, 09:20 da yuborildi. GitHub raw brauzerdan ochilmadi — helperlar inline o'rnatildi.)
+📋 Vakansiyalar · 23-dekabr, 09:20
+
+1. ASKO (shina, disk, 80+ filial) — kontent-meyker, 15 mln, ofis, 6/1
+Taklif: Reels g'oya + syomka + montaj
+Aloqa: @askohr
+[manba: freelance_uzb/4781]
+
+2. Klining kompaniyasi — brand face (qiz), 2 mln dan, haftada 2 syomka, Toshkent
+Taklif: Brend face + ssenariy va Reels montaji
+Aloqa: @rukhss_ora
+[manba: rizqimuz/10769 — 21-dek call-operator e'lonidan alohida yangi vakansiya]
+
+💡 ASKO savol emas, portfolio so'rayapti: birinchi xabarda eng yaxshi 3–5 Reels'ni yuboring. Klining bilan 21-dekabrda yozishgan PM davom ettirsin.
+✅ Har lidni 1 ta PM oladi, natijani shu yerga yozadi.
+
+(Yuborilmadi: hirelyuz/1759, hirelyuz/1760, freelancer_Uzbek/11338, kasbdoruz/5889 — UNICORP, 22-dek yuborilgan; manavakansiya_uz/76652 — SAVOD call-markaz operatori; joblinkuz/8334 — ZIN-NUR sotuv menejeri; marketingbolimi/5630 — maqola; freelancer_Uzbek/11339 — reklama; teamwork_uz/2816 — vakansiya emas.)
+
 ## 2026-12-22 18:00 — 3 ta lid (7 soat, 60 ta post ko'rildi, 22 tasi kalit so'zga mos) → PROYEKT MENEJERLAR (sinovdagilar)
 (Ishga tushish 20:14 ga surildi, 20:16 da yuborildi. 13:31 dan beri chiqqan e'lonlar ko'rildi.)
 📋 Vakansiyalar · 22-dekabr, 20:16
