@@ -61,5 +61,31 @@
   "cover_t": 3.7,
   "cover_title": "Qo'yning foydasi",
   "cover_sub": "HECH NARSASI ISROF BO'LMAYDI"
+ },
+ "f06_mol_bozori": {
+  "src": "/home/claude/fermer/src/IMG_8180.MOV",
+  "kicker": "FERMER MASLAHATI",
+  "hook": "Mol bozoriga borishdan oldin buni ko'ring!",
+  "accent": [
+   "bozoriga",
+   "ko'ring!"
+  ],
+  "cta": "Saqlab qo'ying va fermer do'stingizga yuboring",
+  "cover_t": 49.0,
+  "cover_title": "Mol bozori",
+  "cover_sub": "QO'Y TANLASH SIRLARI"
+ },
+ "f07_qoy_daromad": {
+  "src": "/home/claude/fermer/src/IMG_8353.MOV",
+  "kicker": "FERMER MASLAHATI",
+  "hook": "Qo'y boqib daromad qilmoqchimisiz?",
+  "accent": [
+   "daromad"
+  ],
+  "cta": "Saqlab qo'ying va obuna bo'ling",
+  "cover_t": 11.5,
+  "cover_title": "Qo'y boqib daromad",
+  "cover_sub": "BOZORDAN — QO'RAGACHA",
+  "cta_y": 1630
  }
 }

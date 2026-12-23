@@ -8,6 +8,24 @@
    "cover": "f05_qoy_foydasi_cover.jpg",
    "caption": "f05_qoy_foydasi",
    "dur": 44
+  },
+  {
+   "slug": "f06_mol_bozori",
+   "n": 6,
+   "src": "IMG_8180.MOV",
+   "mp4": "f06_mol_bozori.mp4",
+   "cover": "f06_mol_bozori_cover.jpg",
+   "caption": "f06_mol_bozori",
+   "dur": 67
+  },
+  {
+   "slug": "f07_qoy_daromad",
+   "n": 7,
+   "src": "IMG_8353.MOV",
+   "mp4": "f07_qoy_daromad.mp4",
+   "cover": "f07_qoy_daromad_cover.jpg",
+   "caption": "f07_qoy_daromad",
+   "dur": 47
   }
  ],
  "posted": [],
@@ -34,7 +52,9 @@
   "3.MOV",
   "4.MOV",
   "IMG_8106.MOV",
-  "IMG_8311.MOV"
+  "IMG_8311.MOV",
+  "IMG_8180.MOV",
+  "IMG_8353.MOV"
  ],
  "pending_review": [
   {
@@ -296,5 +316,5 @@
   "lv_0_20260912224554.mp4",
   "lv_0_20260912225018.mp4"
  ],
- "next_n": 6
+ "next_n": 8
 }

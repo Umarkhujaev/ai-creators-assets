@@ -62,13 +62,13 @@ def hook_png(path, kicker, text, accent_word):
     im.save(path)
 
 
-def cta_png(path, text):
+def cta_png(path, text, y0=1290):
     W, H = 1080, 1920
     im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
     f = font(BOLD, 46)
     tw = d.textlength(text, font=f)
-    x0 = (W - tw) / 2 - 46; x1 = (W + tw) / 2 + 46; y0 = 1290; y1 = y0 + 104
+    x0 = (W - tw) / 2 - 46; x1 = (W + tw) / 2 + 46; y1 = y0 + 104
     d.rounded_rectangle((x0, y0, x1, y1), 52, fill=(20, 18, 16, 235))
     d.rounded_rectangle((x0, y0, x1, y1), 52, outline=ACC, width=4)
     d.text(((W - tw) / 2, y0 + 24), text, font=f, fill=(255, 255, 255))
@@ -108,7 +108,7 @@ def build(slug):
     dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", src]).decode())
     hook = f"{OUT}/{slug}_hook.png"; cta = f"{OUT}/{slug}_cta.png"
     hook_png(hook, p["kicker"], p["hook"], set(w.lower() for w in p["accent"]))
-    cta_png(cta, p["cta"])
+    cta_png(cta, p["cta"], p.get("cta_y", 1290))
     cover(src, p["cover_t"], f"{OUT}/{slug}_cover.jpg", p["cover_title"], p["cover_sub"])
     cs = max(dur - 3.2, 4)
     vf = ("[0:v]scale=1080:1920:force_original_aspect_ratio=increase:flags=lanczos,crop=1080:1920,fps=30,"
