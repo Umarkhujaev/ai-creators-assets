@@ -116,7 +116,7 @@
    "sent_at": "2026-12-22T20:20+05:00"
   }
  ],
- "next_suggest": "2026-12-23T20:00+05:00",
+ "next_suggest": "2026-12-24T09:00+05:00",
  "mode": "Botga yuborish (foydalanuvchi Instagram'ga o'zi joylaydi). Zapier/Meta ulanmagan.",
  "sent_originals": [
   {
@@ -306,7 +306,7 @@
    "note": "#11 videoning boshqa versiyasi"
   }
  ],
- "history_note": "19-dek 15:10–17:00: foydalanuvchi so'roviga ko'ra papkadagi barcha videolar ASL holida (o'zgartirilmasdan) muqova fayli va izoh bilan @segment_SMM_bot ga yuborildi (v01–v31, manifest: reels/fermer/orig/manifest.json). Tavsiya qilingan jadval: 20-dek 09:00 dan kuniga 2 ta (09:00, 20:00). | 22-dek: done_sources endi faqat MONTAJ qilingan manbalar (tiniq Reels); asl holida yuborilganlar raw_sent_sources da. Manbalarni repo'dagi orig/vNN bo'laklaridan yig'ish mumkin (cat part0* > fayl) — qurilmadan staging shart emas. | 23-dek 09:00 run: f06, f07 montaj qilindi; f05 yuborilmadi — kompyuter interneti juda sekin (~1.5 KB/s, raw.githubusercontent dan 15 KB 10.7 s), 43 MB video yuklanmadi. f05 ready boshida qoldi.",
+ "history_note": "19-dek 15:10–17:00: foydalanuvchi so'roviga ko'ra papkadagi barcha videolar ASL holida (o'zgartirilmasdan) muqova fayli va izoh bilan @segment_SMM_bot ga yuborildi (v01–v31, manifest: reels/fermer/orig/manifest.json). Tavsiya qilingan jadval: 20-dek 09:00 dan kuniga 2 ta (09:00, 20:00). | 22-dek: done_sources endi faqat MONTAJ qilingan manbalar (tiniq Reels); asl holida yuborilganlar raw_sent_sources da. Manbalarni repo'dagi orig/vNN bo'laklaridan yig'ish mumkin (cat part0* > fayl) — qurilmadan staging shart emas. | 23-dek 09:00 run: f06, f07 montaj qilindi; f05 yuborilmadi — kompyuter interneti juda sekin (~1.5 KB/s, raw.githubusercontent dan 15 KB 10.7 s), 43 MB video yuklanmadi. f05 ready boshida qoldi. | 23-dek 20:00 run: f08_qovoq, f09_qish_qora montaj qilindi (make.py ga hook_y qo'shildi — f09 da hook pastda, yuzni yopmasin); IMG_8249 (Afrika safari) pending_review. f05 yana yuborilmadi — boshida 120 KB/s, keyin ~0.9 KB/s (293 KB 340 s), 43 MB yuklash 13 daqiqada boshlanmadi ham; yuklash to'xtatildi. f05 ready boshida.",
  "raw_sent_sources": [
   "1.mp4",
   "2.mp4",
