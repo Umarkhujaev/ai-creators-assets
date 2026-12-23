@@ -92,7 +92,7 @@
    "sent_at": "2026-12-22T20:20+05:00"
   }
  ],
- "next_suggest": "2026-12-23T09:00+05:00",
+ "next_suggest": "2026-12-23T20:00+05:00",
  "mode": "Botga yuborish (foydalanuvchi Instagram'ga o'zi joylaydi). Zapier/Meta ulanmagan.",
  "sent_originals": [
   {
@@ -282,7 +282,7 @@
    "note": "#11 videoning boshqa versiyasi"
   }
  ],
- "history_note": "19-dek 15:10–17:00: foydalanuvchi so'roviga ko'ra papkadagi barcha videolar ASL holida (o'zgartirilmasdan) muqova fayli va izoh bilan @segment_SMM_bot ga yuborildi (v01–v31, manifest: reels/fermer/orig/manifest.json). Tavsiya qilingan jadval: 20-dek 09:00 dan kuniga 2 ta (09:00, 20:00). | 22-dek: done_sources endi faqat MONTAJ qilingan manbalar (tiniq Reels); asl holida yuborilganlar raw_sent_sources da. Manbalarni repo'dagi orig/vNN bo'laklaridan yig'ish mumkin (cat part0* > fayl) — qurilmadan staging shart emas.",
+ "history_note": "19-dek 15:10–17:00: foydalanuvchi so'roviga ko'ra papkadagi barcha videolar ASL holida (o'zgartirilmasdan) muqova fayli va izoh bilan @segment_SMM_bot ga yuborildi (v01–v31, manifest: reels/fermer/orig/manifest.json). Tavsiya qilingan jadval: 20-dek 09:00 dan kuniga 2 ta (09:00, 20:00). | 22-dek: done_sources endi faqat MONTAJ qilingan manbalar (tiniq Reels); asl holida yuborilganlar raw_sent_sources da. Manbalarni repo'dagi orig/vNN bo'laklaridan yig'ish mumkin (cat part0* > fayl) — qurilmadan staging shart emas. | 23-dek 09:00 run: f06, f07 montaj qilindi; f05 yuborilmadi — kompyuter interneti juda sekin (~1.5 KB/s, raw.githubusercontent dan 15 KB 10.7 s), 43 MB video yuklanmadi. f05 ready boshida qoldi.",
  "raw_sent_sources": [
   "1.mp4",
   "2.mp4",
