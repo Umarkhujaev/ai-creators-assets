@@ -1,5 +1,19 @@
 # Vakansiyalar tahlili — jurnal (eng yangisi tepada)
 
+## 2026-12-23 13:00 — 1 ta lid (6 soat, 52 ta post ko'rildi, 16 tasi kalit so'zga mos) → PROYEKT MENEJERLAR (sinovdagilar)
+(Ishga tushish 15:06 ga surildi, 15:10 da yuborildi.)
+📋 Vakansiyalar · 23-dekabr, 15:10
+
+1. Ko'z Nuri klinikasi — Fullstack Developer, 7 mln dan + KPI, ofis, Toshkent (Mirzo Ulug'bek), 6/1
+Taklif: Sayt va ichki tizimni loyiha sifatida ishlab chiqish (dasturlash)
+Aloqa: @HRGUmidakoznuri · +998 87 903 83 30
+[manba: hirelyuz/1765, freelancer_Uzbek/11343, kasbdoruz/5890]
+
+💡 Ular shtatga dasturchi izlayapti: avval qaysi tizim kerakligini so'rang, keyin masofaviy loyiha + qo'llab-quvvatlashni taklif qiling.
+✅ 1 ta PM oladi, natijani shu yerga yozadi.
+
+(Yuborilmadi: marketingdaishla/2150 — ASKO, 09:20 da yuborilgan; hirelyuz/1761 — Deadline proyekt menejeri, 22-dek aytilgan; hirelyuz/1764 — Leaders Academy frontend o'qituvchisi; hirelyuz/1762 — robototexnika o'qituvchisi; hirelyuz/1763 — tizim administratori; ish_qidiring/12108 — Photoshop/Corel dizayner, Kogon ofis; freelancer_Uzbek/11344, 11341, manavakansiya_uz/76669, 76664 — sotuv/call-markaz; freelancer_Uzbek/11342 — rezyume; FaqatOnlayn/2988 — kurs reklamasi; teamwork_uz/2842, 2844, marketingbolimi/5633 — maqola.)
+
 ## 2026-12-23 08:00 — 2 ta lid (14 soat, 31 ta post ko'rildi, 11 tasi kalit so'zga mos) → PROYEKT MENEJERLAR (sinovdagilar)
 (Ishga tushish 09:12 ga surildi, 09:20 da yuborildi. GitHub raw brauzerdan ochilmadi — helperlar inline o'rnatildi.)
 📋 Vakansiyalar · 23-dekabr, 09:20
