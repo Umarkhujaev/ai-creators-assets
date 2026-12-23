@@ -33,7 +33,7 @@ def wrap(draw, text, fnt, maxw):
     return lines
 
 
-def hook_png(path, kicker, text, accent_word):
+def hook_png(path, kicker, text, accent_word, hy=150):
     W, H = 1080, 1920
     im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
@@ -41,7 +41,7 @@ def hook_png(path, kicker, text, accent_word):
     lines = wrap(d, text, f, 860)
     lh = 88
     boxh = 70 + 56 + len(lines) * lh + 40
-    x0, y0 = 70, 150
+    x0, y0 = 70, hy
     sh = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     ImageDraw.Draw(sh).rounded_rectangle((x0 + 6, y0 + 14, W - x0 + 6, y0 + boxh + 14), 44, fill=(0, 0, 0, 110))
     im = Image.alpha_composite(im, sh.filter(ImageFilter.GaussianBlur(18)))
@@ -107,7 +107,7 @@ def build(slug):
     src = p["src"]
     dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", src]).decode())
     hook = f"{OUT}/{slug}_hook.png"; cta = f"{OUT}/{slug}_cta.png"
-    hook_png(hook, p["kicker"], p["hook"], set(w.lower() for w in p["accent"]))
+    hook_png(hook, p["kicker"], p["hook"], set(w.lower() for w in p["accent"]), p.get("hook_y", 150))
     cta_png(cta, p["cta"], p.get("cta_y", 1290))
     cover(src, p["cover_t"], f"{OUT}/{slug}_cover.jpg", p["cover_title"], p["cover_sub"])
     cs = max(dur - 3.2, 4)

@@ -26,6 +26,24 @@
    "cover": "f07_qoy_daromad_cover.jpg",
    "caption": "f07_qoy_daromad",
    "dur": 47
+  },
+  {
+   "slug": "f08_qovoq",
+   "n": 8,
+   "src": "IMG_8418.MOV",
+   "mp4": "f08_qovoq.mp4",
+   "cover": "f08_qovoq_cover.jpg",
+   "caption": "f08_qovoq",
+   "dur": 35
+  },
+  {
+   "slug": "f09_qish_qora",
+   "n": 9,
+   "src": "IMG_8417.MOV",
+   "mp4": "f09_qish_qora.mp4",
+   "cover": "f09_qish_qora_cover.jpg",
+   "caption": "f09_qish_qora",
+   "dur": 60
   }
  ],
  "posted": [],
@@ -54,7 +72,9 @@
   "IMG_8106.MOV",
   "IMG_8311.MOV",
   "IMG_8180.MOV",
-  "IMG_8353.MOV"
+  "IMG_8353.MOV",
+  "IMG_8418.MOV",
+  "IMG_8417.MOV"
  ],
  "pending_review": [
   {
@@ -64,6 +84,10 @@
   {
    "src": "IMG_8845.MOV",
    "note": "ofis, ota va yigit — mavzu noaniq"
+  },
+  {
+   "src": "IMG_8249.MOV",
+   "note": "otaxonning Afrika safari (sayohat, fermerlik emas) — montaj qilinmadi"
   }
  ],
  "sent": [
@@ -316,5 +340,5 @@
   "lv_0_20260912224554.mp4",
   "lv_0_20260912225018.mp4"
  ],
- "next_n": 8
+ "next_n": 10
 }
