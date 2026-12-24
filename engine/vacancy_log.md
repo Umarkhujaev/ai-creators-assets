@@ -1,5 +1,34 @@
 # Vakansiyalar tahlili — jurnal (eng yangisi tepada)
 
+## 2026-12-24 18:00 — 4 ta lid (6 soat, 37 ta post ko'rildi, 12 tasi kalit so'zga mos) → PROYEKT MENEJERLAR (sinovdagilar)
+(Ishga tushish 19:30 ga surildi, 19:35 da yuborildi.)
+📋 Vakansiyalar · 24-dekabr, 19:35
+
+1. 🔥 Makkadagi hayot MCHJ — videojurnalist (ovozlashtirish + montaj), 2 mln dan, onlayn, qiz
+Taklif: Yangilik videolari montaji (masofaviy)
+Aloqa: @ceo_mkh
+[manba: rizqimuz/10777]
+
+2. SMM agentlik — Targetolog (Meta Ads), 7 mln+, ofis, Chilonzor
+Taklif: Target reklamani autsors yuritish
+Aloqa: @Xoliqov_mirshod
+[manba: freelancer_Uzbek/11353, hirelyuz/1772]
+
+3. Registon maktabi — Videooperator (syomka + montaj), 7–9 mln, ofis, Tinchlik
+Taklif: Syomka (joyida) + montaj paketi
+Aloqa: +998 77 370 27 00
+[manba: hirelyuz/1773, freelancer_Uzbek/11355, rizqimuz/10775]
+
+4. Lama nashriyoti — Kontent maker, 6–8 mln + bonus, ofis (19-dekdagi e'lon qayta chiqdi)
+Taklif: Reels g'oya + syomka + montaj
+Aloqa: @perfectojon · +998 94 025 25 12
+[manba: freelancer_Uzbek/11354]
+
+💡 Registon va Lama'ga shtat xodim o'rniga oylik Reels paketini taklif qiling; Makkadagi hayot'ga 1 ta namunaviy montaj yuboring.
+✅ Har lidni 1 ta PM oladi, natijani shu yerga yozadi.
+
+(Yuborilmadi: hirelyuz/1771 — Benefit, 13:50 da yuborilgan; freelancer_Uzbek/11356, kasbdoruz/5895 — RT Marketing Agency videograf assistenti, 2 oy haqsiz stajirovka; FaqatOnlayn/2991 — Active Academy sotuv operatori; marketingbolimi/5635 — bot reklamasi.)
+
 ## 2026-12-24 13:00 — 2 ta lid (6 soat, 35 ta post ko'rildi, 8 tasi kalit so'zga mos) → PROYEKT MENEJERLAR (sinovdagilar)
 (Ishga tushish 13:49 ga surildi, 13:50 da yuborildi.)
 📋 Vakansiyalar · 24-dekabr, 13:50
