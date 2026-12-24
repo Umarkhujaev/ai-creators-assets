@@ -43,4 +43,18 @@ window.__sendReel=async(slug,n,when,dur)=>{const peer=await __botPeer(); const c
  const t=`📸 @ai_segment uchun Reels #${n} · tavsiya vaqti: ${when}\n\nInstagram ilovasida: ＋ → Reels → videoni tanlang → «Обложка»: yuqoridagi rasm → izohni nusxalang → «Место»: Uzbekistan → «Поделиться».\nOldindan qo'ymoqchi bo'lsangiz: «Расширенные настройки» → «Запланировать» → ${when}.\n\n🤖 Bot: faqat ma'lumot, hech narsa qilma.`;
  await __api('messages.sendMessage',{peer,random_id:__rid(),message:t,no_webpage:true}); return 'ok';};
 ```
+**Sekin internetda (24-dek dan) `__upBig` o'rniga `__upRes` ishlating** — Range bo'laklari bilan yuklab olish va Telegram'ga parallel yuklash, uzilsa qayta chaqirib davom ettirish mumkin (`__upRes(key,url,size)` ni yana chaqiring — tayyor bo'laklar qayta yuborilmaydi). Hajm: `ls -l` dagi bayt soni. Holat: `__stat()`.
+```js
+window.__upRes=(key,url,size,W=6)=>{let st=__V[key]; if(!st||!st.done_set){const PART=512*1024; st={done:false,err:null,id:__rid(),PART,n:Math.ceil(size/PART),done_set:{},t0:Date.now(),url,size}; __V[key]=st;}
+ st.err=null; st.run=(st.run||0)+1; const {PART,n,id}=st; const big=size>10*1024*1024;
+ const todo=[...Array(n).keys()].filter(p=>!st.done_set[p]); let qi=0;
+ const worker=async()=>{while(qi<todo.length&&!st.err){const p=todo[qi++]; let chunk;
+   for(let a=0;a<8;a++){try{const r=await fetch(url,{headers:{Range:`bytes=${p*PART}-${Math.min(size,(p+1)*PART)-1}`},cache:'no-store'}); if(r.status!==206) throw new Error('HTTP '+r.status); chunk=new Uint8Array(await r.arrayBuffer()); break;}catch(e){if(a===7) throw e; await new Promise(r=>setTimeout(r,3000*(a+1)));}}
+   for(let a=0;a<8;a++){try{ if(big) await __api('upload.saveBigFilePart',{file_id:id,file_part:p,file_total_parts:n,bytes:chunk},{fileUpload:true}); else await __api('upload.saveFilePart',{file_id:id,file_part:p,bytes:chunk},{fileUpload:true}); break;}catch(e){if(a===7) throw e; await new Promise(r=>setTimeout(r,3000*(a+1)));}}
+   st.done_set[p]=1;}};
+ (async()=>{await Promise.all([...Array(W)].map(worker)); if(Object.keys(st.done_set).length===n){st.file= big?{_:'inputFileBig',id,parts:n,name:url.split('/').pop()}:{_:'inputFile',id,parts:n,name:url.split('/').pop(),md5_checksum:''}; st.done=true;}})().catch(e=>st.err=String(e?.type||e?.message||e)); return 'started';};
+window.__stat=()=>Object.fromEntries(Object.entries(__V).map(([k,v])=>[k,{p:v.done_set?Object.keys(v.done_set).length:v.p,n:v.n,done:v.done,err:v.err}]));
+```
+Holatni uzoq `await` bilan kutmang (javascript_tool 45 s da uziladi) — Bash'da `sleep 90` qilib, keyin `__stat()` ni qisqa chaqiring.
+
 Tekshirish: `messages.getHistory` (bot peer, limit 6) — video, muqova va matn borligini ko'ring.
