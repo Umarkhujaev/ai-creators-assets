@@ -1,5 +1,18 @@
 # Vakansiyalar tahlili — jurnal (eng yangisi tepada)
 
+## 2026-12-24 08:00 — 1 ta lid (14 soat, 45 ta post ko'rildi, 12 tasi kalit so'zga mos) → PROYEKT MENEJERLAR (sinovdagilar)
+📋 Vakansiyalar · 24-dekabr, 08:01
+
+1. Growline.uz agentligi — mobilograf (Reels/Stories), har loyiha $300, Toshkent, erkin grafik
+Taklif: Reels syomka + montaj (real video, joyida)
+Aloqa: postda kontakt yozilmagan — t.me/joblinkuz/8344 · growline.uz
+[manba: joblinkuz/8344]
+
+💡 Ular portfolio (3–5 video) va qisqa tanishuv so'rayapti: eng yaxshi Reels'larni bitta xabarda yuboring, montajni ham o'zimiz qilishimizni ayting.
+✅ 1 ta PM oladi, natijani shu yerga yozadi.
+
+(Yuborilmadi: hirelyuz/1768 — Klinika SMM (@f_9073), 23-dek 20:25 da yuborilgan; hirelyuz/1767 — Ta'lim loyihasi videooperator, 19-dek yuborilgan; freelancer_Uzbek/11346 — Klining brand face, 23-dek yuborilgan; freelancer_Uzbek/11348, rizqimuz/10774 — Klinika, 23-dek yuborilgan; manavakansiya_uz/76696, 76697 — SMM Academy onlayn administrator; manavakansiya_uz/76694 — iPOST ROP/operator/sotuv; manavakansiya_uz/76699, 76683 — Biogenica call-markaz; manavakansiya_uz/76690 — AOFENG sotuv menejeri.)
+
 ## 2026-12-23 18:00 — 2 ta lid (6 soat, 51 ta post ko'rildi, 15 tasi kalit so'zga mos) → PROYEKT MENEJERLAR (sinovdagilar)
 (Ishga tushish 20:19 ga surildi, 20:25 da yuborildi.)
 📋 Vakansiyalar · 23-dekabr, 20:25
