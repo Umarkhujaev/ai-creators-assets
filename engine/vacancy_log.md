@@ -1,5 +1,24 @@
 # Vakansiyalar tahlili — jurnal (eng yangisi tepada)
 
+## 2026-12-24 13:00 — 2 ta lid (6 soat, 35 ta post ko'rildi, 8 tasi kalit so'zga mos) → PROYEKT MENEJERLAR (sinovdagilar)
+(Ishga tushish 13:49 ga surildi, 13:50 da yuborildi.)
+📋 Vakansiyalar · 24-dekabr, 13:50
+
+1. Benefit marketing agentligi — Targetolog, 8 mln + KPI (15 mln gacha), ofis, Toshkent, 2 yil tajriba
+Taklif: Target reklama + kreativlar va oylik hisobot (masofaviy)
+Aloqa: @Zayniddin7S
+[manba: freelancer_Uzbek/11352, marketingdaishla/2152, hirelyuz/1771]
+
+2. Termiz iqtisodiyot va servis universiteti — Fullstack dasturchi, $500, ofis, Termiz, 5/2
+Taklif: Sayt/tizimni loyiha sifatida ishlab berish (dasturlash)
+Aloqa: https://hirely.uz/j/SMKJTC
+[manba: hirelyuz/1769]
+
+💡 Benefit — agentlik, ularga shtat xodim o'rniga target bo'yicha autsors hamkorlikni taklif qiling: portfolio va 1–2 keys bilan yozing.
+✅ Har lidni 1 ta PM oladi, natijani shu yerga yozadi.
+
+(Yuborilmadi: hirelyuz/1770 — Growline mobilograf, bugun 08:01 da yuborilgan; freelancer_Uzbek/11351 — ASKO kontent maker, 23-dek yuborilgan; manavakansiya_uz/76707 — SAVOD call-markaz operatori; freelancer_Uzbek/11350 — foydali post.)
+
 ## 2026-12-24 08:00 — 1 ta lid (14 soat, 45 ta post ko'rildi, 12 tasi kalit so'zga mos) → PROYEKT MENEJERLAR (sinovdagilar)
 📋 Vakansiyalar · 24-dekabr, 08:01
 
