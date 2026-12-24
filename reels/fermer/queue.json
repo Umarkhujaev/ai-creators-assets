@@ -1,15 +1,6 @@
 {
  "ready": [
   {
-   "slug": "f05_qoy_foydasi",
-   "n": 5,
-   "src": "IMG_8311.MOV",
-   "mp4": "f05_qoy_foydasi.mp4",
-   "cover": "f05_qoy_foydasi_cover.jpg",
-   "caption": "f05_qoy_foydasi",
-   "dur": 44
-  },
-  {
    "slug": "f06_mol_bozori",
    "n": 6,
    "src": "IMG_8180.MOV",
@@ -114,9 +105,15 @@
    "n": 4,
    "suggest": "2026-12-22T20:00+05:00",
    "sent_at": "2026-12-22T20:20+05:00"
+  },
+  {
+   "slug": "f05_qoy_foydasi",
+   "n": 5,
+   "suggest": "2026-12-24T09:00+05:00",
+   "sent_at": "2026-12-24T09:10+05:00"
   }
  ],
- "next_suggest": "2026-12-24T09:00+05:00",
+ "next_suggest": "2026-12-24T20:00+05:00",
  "mode": "Botga yuborish (foydalanuvchi Instagram'ga o'zi joylaydi). Zapier/Meta ulanmagan.",
  "sent_originals": [
   {
@@ -306,7 +303,7 @@
    "note": "#11 videoning boshqa versiyasi"
   }
  ],
- "history_note": "19-dek 15:10–17:00: foydalanuvchi so'roviga ko'ra papkadagi barcha videolar ASL holida (o'zgartirilmasdan) muqova fayli va izoh bilan @segment_SMM_bot ga yuborildi (v01–v31, manifest: reels/fermer/orig/manifest.json). Tavsiya qilingan jadval: 20-dek 09:00 dan kuniga 2 ta (09:00, 20:00). | 22-dek: done_sources endi faqat MONTAJ qilingan manbalar (tiniq Reels); asl holida yuborilganlar raw_sent_sources da. Manbalarni repo'dagi orig/vNN bo'laklaridan yig'ish mumkin (cat part0* > fayl) — qurilmadan staging shart emas. | 23-dek 09:00 run: f06, f07 montaj qilindi; f05 yuborilmadi — kompyuter interneti juda sekin (~1.5 KB/s, raw.githubusercontent dan 15 KB 10.7 s), 43 MB video yuklanmadi. f05 ready boshida qoldi. | 23-dek 20:00 run: f08_qovoq, f09_qish_qora montaj qilindi (make.py ga hook_y qo'shildi — f09 da hook pastda, yuzni yopmasin); IMG_8249 (Afrika safari) pending_review. f05 yana yuborilmadi — boshida 120 KB/s, keyin ~0.9 KB/s (293 KB 340 s), 43 MB yuklash 13 daqiqada boshlanmadi ham; yuklash to'xtatildi. f05 ready boshida.",
+ "history_note": "19-dek 15:10–17:00: foydalanuvchi so'roviga ko'ra papkadagi barcha videolar ASL holida (o'zgartirilmasdan) muqova fayli va izoh bilan @segment_SMM_bot ga yuborildi (v01–v31, manifest: reels/fermer/orig/manifest.json). Tavsiya qilingan jadval: 20-dek 09:00 dan kuniga 2 ta (09:00, 20:00). | 22-dek: done_sources endi faqat MONTAJ qilingan manbalar (tiniq Reels); asl holida yuborilganlar raw_sent_sources da. Manbalarni repo'dagi orig/vNN bo'laklaridan yig'ish mumkin (cat part0* > fayl) — qurilmadan staging shart emas. | 23-dek 09:00 run: f06, f07 montaj qilindi; f05 yuborilmadi — kompyuter interneti juda sekin (~1.5 KB/s, raw.githubusercontent dan 15 KB 10.7 s), 43 MB video yuklanmadi. f05 ready boshida qoldi. | 23-dek 20:00 run: f08_qovoq, f09_qish_qora montaj qilindi (make.py ga hook_y qo'shildi — f09 da hook pastda, yuzni yopmasin); IMG_8249 (Afrika safari) pending_review. f05 yana yuborilmadi — boshida 120 KB/s, keyin ~0.9 KB/s (293 KB 340 s), 43 MB yuklash 13 daqiqada boshlanmadi ham; yuklash to'xtatildi. f05 ready boshida. | 24-dek 09:00 run: f05 nihoyat yuborildi (video 43 MB + muqova + matn). Yangi usul: __upRes — Range bo'laklari bilan yuklab olish va saveBigFilePart parallel (6 worker), qayta urinish/davom ettirish bilan; tarmoq tiklangach 43 MB 103 s da ketdi (avval ~25 KB/s va 'Failed to fetch' uzilish bo'ldi). Navbatda 4 ta (f06–f09), to'ldirish shart emas.",
  "raw_sent_sources": [
   "1.mp4",
   "2.mp4",
