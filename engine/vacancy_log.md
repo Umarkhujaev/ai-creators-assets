@@ -1,6 +1,6 @@
 # Vakansiyalar tahlili — jurnal (eng yangisi tepada)
 
-## 2026-12-25 18:00 — 4 ta lid (25 soat, 109 ta post ko'rildi, 29 tasi kalit so'zga mos) → PROYEKT MENEJERLAR (sinovdagilar)
+## 2026-12-25 18:00 — 4 ta lid (25 soat, 110 ta post ko'rildi, 29 tasi kalit so'zga mos) → PROYEKT MENEJERLAR (sinovdagilar)
 (Ishga tushish 19:51 ga surildi, 19:57 da yuborildi. Bugungi 08:00 va 13:00 ishga tushishlari jurnalda yo'q — shuning uchun oxirgi yuborishdan beri 25 soat skan qilindi.)
 📋 Vakansiyalar · 25-dekabr, 19:57
 
