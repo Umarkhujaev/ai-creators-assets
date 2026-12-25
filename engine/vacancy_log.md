@@ -1,5 +1,34 @@
 # Vakansiyalar tahlili — jurnal (eng yangisi tepada)
 
+## 2026-12-25 18:00 — 4 ta lid (25 soat, 109 ta post ko'rildi, 29 tasi kalit so'zga mos) → PROYEKT MENEJERLAR (sinovdagilar)
+(Ishga tushish 19:51 ga surildi, 19:57 da yuborildi. Bugungi 08:00 va 13:00 ishga tushishlari jurnalda yo'q — shuning uchun oxirgi yuborishdan beri 25 soat skan qilindi.)
+📋 Vakansiyalar · 25-dekabr, 19:57
+
+1. 🔥 Buyurtma №1414 — AI Telegram bot (slayd, kurs ishi, rasm tayyorlaydi), narx kelishiladi, onlayn
+Taklif: AI bot ishlab berish (dasturlash + AI)
+Aloqa: https://teamwork.uz/task/1414
+[manba: teamwork_uz/2847]
+
+2. RIYA PLAY platformasi — SMM menejer, 4–8 mln, ofis, Olmazor City, faqat qizlar
+Taklif: SMM + target kreativlari + Reels montaj paketi
+Aloqa: @RIYAPLAY2017
+[manba: freelancer_Uzbek/11362, rizqimuz/10779, hirelyuz/1779, hirelyuz/1780]
+
+3. United Soft («Bek va Lola») — SMM mutaxassisi, maosh suhbatda, ofis, Toshkent
+Taklif: Reels/Stories kontent va SMM yuritish
+Aloqa: @Us_Gulruh · +998 95 023 38 58
+[manba: freelancer_Uzbek/11359, hirelyuz/1776]
+
+4. Ellips — Mobil dasturchi (Android/iOS), 8 mln dan, Toshkent
+Taklif: Mobil ilovani loyiha sifatida ishlab berish
+Aloqa: https://hirely.uz/j/ZESR7H
+[manba: hirelyuz/1778]
+
+💡 Bot buyurtmasiga bugun javob bering: 1 ta o'xshash bot namunasi va muddat bilan. RIYA PLAY va United Soft'ga shtat o'rniga oylik kontent paketini taklif qiling.
+✅ Har lidni 1 ta PM oladi, natijani shu yerga yozadi.
+
+(Yuborilmadi: hirelyuz/1775 — Makkadagi hayot, 24-dek yuborilgan; hirelyuz/1774 — RT Marketing haqsiz stajirovka, 24-dek o'tkazilgan; teamwork_uz/2848 — tayyor AI sotuvi, buyurtma emas; freelancer_Uzbek/11361, kasbdoruz/5897 — Ko'z Nuri moliyachi; joblinkuz/8351 — Coddy Camp administrator; rizqimuz/10780 — BREVAN sotuv operatori; freelance_uzb/4782 — kassir; ish_kerak_edu/6651, manavakansiya_uz/76754 — Yoshlar biznes maktabi sotuv menejeri; manavakansiya_uz/76755, 76740 — AOFENG; 76747 — SAVOD call-markaz; 76737 — BIOSHA sotuv; 76736 — eshik savdosi; 76733 — Biogenica; 76732 — iPOST; Bernamgo/3943, FaqatOnlayn/2993, marketingbolimi/5637, 5635 — foydali post/reklama.)
+
 ## 2026-12-24 18:00 — 4 ta lid (6 soat, 37 ta post ko'rildi, 12 tasi kalit so'zga mos) → PROYEKT MENEJERLAR (sinovdagilar)
 (Ishga tushish 19:30 ga surildi, 19:35 da yuborildi.)
 📋 Vakansiyalar · 24-dekabr, 19:35
