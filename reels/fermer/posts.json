@@ -112,5 +112,31 @@
   "cover_title": "Qishda qo'ra",
   "cover_sub": "SOVUQDAN HIMOYA",
   "hook_y": 1300
+ },
+ "f10_qozilash": {
+  "src": "/home/claude/fermer/src/IMG_8442.MOV",
+  "kicker": "FERMER MASLAHATI",
+  "hook": "Qo'yingiz qo'zilayaptimi?",
+  "accent": [
+   "qo'zilayaptimi"
+  ],
+  "cta": "Saqlab qo'ying va fermer do'stingizga yuboring",
+  "cover_t": 36.0,
+  "cover_title": "Qo'zilash payti",
+  "cover_sub": "QO'ZICHOQNI QANDAY KUTIB OLISH",
+  "hook_y": 1250
+ },
+ "f11_qozichoq": {
+  "src": "/home/claude/fermer/src/IMG_8478.MOV",
+  "kicker": "FERMER MASLAHATI",
+  "hook": "Qo'zichoqning birinchi kunlari",
+  "accent": [
+   "qo'zichoqning"
+  ],
+  "cta": "Saqlab qo'ying va fermer do'stingizga yuboring",
+  "cover_t": 23.5,
+  "cover_title": "Qo'zichoq parvarishi",
+  "cover_sub": "QISHDA ISSIQ SAQLANG",
+  "hook_y": 1250
  }
 }

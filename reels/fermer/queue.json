@@ -17,6 +17,24 @@
    "cover": "f09_qish_qora_cover.jpg",
    "caption": "f09_qish_qora",
    "dur": 60
+  },
+  {
+   "slug": "f10_qozilash",
+   "n": 10,
+   "src": "IMG_8442.MOV",
+   "mp4": "f10_qozilash.mp4",
+   "cover": "f10_qozilash_cover.jpg",
+   "caption": "f10_qozilash",
+   "dur": 47
+  },
+  {
+   "slug": "f11_qozichoq",
+   "n": 11,
+   "src": "IMG_8478.MOV",
+   "mp4": "f11_qozichoq.mp4",
+   "cover": "f11_qozichoq_cover.jpg",
+   "caption": "f11_qozichoq",
+   "dur": 53
   }
  ],
  "posted": [],
@@ -47,7 +65,9 @@
   "IMG_8180.MOV",
   "IMG_8353.MOV",
   "IMG_8418.MOV",
-  "IMG_8417.MOV"
+  "IMG_8417.MOV",
+  "IMG_8442.MOV",
+  "IMG_8478.MOV"
  ],
  "pending_review": [
   {
@@ -331,5 +351,5 @@
   "lv_0_20260912224554.mp4",
   "lv_0_20260912225018.mp4"
  ],
- "next_n": 10
+ "next_n": 12
 }
