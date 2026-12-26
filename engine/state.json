@@ -1,5 +1,10 @@
 {
- "channel": "https://t.me/aicreators_page",
+ "channel": {
+  "id": 4450294652,
+  "username": "biznes_tizimchilar",
+  "title": "BIZNES TIZIMCHILARI | RAQAMLI G'OYALAR",
+  "note": "26-dekda aniqlandi: kanal @aicreators_page dan qayta nomlangan"
+ },
  "channel_title": "AI CREATORS | SEGMENT",
  "timezone": "Asia/Tashkent",
  "slot_hours": [
@@ -298,13 +303,60 @@
    "captions": "captions14.json"
   }
  ],
- "last_competitor_analysis": "2026-12-18",
+ "last_competitor_analysis": "2026-12-26",
  "competitors": {
-  "Mahmudjon_Inomjonov": "Mahmudjon Inomjonov (AI kontent)",
+  "xondamirai": "Xondamir Xolmurodov",
   "vibecodingkurs": "Vibecoding.uz",
-  "pulatovjurabek": "Jo'rabek Pulatov | Biznesni Tizimlashtirish",
   "rsadullaev": "Rustamjon Sadullaev",
-  "xondamirai": "Xondamir Xolmurodov"
+  "oybekustemirov": "Oybek Ustemirov",
+  "ilmixuz": "Ilmix.uz",
+  "aicreatorsuz": "AI CREATORS (@aicreatorsuz)",
+  "Abdulloh_Zokirovai": "Abdulloh Zokirov",
+  "pulatovjurabek": "Jo'rabek Pulatov",
+  "Mahmudjon_Inomjonov": "Mahmudjon Inomjonov"
  },
- "report_bot": "segment_SMM_bot"
+ "report_bot": "segment_SMM_bot",
+ "baseline_2026_12_26": {
+  "_biz": {
+   "subs": 172,
+   "posts30": 63,
+   "avg": 29
+  },
+  "Mahmudjon_Inomjonov": {
+   "subs": 16173,
+   "avg": 3486
+  },
+  "xondamirai": {
+   "subs": 6254,
+   "avg": 4852
+  },
+  "aicreatorsuz": {
+   "subs": 5814,
+   "avg": 1339
+  },
+  "Abdulloh_Zokirovai": {
+   "subs": 3597,
+   "avg": 867
+  },
+  "vibecodingkurs": {
+   "subs": 3149,
+   "avg": 1187
+  },
+  "rsadullaev": {
+   "subs": 2592,
+   "avg": 1381
+  },
+  "ilmixuz": {
+   "subs": 1727,
+   "avg": 733
+  },
+  "pulatovjurabek": {
+   "subs": 548,
+   "avg": 207
+  },
+  "oybekustemirov": {
+   "subs": 383,
+   "avg": 433
+  }
+ }
 }

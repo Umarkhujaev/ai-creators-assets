@@ -1,5 +1,22 @@
 # Raqobatchilar monitoringi (eng yangisi tepada)
 
+## 2026-12-26 (30 kun, 9 kanal; kod: engine/compet2.js)
+| Kanal | Obunachi | Post/kun | O'rtacha ko'rish | Eng kuchli |
+|---|---|---|---|---|
+| @Mahmudjon_Inomjonov | 16 173 | 2,7 | 3 486 (22%) | PDF 4 393 o'rtacha, 200–625 forward (IG reels → fayl Telegramda) |
+| @xondamirai | 6 254 | 0,5 | 4 852 (78%) | GitHub/skill .zip ~150 forward, YouTube e'lonlari |
+| @aicreatorsuz | 5 814 | 0,9 | 1 339 (23%) | Kanal xaritasi pin post, PDF, kurs (6-oqim), diagnostika testi |
+| @Abdulloh_Zokirovai | 3 597 | 0,2 | 867 (24%) | Amaliy yangilik |
+| @vibecodingkurs | 3 149 | 3,1 | 1 187 (38%) | Claude Club 149k/oy, jonli darslar, savdo CTA 75/94 postda |
+| @rsadullaev | 2 592 | 0,3 | 1 381 (53%) | PDF qo'llanmalar (60%) |
+| @ilmixuz | 1 727 | 1,7 | 733 (42%) | Repo to'plamlari PDF (98–125 forward) |
+| @pulatovjurabek | 548 | 0,1 | 207 (38%) | Shaxsiy esse |
+| @oybekustemirov | 383 | 0,4 | 433 (113%) | "AI xodim"/"42 skill" PDF 141 forward |
+| **@biznes_tizimchilar (biz)** | 172 | 2,1 | 29 (17%) | albom 59/63, forward ~0; haftalar 47→21→22 |
+
+Xulosa: fayl (PDF/skill) = forward = o'sish; kam lekin kuchli post; IG→Telegram voronka; shaxs (krujok/ovoz); so'rovnoma; xarita pin post; bepul fayl → test → konsultatsiya/klub.
+To'liq tahlil: AGENT proyekti → claude/raqobatchi-kanallar-tahlili.md
+
 ## 2026-12-18 (oxirgi 7 kun, Telegram API)
 | Kanal | Obunachi | Postlar/7 kun | O'rtacha ko'rish | Eng ko'p ko'rilgan |
 |---|---|---|---|---|
