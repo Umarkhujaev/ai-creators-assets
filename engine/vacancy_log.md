@@ -1,5 +1,18 @@
 # Vakansiyalar tahlili — jurnal (eng yangisi tepada)
 
+## 2026-12-26 18:00 — 1 ta lid (6 soat, 36 ta post ko'rildi, 12 tasi kalit so'zga mos) → PROYEKT MENEJERLAR (sinovdagilar)
+📋 Vakansiyalar · 26-dekabr, 18:00
+
+1. Davlat tashkiloti — Fullstack PHP/Laravel dasturchi (Middle+, 4+ yil), 2000$ dan, Toshkent, full-time
+Taklif: Laravel + React/Vue loyihani autsors ishlab berish
+Aloqa: https://hirely.uz/j/FTFRA6
+[manba: hirelyuz/1781]
+
+💡 E'londa rasmiy ishga qabul deyilgan — avval loyiha/shartnoma asosida ishlash mumkinligini so'rang, keyin Laravel portfolio yuboring.
+✅ 1 ta PM oladi, natijani shu yerga yozadi.
+
+(Yuborilmadi: hirelyuz/1783, freelancer_Uzbek/11370 — Ko'z Nuri marketolog, 12:15 da yuborilgan; hirelyuz/1782, freelancer_Uzbek/11369 — Ta'lim loyihasi kontentmeyker, 12:15 da yuborilgan; manavakansiya_uz/76815 — AOFENG savdo; 76814 — eshik savdosi; 76808 — Biogenica call-markaz; 76807, ish_kerak_edu/6658 — iPOST ROP/operator/sotuv; rizqimuz/10783 — FLOWERS GARDEN sotuv operatori; rizqimuz/10782 — BREVAN sotuv operatori.)
+
 ## 2026-12-26 13:00 — yangi mos e'lon yo'q (6 soat, 27 ta post ko'rildi, 4 tasi kalit so'zga mos — hammasi 12:15 da yuborilgan/o'tkazilgan; 12:15 dan keyin 2 ta yangi post: manavakansiya_uz/76800 avtomaktab administratori, ish_kerak_edu/6657 Navbahor apteka farmatsevt — mos emas). Guruhga hech narsa yuborilmadi.
 
 ## 2026-12-26 08:00 — 3 ta lid (17 soat, 52 ta post ko'rildi, 12 tasi kalit so'zga mos) → PROYEKT MENEJERLAR (sinovdagilar)
