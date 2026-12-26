@@ -138,5 +138,18 @@
   "cover_title": "Qo'zichoq parvarishi",
   "cover_sub": "QISHDA ISSIQ SAQLANG",
   "hook_y": 1250
+ },
+ "f12_gosht_saqlash": {
+  "src": "/home/claude/fermer/src/IMG_8511.MOV",
+  "kicker": "FERMER MASLAHATI",
+  "hook": "Go'sht uzoq vaqt yangi qolsinmi?",
+  "accent": [
+   "yangi"
+  ],
+  "cta": "Saqlab qo'ying va fermer do'stingizga yuboring",
+  "cover_t": 32,
+  "cover_title": "Go'shtni saqlash",
+  "cover_sub": "SO'YISHDAN — MUZLATKICHGACHA",
+  "hook_y": 1250
  }
 }
