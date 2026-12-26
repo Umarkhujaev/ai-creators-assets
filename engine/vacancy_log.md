@@ -1,5 +1,29 @@
 # Vakansiyalar tahlili — jurnal (eng yangisi tepada)
 
+## 2026-12-26 08:00 — 3 ta lid (17 soat, 52 ta post ko'rildi, 12 tasi kalit so'zga mos) → PROYEKT MENEJERLAR (sinovdagilar)
+(Ishga tushish 12:07 ga surildi, 12:15 da yuborildi. Oxirgi yuborishdan (25-dek 19:57) beri 17 soat skan qilindi.)
+📋 Vakansiyalar · 26-dekabr, 12:15
+
+1. Ko'z Nuri klinikasi — Marketolog (jamoa rahbari), 12 mln + KPI, Toshkent (M. Ulug'bek)
+Taklif: Autsors marketing: target + SMM + video montaj
+Aloqa: @marketolist · +998 93 231 69 99
+[manba: kasbdoruz/5902 — 23-dekdagi Fullstack'dan boshqa lavozim]
+
+2. Hana beauty cosmetics — SMM menejer, 500$ dan, erkin grafik, Toshkent (O'rikzor), qizlar
+Taklif: SMM yuritish + Reels kontent (masofaviy)
+Aloqa: @fayozbek_tk
+[manba: freelance_uzb/4783]
+
+3. Ta'lim loyihasi — Kontentmeyker, 5–10 mln, ofis, Chilonzor
+Taklif: Kontent g'oya + ssenariy + Reels montaj paketi
+Aloqa: @behru_zssem · +998 50 886 19 44
+[manba: rizqimuz/10781 — 19-dekdagi montajor/videografdan boshqa lavozim]
+
+💡 Ko'z Nuri SMM, target, videograf va montajchidan iborat jamoa yig'yapti — butun paketni bitta autsors narxda taklif qiling. Hana'da erkin grafik, masofaviy SMM qulay.
+✅ Har lidni 1 ta PM oladi, natijani shu yerga yozadi.
+
+(Yuborilmadi: hirelyuz/1780 — RIYA PLAY, 25-dek yuborilgan; teamwork_uz/2848 — tayyor AI sotuvi; manavakansiya_uz/76791 — SAVOD call-markaz; 76784 — Biogenica call-markaz; 76782 — AOFENG savdo; 76779 — BIOSHA sotuv; 76778 — iPOST ROP/operator/sotuv; freelancer_Uzbek/11366, kasbdoruz/5900 — Brevan sotuv operatori.)
+
 ## 2026-12-25 18:00 — 4 ta lid (25 soat, 110 ta post ko'rildi, 29 tasi kalit so'zga mos) → PROYEKT MENEJERLAR (sinovdagilar)
 (Ishga tushish 19:51 ga surildi, 19:57 da yuborildi. Bugungi 08:00 va 13:00 ishga tushishlari jurnalda yo'q — shuning uchun oxirgi yuborishdan beri 25 soat skan qilindi.)
 📋 Vakansiyalar · 25-dekabr, 19:57
