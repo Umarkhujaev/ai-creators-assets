@@ -1,15 +1,6 @@
 {
  "ready": [
   {
-   "slug": "f08_qovoq",
-   "n": 8,
-   "src": "IMG_8418.MOV",
-   "mp4": "f08_qovoq.mp4",
-   "cover": "f08_qovoq_cover.jpg",
-   "caption": "f08_qovoq",
-   "dur": 35
-  },
-  {
    "slug": "f09_qish_qora",
    "n": 9,
    "src": "IMG_8417.MOV",
@@ -125,9 +116,15 @@
    "n": 7,
    "suggest": "2026-12-25T20:00+05:00",
    "sent_at": "2026-12-25T19:59+05:00"
+  },
+  {
+   "slug": "f08_qovoq",
+   "n": 8,
+   "suggest": "2026-12-26T20:00+05:00",
+   "sent_at": "2026-12-26T12:14+05:00"
   }
  ],
- "next_suggest": "2026-12-26T09:00+05:00",
+ "next_suggest": "2026-12-27T09:00+05:00",
  "mode": "Botga yuborish (foydalanuvchi Instagram'ga o'zi joylaydi). Zapier/Meta ulanmagan.",
  "sent_originals": [
   {
@@ -317,7 +314,7 @@
    "note": "#11 videoning boshqa versiyasi"
   }
  ],
- "history_note": "19-dek 15:10–17:00: foydalanuvchi so'roviga ko'ra papkadagi barcha videolar ASL holida (o'zgartirilmasdan) muqova fayli va izoh bilan @segment_SMM_bot ga yuborildi (v01–v31, manifest: reels/fermer/orig/manifest.json). Tavsiya qilingan jadval: 20-dek 09:00 dan kuniga 2 ta (09:00, 20:00). | 22-dek: done_sources endi faqat MONTAJ qilingan manbalar (tiniq Reels); asl holida yuborilganlar raw_sent_sources da. Manbalarni repo'dagi orig/vNN bo'laklaridan yig'ish mumkin (cat part0* > fayl) — qurilmadan staging shart emas. | 23-dek 09:00 run: f06, f07 montaj qilindi; f05 yuborilmadi — kompyuter interneti juda sekin (~1.5 KB/s, raw.githubusercontent dan 15 KB 10.7 s), 43 MB video yuklanmadi. f05 ready boshida qoldi. | 23-dek 20:00 run: f08_qovoq, f09_qish_qora montaj qilindi (make.py ga hook_y qo'shildi — f09 da hook pastda, yuzni yopmasin); IMG_8249 (Afrika safari) pending_review. f05 yana yuborilmadi — boshida 120 KB/s, keyin ~0.9 KB/s (293 KB 340 s), 43 MB yuklash 13 daqiqada boshlanmadi ham; yuklash to'xtatildi. f05 ready boshida. | 24-dek 09:00 run: f05 nihoyat yuborildi (video 43 MB + muqova + matn). Yangi usul: __upRes — Range bo'laklari bilan yuklab olish va saveBigFilePart parallel (6 worker), qayta urinish/davom ettirish bilan; tarmoq tiklangach 43 MB 103 s da ketdi (avval ~25 KB/s va 'Failed to fetch' uzilish bo'ldi). Navbatda 4 ta (f06–f09), to'ldirish shart emas. | 24-dek 20:00 run: f06_mol_bozori yuborildi (83 MB, __upRes 6 worker, ~11 daqiqa). Navbatda 3 ta (f07–f09), to'ldirish shart emas. | 25-dek 09:00 run (kechikib 19:51 da ishga tushdi): f07_qoy_daromad yuborildi (55 MB, __upRes 6 worker, 94 s), tavsiya vaqti bugun 20:00 (09:00 o'tib ketgan edi). Navbatda 3 ta edi — to'ldirish shart emas edi; endi 2 ta (f08, f09), keyingi run 1–2 ta yangi manba montaj qilsin. | 25-dek 20:00 run (19:57, parallel): ikki run bir vaqtda ishladi — f07 bot chatiga 2-marta ham ketdi (xabarlar 126468–126470, 19:59:47; asl nusxa 126465–126467). Dublikat o'chirilmadi. Navbat o'zgarmadi: f08, f09; keyingi run (26-dek 09:00) avval 1–2 ta yangi manba montaj qilsin. Eslatma: run boshida bot chatining oxirgi xabarlarini tekshirib, slug allaqachon yuborilgan bo'lsa qayta yubormang.",
+ "history_note": "19-dek 15:10–17:00: foydalanuvchi so'roviga ko'ra papkadagi barcha videolar ASL holida (o'zgartirilmasdan) muqova fayli va izoh bilan @segment_SMM_bot ga yuborildi (v01–v31, manifest: reels/fermer/orig/manifest.json). Tavsiya qilingan jadval: 20-dek 09:00 dan kuniga 2 ta (09:00, 20:00). | 22-dek: done_sources endi faqat MONTAJ qilingan manbalar (tiniq Reels); asl holida yuborilganlar raw_sent_sources da. Manbalarni repo'dagi orig/vNN bo'laklaridan yig'ish mumkin (cat part0* > fayl) — qurilmadan staging shart emas. | 23-dek 09:00 run: f06, f07 montaj qilindi; f05 yuborilmadi — kompyuter interneti juda sekin (~1.5 KB/s, raw.githubusercontent dan 15 KB 10.7 s), 43 MB video yuklanmadi. f05 ready boshida qoldi. | 23-dek 20:00 run: f08_qovoq, f09_qish_qora montaj qilindi (make.py ga hook_y qo'shildi — f09 da hook pastda, yuzni yopmasin); IMG_8249 (Afrika safari) pending_review. f05 yana yuborilmadi — boshida 120 KB/s, keyin ~0.9 KB/s (293 KB 340 s), 43 MB yuklash 13 daqiqada boshlanmadi ham; yuklash to'xtatildi. f05 ready boshida. | 24-dek 09:00 run: f05 nihoyat yuborildi (video 43 MB + muqova + matn). Yangi usul: __upRes — Range bo'laklari bilan yuklab olish va saveBigFilePart parallel (6 worker), qayta urinish/davom ettirish bilan; tarmoq tiklangach 43 MB 103 s da ketdi (avval ~25 KB/s va 'Failed to fetch' uzilish bo'ldi). Navbatda 4 ta (f06–f09), to'ldirish shart emas. | 24-dek 20:00 run: f06_mol_bozori yuborildi (83 MB, __upRes 6 worker, ~11 daqiqa). Navbatda 3 ta (f07–f09), to'ldirish shart emas. | 25-dek 09:00 run (kechikib 19:51 da ishga tushdi): f07_qoy_daromad yuborildi (55 MB, __upRes 6 worker, 94 s), tavsiya vaqti bugun 20:00 (09:00 o'tib ketgan edi). Navbatda 3 ta edi — to'ldirish shart emas edi; endi 2 ta (f08, f09), keyingi run 1–2 ta yangi manba montaj qilsin. | 25-dek 20:00 run (19:57, parallel): ikki run bir vaqtda ishladi — f07 bot chatiga 2-marta ham ketdi (xabarlar 126468–126470, 19:59:47; asl nusxa 126465–126467). Dublikat o'chirilmadi. Navbat o'zgarmadi: f08, f09; keyingi run (26-dek 09:00) avval 1–2 ta yangi manba montaj qilsin. Eslatma: run boshida bot chatining oxirgi xabarlarini tekshirib, slug allaqachon yuborilgan bo'lsa qayta yubormang. | 26-dek 09:00 run (kechikib 12:07 da ishga tushdi): f10_qozilash (IMG_8442), f11_qozichoq (IMG_8478) montaj qilindi; f08_qovoq yuborildi (38 MB, __upRes 6 worker, ~70 s; xabarlar 126593–126595), tavsiya vaqti bugun 20:00 (09:00 o'tib ketgan edi). Navbatda 3 ta: f09, f10, f11.",
  "raw_sent_sources": [
   "1.mp4",
   "2.mp4",
