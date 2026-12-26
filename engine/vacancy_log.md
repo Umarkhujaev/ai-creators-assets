@@ -1,5 +1,7 @@
 # Vakansiyalar tahlili — jurnal (eng yangisi tepada)
 
+## 2026-12-26 13:00 — yangi mos e'lon yo'q (6 soat, 27 ta post ko'rildi, 4 tasi kalit so'zga mos — hammasi 12:15 da yuborilgan/o'tkazilgan; 12:15 dan keyin 2 ta yangi post: manavakansiya_uz/76800 avtomaktab administratori, ish_kerak_edu/6657 Navbahor apteka farmatsevt — mos emas). Guruhga hech narsa yuborilmadi.
+
 ## 2026-12-26 08:00 — 3 ta lid (17 soat, 52 ta post ko'rildi, 12 tasi kalit so'zga mos) → PROYEKT MENEJERLAR (sinovdagilar)
 (Ishga tushish 12:07 ga surildi, 12:15 da yuborildi. Oxirgi yuborishdan (25-dek 19:57) beri 17 soat skan qilindi.)
 📋 Vakansiyalar · 26-dekabr, 12:15
