@@ -4,7 +4,7 @@ window.__waitFor=async(fn,ms=15000)=>{const t=Date.now(); while(Date.now()-t<ms)
 window.__get=async(u,ms)=>{const ac=new AbortController(); const t=setTimeout(()=>ac.abort(),ms); try{const r=await fetch(u,{signal:ac.signal}); if(!r.ok) throw new Error('HTTP '+r.status); return await r.blob();} finally{clearTimeout(t);}};
 window.__prep=(slug,n)=>{window.__files=null; window.__perr=null; (async()=>{const files=[]; for(let i=1;i<=n;i++){const f=String(i).padStart(2,'0')+'.png'; let b; try{b=await window.__get('https://cdn.jsdelivr.net/gh/Umarkhujaev/ai-creators-assets@main/posts/'+slug+'/'+f,25000);}catch(e){b=await window.__get('https://raw.githubusercontent.com/Umarkhujaev/ai-creators-assets/main/posts/'+slug+'/'+f,25000);} files.push(new File([b],f,{type:'image/png'}));} window.__files=files;})().catch(e=>window.__perr=String(e)); return 'started';};
 window.__open=async(caption)=>{
-  if(window.__title()!=='AI CREATORS | SEGMENT') throw new Error('wrong chat: '+window.__title());
+  if(!/BIZNES TIZIMCHILARI|AI CREATORS/.test(window.__title())) throw new Error('wrong chat: '+window.__title());
   if(document.querySelector('.chat.active .top')?.innerText.includes('Scheduled')) throw new Error('in scheduled view');
   const dt=new DataTransfer(); window.__files.forEach(f=>dt.items.add(f));
   const input=document.querySelector('.chat.active .chat-input .input-message-input[contenteditable="true"]');
@@ -43,12 +43,12 @@ window.__confirm=async(expect)=>{
   await window.__waitFor(()=>!document.querySelector('.popup-schedule.active')&&!document.querySelector('.popup-new-media.active'));
   return txt;
 };
-window.__back=async()=>{const c=document.querySelector('.chat.active'); if(!c.querySelector('.top')?.innerText.includes('Scheduled')) return 'normal'; c.querySelector('.btn-icon.sidebar-close-button').click(); const ok=await window.__waitFor(()=>!document.querySelector('.chat.active .top')?.innerText.includes('Scheduled')&&window.__title()==='AI CREATORS | SEGMENT',10000); return ok?'back':'fail';};
+window.__back=async()=>{const c=document.querySelector('.chat.active'); if(!c.querySelector('.top')?.innerText.includes('Scheduled')) return 'normal'; c.querySelector('.btn-icon.sidebar-close-button').click(); const ok=await window.__waitFor(()=>!document.querySelector('.chat.active .top')?.innerText.includes('Scheduled')&&/BIZNES TIZIMCHILARI|AI CREATORS/.test(window.__title()),10000); return ok?'back':'fail';};
 'helpers ok';
 // 2026-12-10: yashirin panelda media popup sekin ochiladi (15 s+). __open o'rniga ikki bosqich:
 // 1) await __paste()  -> "Send N Photos" (40 s gacha kutadi)   2) await __cap(caption) -> schedule popup ochiladi
 window.__paste=async()=>{
-  if(window.__title()!=='AI CREATORS | SEGMENT') throw new Error('wrong chat');
+  if(!/BIZNES TIZIMCHILARI|AI CREATORS/.test(window.__title())) throw new Error('wrong chat');
   if(document.querySelector('.chat.active .top')?.innerText.includes('Scheduled')) throw new Error('in scheduled view');
   const dt=new DataTransfer(); window.__files.forEach(f=>dt.items.add(f));
   const input=document.querySelector('.chat.active .chat-input .input-message-input[contenteditable="true"]');

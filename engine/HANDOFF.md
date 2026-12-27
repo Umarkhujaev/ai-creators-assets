@@ -3,7 +3,7 @@
 # AI CREATORS SMM — holat (18-dekabr 2026, ~23:25 Toshkent)
 
 ## Vazifa
-"AI CREATORS | SEGMENT" (https://t.me/aicreators_page) kanaliga Claude/Anthropic yangiliklari va foydali qo'llanmalar bo'yicha karusel postlar (rasm + caption). Kuniga 3 marta: 06:00, 12:00, 18:00 (Asia/Tashkent; 18-dekdan, WORKFLOW'ga qarang). 23:00–06:00 post yo'q. Hammasi jim: ekran, sichqoncha, Telegram Desktop'ga tegmaslik, foydalanuvchiga bildirishnoma yubormaslik. Rejali vazifa har 6 soatda ishga tushadi (trigger_id: trig_01UwduMcFPzEu6i7wLLDha2Q).
+"BIZNES TIZIMCHILARI | RAQAMLI G'OYALAR" (https://t.me/biznes_tizimchilar) kanaliga Claude/Anthropic yangiliklari va foydali qo'llanmalar bo'yicha karusel postlar (rasm + caption). Kuniga 3 marta: 06:00, 12:00, 18:00 (Asia/Tashkent; 18-dekdan, WORKFLOW'ga qarang). 23:00–06:00 post yo'q. Hammasi jim: ekran, sichqoncha, Telegram Desktop'ga tegmaslik, foydalanuvchiga bildirishnoma yubormaslik. Rejali vazifa har 6 soatda ishga tushadi (trigger_id: trig_01UwduMcFPzEu6i7wLLDha2Q).
 
 ## Qayerda nima
 - Repo: `Umarkhujaev/ai-creators-assets` (main)

@@ -1,6 +1,8 @@
 # AI CREATORS — kunlik avtomatik kontent jarayoni
 
-Kanal: **AI CREATORS | SEGMENT** — https://t.me/aicreators_page (Telegram Desktop'da "Kanallar" papkasida).
+> 27-dek: kanal qayta nomlandi → **BIZNES TIZIMCHILARI | RAQAMLI G'OYALAR**, https://t.me/biznes_tizimchilar (eski @aicreators_page ishlamaydi). Peer: `appPeersManager.getInputPeerById(-4450294652)`.
+
+Kanal: **BIZNES TIZIMCHILARI | RAQAMLI G'OYALAR** — https://t.me/biznes_tizimchilar (Telegram Desktop'da "Kanallar" papkasida).
 Til: o'zbekcha (lotin). Auditoriya: AI bilan ishlaydigan kreatorlar, SMMchilar, startapchilar, o'quvchilar.
 Jadval (18-dek 2026 dan, foydalanuvchi talabi): har 6 soatda — **06:00, 12:00, 18:00** (Asia/Tashkent), kuniga **3 ta** post. **23:00 dan 06:00 gacha hech qachon post qo'ymang.** Har ishga tushishda keyingi 3 ta slot.
 
@@ -12,7 +14,7 @@ Bu papkadagi fayllar:
 - `state.json` — oxirgi rejalashtirilgan vaqt va avval chiqqan mavzular. **Har ishdan keyin yangilang.**
 - `batches/` — har partiyaning `batch.py`, `captions.json`, rasmlari (`batches/<YYYY-MM-DD>/<slug>/NN.png`).
 
-## 1. Qaysi vaqtlarni to'ldirish (kanal sarlavhasi: "AI CREATORS | SEGMENT")
+## 1. Qaysi vaqtlarni to'ldirish (kanal sarlavhasi: "BIZNES TIZIMCHILARI | RAQAMLI G'OYALAR")
 
 1. `state.json` dan `last_scheduled_slot` ni o'qing.
 2. Keyingi 3 ta slot: `last_scheduled_slot` dan keyingi 06/12/18 lar. Agar u o'tmishda bo'lsa (yoki 1 soatdan kam qolgan bo'lsa), hozirgi vaqtdan kamida 1 soat keyingi birinchi slotdan boshlang.
@@ -57,7 +59,7 @@ const html = await (await fetch('/k/?r=<yangi>', {cache:'no-store'})).text();
 const poly = `<script>(function(){let id=0;const m=new Map();window.requestAnimationFrame=function(cb){const i=++id;m.set(i,setTimeout(()=>{m.delete(i);cb(performance.now())},16));return i};window.cancelAnimationFrame=function(i){clearTimeout(m.get(i));m.delete(i)};})();</script>`;
 let mod = html.replace(/<script>\s*\/\/ \* the browsers everything works in[\s\S]*?<\/script>/, ''); // brauzer tekshiruvini olib tashlash
 mod = mod.replace(/<head([^>]*)>/i, m => m + poly);
-history.replaceState(null, '', '/k/?r=<yangi>#@aicreators_page');
+history.replaceState(null, '', '/k/?r=<yangi>#@biznes_tizimchilar');
 document.open(); document.write(mod); document.close(); 'ok'
 ```
 3. **Kadr "pompalash":** har bir UI qadamidan keyin `computer` → `screenshot` (`scale: 0.1`) chaqiring — har skrinshot bitta render kadrini majburlaydi (IntersectionObserver, popup'lar shundan keyin ishlaydi). Shaxsiy chatlarni ko'rmaslik uchun doim `scale: 0.1`.
@@ -68,7 +70,7 @@ document.open(); document.write(mod); document.close(); 'ok'
 
 ### 5.0.A ENG ISHONCHLI (16-dek 2026 dan): UI'siz API usuli — AVVAL SHUNI ISHLATING
 16-dek kechqurun UI usuli osilib qoldi: albom "Send" qilingach rasmlar yuklanishi 0% da 4+ daqiqa turdi (preloader `0 119.38`), server'ga hech narsa bormadi. Sahifani qayta yuklab, rejalashtirishni to'g'ridan-to'g'ri MTProto API orqali qilish 100% ishladi va kadr pompalash ham, Solid tugmalar ham kerak emas:
-1. Boot (5.0 dagi 1–2-qadam), lekin URL'ga `#@aicreators_page` qo'shmasangiz ham bo'ladi (chat ochilishi shart emas). 2 ta `screenshot scale 0.1` → helperlar + `captionsN.json` ni yuklang.
+1. Boot (5.0 dagi 1–2-qadam), lekin URL'ga `#@biznes_tizimchilar` qo'shmasangiz ham bo'ladi (chat ochilishi shart emas). 2 ta `screenshot scale 0.1` → helperlar + `captionsN.json` ni yuklang.
 2. `(await __sched()).free` ni tekshiring.
 3. `__upPar(slug, N)` ni har post uchun chaqiring (hammasini birdaniga) → `await __waitFor(()=>Object.values(__P).every(s=>s.done||s.err),40000)` ni takrorlang. Qurilma interneti sekin: ~280 KB rasm ~7 s; 4 post (30 rasm) ≈ 6–8 daqiqa.
 4. Har post: `await __sendAlbum(__P[slug].media, __CAPS[slug], <unix_ts>)` → `"updates"`. Unix vaqtni Python'da hisoblang (`datetime(2026,12,18,8,0,tzinfo=+05:00).timestamp()`).
@@ -82,7 +84,7 @@ Kanalda bir vaqtda ko'pi bilan **100 ta** rejalashtirilgan xabar bo'lishi mumkin
 - Ishga tushganda avval `pending_schedule` dagi postlarni (sig'im bo'lsa) o'z vaqtiga joylang, keyin qolgan slotlar uchun yangi post tayyorlang.
 
 
-1. `preview_start` yoki `navigate`: `https://web.telegram.org/k/?r=<tasodifiy>#@aicreators_page` (har safar yangi `r` — hash bilan to'liq qayta yuklash kanalni ishonchli ochadi). Agar sahifa QR-kod/login ko'rsatsa — TO'XTANG, postlarni tayyor holda qoldiring va hisobotda "Telegram Web'ga qayta kirish kerak" deb yozing.
+1. `preview_start` yoki `navigate`: `https://web.telegram.org/k/?r=<tasodifiy>#@biznes_tizimchilar` (har safar yangi `r` — hash bilan to'liq qayta yuklash kanalni ishonchli ochadi). Agar sahifa QR-kod/login ko'rsatsa — TO'XTANG, postlarni tayyor holda qoldiring va hisobotda "Telegram Web'ga qayta kirish kerak" deb yozing.
 2. `javascript_tool` bilan `wk_helpers.js` dagi butun kodni sahifaga o'rnating (u `window.__prep, __open, __setTime, __confirm, __back, __title, __waitFor` ni yaratadi). Sahifa qayta yuklansa — qayta o'rnating.
 3. Har post uchun (bitta chaqiruv 45 soniyadan oshmasin, shuning uchun bo'lib bajaring):
    a. `__back()` (Scheduled ko'rinishdan chiqish) → `__prep(slug, N)` → keyingi chaqiruvda `await __waitFor(()=>__files||__perr, 40000)` — `__files.length===N` ekanini tekshiring.
