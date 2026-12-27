@@ -1,5 +1,19 @@
 # Vakansiyalar tahlili — jurnal (eng yangisi tepada)
 
+## 2026-12-27 18:00 — 1 ta lid (6 soat, 31 ta post ko'rildi, 7 tasi kalit so'zga mos) → PROYEKT MENEJERLAR (sinovdagilar)
+(17:58 da yuborildi.)
+📋 Vakansiyalar · 27-dekabr, 18:00
+
+1. JiDDi Labs (marketing agentligi) — Videooperator (Reels, reklama kreativlari), 7–12 mln + KPI, ofis, Toshkent
+Taklif: Reels/reklama syomkasi + montajni autsors (real video + montaj)
+Aloqa: @JiDDi_HR · +998 99 900 00 60
+[manba: rizqimuz/10787]
+
+💡 Ular shtat izlayapti — portfolio bilan loyiha/oylik paket asosida hamkor syomka jamoasi sifatida taklif qiling.
+✅ 1 ta PM oladi, natijani shu yerga yozadi.
+
+(Yuborilmadi: manavakansiya_uz/76857 — Biogenica call-markaz; 76855 — BIOSHA sotuv menejeri; 76852 — eshik savdosi konsultanti; rizqimuz/10786, kasbdoruz/5907 — BREVAN sotuv operatori; hirelyuz/1785 — IT Time Academy frontend o'qituvchisi, Namangan (avval ham o'tkazilgan).)
+
 ## 2026-12-27 15:25 — BIR MARTALIK: targetolog qidirayotganlar (14 kun, 1619 ta post ko'rildi, 24 tasi target kalit so'ziga mos) → PROYEKT MENEJERLAR (sinovdagilar)
 (Foydalanuvchi so'rovi bilan. Yopilgan e'lon belgisi (topildi/yopildi) hech birida yo'q.)
 🎯 Targetolog qidirayotganlar · 13–27-dekabr (2 hafta)
