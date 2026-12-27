@@ -1,5 +1,18 @@
 # Vakansiyalar tahlili — jurnal (eng yangisi tepada)
 
+## 2026-12-27 15:25 — BIR MARTALIK: targetolog qidirayotganlar (14 kun, 1619 ta post ko'rildi, 24 tasi target kalit so'ziga mos) → PROYEKT MENEJERLAR (sinovdagilar)
+(Foydalanuvchi so'rovi bilan. Yopilgan e'lon belgisi (topildi/yopildi) hech birida yo'q.)
+🎯 Targetolog qidirayotganlar · 13–27-dekabr (2 hafta)
+1. Benefit marketing agentligi — Targetolog, 8 mln + KPI — @Zayniddin7S [hirelyuz/1771, freelancer_Uzbek/11352, marketingdaishla/2152]
+2. SMM agentlik (Chilonzor, Lutfi 24) — Targetolog (Meta Ads), 7 mln+ — @Xoliqov_mirshod [freelancer_Uzbek/11353, hirelyuz/1772]
+3. Tibbiy sog'lomlashtirish markazi — Targetolog, 7–12 mln — @Muhammadali_Xudayberdiyev [hirelyuz/1740, freelancer_Uzbek/11305, marketingdaishla/2144]
+4. Ko'z Nuri klinikasi — Marketolog, 12 mln + KPI — @marketolist · +998 93 231 69 99 [kasbdoruz/5902, freelancer_Uzbek/11370, hirelyuz/1783]
+5. Melores (Sebzor) — Marketolog, 8 mln → foydaning 25% — @Habibulla866 [marketingdaishla/2138, hirelyuz/1706] (yangi)
+6. Klinika — SMM menejer (target bilan), $500+ — @f_9073 [rizqimuz/10774, freelancer_Uzbek/11348, hirelyuz/1768]
+7. RIYA PLAY — SMM menejer (target kreativlari), 4–8 mln — @RIYAPLAY2017 [rizqimuz/10779, freelancer_Uzbek/11362]
+💡 Hammasi ofis, onlayn yo'q: agentliklarga doimiy target hamkori, klinikalarga KPI'li autsors jamoa.
+(O'tkazildi: Alliance Business Consult sotuv menejeri; FULFIL montajor; Reels ssenarist; ASKO kontent meyker; Najot Ta'lim SMM mentor; teamwork_uz/2811 maqola.)
+
 ## 2026-12-27 13:00 — 1 ta lid (6 soat, 23 ta post ko'rildi, 4 tasi kalit so'zga mos) → PROYEKT MENEJERLAR (sinovdagilar)
 (12:57 da yuborildi.)
 📋 Vakansiyalar · 27-dekabr, 13:00

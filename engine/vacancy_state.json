@@ -114,7 +114,10 @@
   "rizqimuz/10781",
   "hirelyuz/1781",
   "teamwork_uz/2849",
-  "joblinkuz/8355"
+  "joblinkuz/8355",
+  "hirelyuz/1706",
+  "marketingdaishla/2138",
+  "hirelyuz/1768"
  ],
  "companies_sent": [
   "FULFIL MCHJ",
@@ -166,9 +169,11 @@
   "Ta'lim loyihasi (@behru_zssem) — kontentmeyker",
   "Davlat tashkiloti (Laravel, hirely FTFRA6)",
   "Buyurtma №1415 (teamwork.uz, fintech yechim)",
-  "Digital City (Andijon, AI ustozlar)"
+  "Digital City (Andijon, AI ustozlar)",
+  "Melores"
  ],
- "last_sent": "2026-12-27T12:57+05:00",
+ "last_sent": "2026-12-27T15:25+05:00",
  "first_digest": "19-dek 17:30: 11 ta lid (3 ta onlayn), aloqa ma'lumotlari bilan.",
- "last_run": "2026-12-27T13:00+05:00 slot, 12:57 da bajarildi (1 ta lid yuborildi)"
+ "last_run": "2026-12-27T13:00+05:00 slot, 12:57 da bajarildi (1 ta lid yuborildi)",
+ "targetolog_digest": "27-dek 15:25: bir martalik targetolog tahlili (13–27-dek), 7 ta lid PM guruhiga yuborildi."
 }
