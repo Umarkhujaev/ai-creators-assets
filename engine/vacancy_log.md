@@ -1,5 +1,19 @@
 # Vakansiyalar tahlili — jurnal (eng yangisi tepada)
 
+## 2026-12-27 08:00 — 1 ta lid (18 soat, 49 ta post ko'rildi, 12 tasi kalit so'zga mos) → PROYEKT MENEJERLAR (sinovdagilar)
+(Ishga tushish 11:18 ga surildi, 11:20 da yuborildi. Oxirgi yuborishdan (26-dek 18:00) beri 18 soat skan qilindi.)
+📋 Vakansiyalar · 27-dekabr, 11:20
+
+1. 🔥 Buyurtma №1415 — fintech (Tezda, Yubor, Tezpay kabi) tayyor yechim, mobil ilova, narx kelishiladi, onlayn
+Taklif: Fintech mobil ilova / to'lov yechimini ishlab berish (dasturlash)
+Aloqa: @movexgo_support
+[manba: teamwork_uz/2849 — https://teamwork.uz/task/1415]
+
+💡 Sohada tajriba va hujjat ishlarini bilish so'ralgan — avval aniq funksiyalar va litsenziya/hujjat talablarini so'rang, keyin muddat va narx ayting.
+✅ 1 ta PM oladi, natijani shu yerga yozadi.
+
+(Yuborilmadi: ish_qidiring/12164 — ofis administratori (CRM kiritish); manavakansiya_uz/76832 — SAVOD call-markaz operatori; 76828 — Biogenica call-markaz; 76819 — Yoshlar biznes maktabi sotuv menejeri; 76815 — AOFENG savdo; 76814 — eshik savdosi; freelance_uzb/4784 — rezyume (dasturchi); kasbdoruz/5904 — Brevan sotuv operatori; freelancer_Uzbek/11373, rizqimuz/10783 — FLOWERS GARDEN sotuv operatori; freelancer_Uzbek/11372 — Alliance Business Consult B2B sotuv menejeri.)
+
 ## 2026-12-26 18:00 — 1 ta lid (6 soat, 36 ta post ko'rildi, 12 tasi kalit so'zga mos) → PROYEKT MENEJERLAR (sinovdagilar)
 📋 Vakansiyalar · 26-dekabr, 18:00
 
