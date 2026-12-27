@@ -12,7 +12,7 @@
     12,
     18
   ],
-  "last_scheduled_slot": "2026-12-23T18:00:00+05:00",
+  "last_scheduled_slot": "2026-12-28T12:00",
   "topics_done": [
     "Claude Fable 5.2 va Mythos 5.2 chiqishi (9-noyabr)",
     "Claude'dan yaxshi javob olishning 5 qoidasi (prompt formulasi)",
@@ -360,5 +360,17 @@
     }
   },
   "channel_link": "https://t.me/biznes_tizimchilar",
-  "channel_peer_id": -4450294652
+  "channel_peer_id": -4450294652,
+  "guides_posted": [
+    {
+      "file": "Biznes_uchun_100_ta_Claude_kodi.pdf",
+      "scheduled": "2026-12-27T18:00",
+      "sched_msg_id": 482
+    },
+    {
+      "file": "Biznesingizga_6_ta_AI_xodim.pdf",
+      "scheduled": "2026-12-28T12:00",
+      "sched_msg_id": 483
+    }
+  ]
 }
