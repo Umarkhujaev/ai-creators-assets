@@ -26,6 +26,15 @@
    "cover": "f13_qoy_narxi_cover.jpg",
    "caption": "f13_qoy_narxi",
    "dur": 57
+  },
+  {
+   "slug": "f14_raps_shroti",
+   "n": 14,
+   "src": "IMG_8621.MOV",
+   "mp4": "f14_raps_shroti.mp4",
+   "cover": "f14_raps_shroti_cover.jpg",
+   "caption": "f14_raps_shroti",
+   "dur": 59
   }
  ],
  "posted": [],
@@ -60,7 +69,8 @@
   "IMG_8442.MOV",
   "IMG_8478.MOV",
   "IMG_8511.MOV",
-  "IMG_8569.MOV"
+  "IMG_8569.MOV",
+  "IMG_8621.MOV"
  ],
  "pending_review": [
   {
@@ -362,5 +372,5 @@
   "lv_0_20260912224554.mp4",
   "lv_0_20260912225018.mp4"
  ],
- "next_n": 14
+ "next_n": 15
 }

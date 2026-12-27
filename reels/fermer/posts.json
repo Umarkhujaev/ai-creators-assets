@@ -165,5 +165,19 @@
   "cover_title": "Qo'y narxi",
   "cover_sub": "NEGA BUNCHA FARQ?",
   "cover_t": 35
+ },
+ "f14_raps_shroti": {
+  "src": "/home/claude/fermer/src/IMG_8621.MOV",
+  "kicker": "FERMER MASLAHATI",
+  "hook": "Qo'ylaringiz tezroq semirsin desangiz",
+  "accent": [
+   "tezroq",
+   "semirsin"
+  ],
+  "hook_y": 1250,
+  "cta": "Saqlab qo'ying va fermer do'stingizga yuboring",
+  "cover_title": "Raps shroti",
+  "cover_sub": "QO'Y UCHUN YEM",
+  "cover_t": 12
  }
 }
