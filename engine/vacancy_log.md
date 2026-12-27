@@ -1,5 +1,19 @@
 # Vakansiyalar tahlili — jurnal (eng yangisi tepada)
 
+## 2026-12-27 13:00 — 1 ta lid (6 soat, 23 ta post ko'rildi, 4 tasi kalit so'zga mos) → PROYEKT MENEJERLAR (sinovdagilar)
+(12:57 da yuborildi.)
+📋 Vakansiyalar · 27-dekabr, 13:00
+
+1. Digital City — AI yo'nalishlari ustozlari (AI dasturlash, grafik dizayn + AI, Data Science + AI va b.), 300$+, Andijon, joyida
+Taklif: Tayyor AI kurs moduli / master-klass hamkorlikda (AI kurslar)
+Aloqa: @aidoktoruz · +998 95 805 45 67
+[manba: joblinkuz/8355]
+
+💡 Ular shtat ustoz izlashyapti — xodim emas, hamkor sifatida tayyor AI modul yoki onlayn master-klass taklif qiling.
+✅ 1 ta PM oladi, natijani shu yerga yozadi.
+
+(Yuborilmadi: hirelyuz/1785 — IT Time Academy frontend o'qituvchisi, Namangan (Leaders Academy kabi o'tkazildi); ish_qidiring/12164 — ofis administratori; manavakansiya_uz/76832 — SAVOD call-markaz operatori — ikkalasi 08:00 slotida ham o'tkazilgan.)
+
 ## 2026-12-27 08:00 — 1 ta lid (18 soat, 49 ta post ko'rildi, 12 tasi kalit so'zga mos) → PROYEKT MENEJERLAR (sinovdagilar)
 (Ishga tushish 11:18 ga surildi, 11:20 da yuborildi. Oxirgi yuborishdan (26-dek 18:00) beri 18 soat skan qilindi.)
 📋 Vakansiyalar · 27-dekabr, 11:20
