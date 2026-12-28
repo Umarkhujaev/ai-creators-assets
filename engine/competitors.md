@@ -1,5 +1,27 @@
 # Raqobatchilar monitoringi (eng yangisi tepada)
 
+## 2026-12-28 (oxirgi 7 kun, 9 kanal + biz; haftalik avtomatik)
+Δ = 26-dek baseline'ga nisbatan obunachi farqi. O'rtacha ko'rish 7 kunlik (baseline 30 kunlik edi); 26–27-dek postlari hali ko'rish yig'yapti.
+| Kanal | Obunachi (Δ) | Post/7 kun | O'rtacha ko'rish (% obun.) | Haftaning eng zo'ri (format · mavzu) |
+|---|---|---|---|---|
+| @Mahmudjon_Inomjonov | 16 224 (+51) | 14 | 1 942 (12%) | PDF-skill "AI hidini yo'qotish" 85 fwd; PDF "Raqobat agent" (har kuni 8:00 hisobot) 69 fwd; matn-yangilik 2 477 ko'rish |
+| @xondamirai | 6 383 (+129) | 6 | 2 903 (45%) | Video taqqoslash "Opus 4.5 vs 5.6" 3 732/47 fwd; inglizcha copy-paste prompt (Mini App) 42 fwd |
+| @aicreatorsuz | 5 868 (+54) | 12 | 882 (15%) | Video 1 249; voronka: so'rovnoma → "qayerda vaqt yo'qotyapsiz" → bepul diagnostika havolasi; krujok |
+| @Abdulloh_Zokirovai | 3 582 (−15) | 6 | 937 (26%) | Amaliy holat (Claude'da tokcha chizdirish) 1 311; GitHub UI to'plami 16 fwd |
+| @vibecodingkurs | 3 177 (+28) | 16 | 1 085 (34%) | Yangilik-karta "Claude Duet" 1 953; klubda jonli efir "Agent formulasi: istalgan biznesga AI yordamchi" → checkout |
+| @rsadullaev | 2 660 (+68) | 3 | 1 098 (41%) | PDF "Ovozdan pul ishlash (ElevenLabs)" 59 fwd; krujok 1 186 |
+| @ilmixuz | 1 763 (+36) | 29 | 542 (31%) | .zip "claude-limit-paketi" 47 fwd; Opus 5.6 bilan yasalgan HTML o'yin fayllari 8–10 fwd |
+| @pulatovjurabek | 547 (−1) | 0 | — | Jim (2-hafta) |
+| @oybekustemirov | 421 (+38) | 0 | — | Post yo'q, lekin obunachi o'sgan |
+| **@biznes_tizimchilar (biz)** | 170 (−2) | 7 | 29 (17%) | Albom "5 ta ishni Claude o'zi bajarsin" 46; PDF "100 ta Claude kodi" 15 (1 kun); forward 0 |
+
+Xulosa:
+- Forward hamon faqat **fayldan** keladi: PDF/skill/.zip (47–85 fwd). Bizda fayl albomdan keyin keldi va forward 0 — fayl alohida, natijani va'da qiluvchi izoh bilan chiqishi kerak.
+- **Biznes-agent mavzusi bandlanmoqda:** Mahmudjon "Raqobat agent" PDF, Vibecoding "istalgan biznesga AI yordamchi" jonli efiri. Biz tor yo'nalishni (biznes jarayoni → SOP → agent) aniq keyslar bilan egallashimiz kerak.
+- AI Creators voronkasi: so'rovnoma → natija posti → bepul diagnostika. Biznes uchun "15 daqiqalik tizim diagnostikasi" sifatida moslashtirish mumkin.
+- Shaxs formati (krujok, video taqqoslash) o'rtachadan yuqori; bizda yo'q.
+- Biz haftada 7 post chiqardik (jadval 21), o'rtacha 29 ko'rish — miqdordan ko'ra fayl + voronka muhim.
+
 ## 2026-12-26 (30 kun, 9 kanal; kod: engine/compet2.js)
 | Kanal | Obunachi | Post/kun | O'rtacha ko'rish | Eng kuchli |
 |---|---|---|---|---|

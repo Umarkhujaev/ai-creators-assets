@@ -303,7 +303,7 @@
       "captions": "captions14.json"
     }
   ],
-  "last_competitor_analysis": "2026-12-26",
+  "last_competitor_analysis": "2026-12-28",
   "competitors": {
     "xondamirai": "Xondamir Xolmurodov",
     "vibecodingkurs": "Vibecoding.uz",
@@ -372,5 +372,69 @@
       "scheduled": "2026-12-28T12:00",
       "sched_msg_id": 483
     }
-  ]
+  ],
+  "competitor_weekly": {
+    "2026-12-28": {
+      "xondamirai": {
+        "subs": 6383,
+        "posts7": 6,
+        "avg": 2903,
+        "fwdTop": 47
+      },
+      "vibecodingkurs": {
+        "subs": 3177,
+        "posts7": 16,
+        "avg": 1085,
+        "fwdTop": 13
+      },
+      "rsadullaev": {
+        "subs": 2660,
+        "posts7": 3,
+        "avg": 1098,
+        "fwdTop": 59
+      },
+      "oybekustemirov": {
+        "subs": 421,
+        "posts7": 0,
+        "avg": 0,
+        "fwdTop": 0
+      },
+      "ilmixuz": {
+        "subs": 1763,
+        "posts7": 29,
+        "avg": 542,
+        "fwdTop": 47
+      },
+      "aicreatorsuz": {
+        "subs": 5868,
+        "posts7": 12,
+        "avg": 882,
+        "fwdTop": 8
+      },
+      "Abdulloh_Zokirovai": {
+        "subs": 3582,
+        "posts7": 6,
+        "avg": 937,
+        "fwdTop": 16
+      },
+      "pulatovjurabek": {
+        "subs": 547,
+        "posts7": 0,
+        "avg": 0,
+        "fwdTop": 0
+      },
+      "Mahmudjon_Inomjonov": {
+        "subs": 16224,
+        "posts7": 14,
+        "avg": 1942,
+        "fwdTop": 85
+      },
+      "_biz": {
+        "subs": 170,
+        "posts7": 7,
+        "avg": 29,
+        "fwdTop": 0
+      }
+    }
+  }
 }
