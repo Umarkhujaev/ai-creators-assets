@@ -193,5 +193,19 @@
   "cover_title": "Qo'y yoki sigir?",
   "cover_sub": "QAYSI BIRI FOYDALI",
   "cover_t": 14
+ },
+ "f16_semirtirish": {
+  "src": "/home/claude/fermer/src/IMG_8836.MOV",
+  "kicker": "FERMER MASLAHATI",
+  "hook": "Qo'y tez semirishi uchun ratsion",
+  "accent": [
+   "tez",
+   "semirishi"
+  ],
+  "hook_y": 1250,
+  "cta": "Saqlab qo'ying va fermer do'stingizga yuboring",
+  "cover_title": "Semirtirish ratsioni",
+  "cover_sub": "QO'Y UCHUN KUNDALIK YEM",
+  "cover_t": 12
  }
 }
