@@ -1,5 +1,8 @@
 # Vakansiyalar tahlili — jurnal (eng yangisi tepada)
 
+## 2026-12-28 13:00 — yangi mos e'lon yo'q (6 soat, 21 ta post ko'rildi, 3 tasi kalit so'zga mos). Guruhga hech narsa yuborilmadi.
+(12:58 da bajarildi. O'tkazildi: hirelyuz/1788, freelancer_Uzbek/11379 — JiDDi Labs videooperator, 27-dek 17:58 da yuborilgan (cross-post); manavakansiya_uz/76865 — SAVOD call-markaz operatori. Qolganlari: sotuvchi, administrator, tikuvchi, kafe, o'qituvchi, reklama (freelancer_Uzbek/11378) — mos emas.)
+
 ## 2026-12-28 08:00 — yangi mos e'lon yo'q (17 soat, 29 ta post ko'rildi, 5 tasi kalit so'zga mos). Guruhga hech narsa yuborilmadi.
 (Ishga tushish 10:25 ga surildi. O'tkazildi: freelancer_Uzbek/11379, hirelyuz/1787 — JiDDi Labs videooperator, 27-dek 17:58 da yuborilgan (cross-post); manavakansiya_uz/76865 — SAVOD call-markaz operatori; Bernamgo/3962 — EZGO poyafzal fabrikasi (OTK, HR, buxgalter); freelancer_Uzbek/11377 — Cinema Group syomka reklamasi.)
 
