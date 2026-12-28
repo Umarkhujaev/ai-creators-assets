@@ -179,5 +179,19 @@
   "cover_title": "Raps shroti",
   "cover_sub": "QO'Y UCHUN YEM",
   "cover_t": 12
+ },
+ "f15_qoy_yoki_sigir": {
+  "src": "/home/claude/fermer/src/IMG_8835.MOV",
+  "kicker": "FERMER MASLAHATI",
+  "hook": "Qo'y boqqan foydalimi yoki sigir?",
+  "accent": [
+   "qo'y",
+   "sigir?"
+  ],
+  "hook_y": 1200,
+  "cta": "Saqlab qo'ying va fermer do'stingizga yuboring",
+  "cover_title": "Qo'y yoki sigir?",
+  "cover_sub": "QAYSI BIRI FOYDALI",
+  "cover_t": 14
  }
 }
