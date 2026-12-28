@@ -1,5 +1,24 @@
 # Vakansiyalar tahlili — jurnal (eng yangisi tepada)
 
+## 2026-12-28 18:00 — 2 ta lid (6 soat, 29 ta post ko'rildi, 5 tasi kalit so'zga mos) → PROYEKT MENEJERLAR (sinovdagilar)
+(17:57 da yuborildi.)
+📋 Vakansiyalar · 28-dekabr, 18:00
+
+1. Celion IT kompaniyasi — Mobilograf (Reels, montaj, AI bilan), maosh suhbatda, ofis, Toshkent
+Taklif: Reels syomka + montaj + AI kontent autsors (real video + montaj)
+Aloqa: @hr_ufarmer
+[manba: freelancer_Uzbek/11382]
+
+2. Uychi Food — Mobilograf, maosh suhbatda, joyida
+Taklif: Oylik Reels syomka + montaj paketi (real video)
+Aloqa: 50 703 06 60
+[manba: Bernamgo/3965]
+
+💡 Ikkalasi shtat izlayapti — oylik kontent paketi va portfolio bilan hamkor jamoa sifatida taklif qiling.
+✅ 1 ta PM oladi, natijani shu yerga yozadi.
+
+(Yuborilmadi: manavakansiya_uz/76883 — eshik savdosi konsultanti; ish_qidiring/12184 — Giper Brend Stroy omborchi; freelancer_Uzbek/11380 — rezyume (Python dasturchi). Qolganlari: sotuvchi, call-markaz, administrator, restoran, HR stajor, reklama — mos emas.)
+
 ## 2026-12-28 13:00 — yangi mos e'lon yo'q (6 soat, 21 ta post ko'rildi, 3 tasi kalit so'zga mos). Guruhga hech narsa yuborilmadi.
 (12:58 da bajarildi. O'tkazildi: hirelyuz/1788, freelancer_Uzbek/11379 — JiDDi Labs videooperator, 27-dek 17:58 da yuborilgan (cross-post); manavakansiya_uz/76865 — SAVOD call-markaz operatori. Qolganlari: sotuvchi, administrator, tikuvchi, kafe, o'qituvchi, reklama (freelancer_Uzbek/11378) — mos emas.)
 
