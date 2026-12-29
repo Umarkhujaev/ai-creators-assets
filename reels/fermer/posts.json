@@ -207,5 +207,19 @@
   "cover_title": "Semirtirish ratsioni",
   "cover_sub": "QO'Y UCHUN KUNDALIK YEM",
   "cover_t": 12
+ },
+ "f17_sifatli_yem": {
+  "src": "/home/claude/fermer/src/IMG_8914.MOV",
+  "kicker": "FERMER MASLAHATI",
+  "hook": "Qo'yingizga qanday yem beryapsiz?",
+  "accent": [
+   "qanday",
+   "yem"
+  ],
+  "hook_y": 1250,
+  "cta": "Saqlab qo'ying va fermer do'stingizga yuboring",
+  "cover_title": "Sifatli yem",
+  "cover_sub": "QO'Y UCHUN DON YEM",
+  "cover_t": 16
  }
 }
