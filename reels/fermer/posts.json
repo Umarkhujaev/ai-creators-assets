@@ -221,5 +221,19 @@
   "cover_title": "Sifatli yem",
   "cover_sub": "QO'Y UCHUN DON YEM",
   "cover_t": 16
+ },
+ "f18_naslli_qochqor": {
+  "src": "/home/claude/fermer/src/IMG_9101.MOV",
+  "kicker": "FERMER MASLAHATI",
+  "hook": "Naslli qo'chqor qanday bo'ladi?",
+  "accent": [
+   "naslli",
+   "qo'chqor"
+  ],
+  "hook_y": 1250,
+  "cta": "Saqlab qo'ying va fermer do'stingizga yuboring",
+  "cover_title": "Naslli qo'chqor",
+  "cover_sub": "ARASHAN NUR CHORVA",
+  "cover_t": 9
  }
 }
