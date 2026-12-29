@@ -1,15 +1,6 @@
 {
  "ready": [
   {
-   "slug": "f14_raps_shroti",
-   "n": 14,
-   "src": "IMG_8621.MOV",
-   "mp4": "f14_raps_shroti.mp4",
-   "cover": "f14_raps_shroti_cover.jpg",
-   "caption": "f14_raps_shroti",
-   "dur": 59
-  },
-  {
    "slug": "f15_qoy_yoki_sigir",
    "n": 15,
    "src": "IMG_8835.MOV",
@@ -157,9 +148,15 @@
    "n": 13,
    "suggest": "2026-12-29T09:00+05:00",
    "sent_at": "2026-12-28T20:01+05:00"
+  },
+  {
+   "slug": "f14_raps_shroti",
+   "n": 14,
+   "suggest": "2026-12-29T20:00+05:00",
+   "sent_at": "2026-12-29T13:06+05:00"
   }
  ],
- "next_suggest": "2026-12-29T20:00+05:00",
+ "next_suggest": "2026-12-30T09:00+05:00",
  "mode": "Botga yuborish (foydalanuvchi Instagram'ga o'zi joylaydi). Zapier/Meta ulanmagan.",
  "sent_originals": [
   {
