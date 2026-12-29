@@ -1,5 +1,34 @@
 # Vakansiyalar tahlili — jurnal (eng yangisi tepada)
 
+## 2026-12-29 18:00 — 4 ta lid topildi, guruhga YUBORILMADI (ishga tushish 22:28 ga surildi — 22:00 dan keyin yuborilmaydi)
+(10 soat skan qilindi: 50 ta post ko'rildi, 17 tasi kalit so'zga mos. Tayyor qoralama quyida; 30-dek 08:00 run'i vacancy_state.json → pending/catch_up_from bo'yicha yuborsin.)
+📋 Vakansiyalar · 30-dekabr, 08:00 (qoralama)
+
+1. 🔥 Makkadagi hayot MCHJ — Video montajchi (telefonda, kuniga 1–3 video), 2 mln, masofaviy
+Taklif: Oylik montaj paketi (video montaj)
+Aloqa: @ceo_mkh
+[manba: rizqimuz/10792, hirelyuz/1792]
+
+2. Mono Flowers (gul do'koni) — SMM menejer, 6 mln+, kuniga 3–4 soat do'konda
+Taklif: SMM yuritish + Reels syomka/montaj paketi
+Aloqa: @monoflowers_uz_admin
+[manba: rizqimuz/10791, freelancer_Uzbek/11387, kasbdoruz/5909]
+
+3. NXTA marketing agentligi — Video montajor (After Effects, Premiere), oylik, ofis
+Taklif: Montaj subpodryad (video montaj)
+Aloqa: t.me/manavakansiya_uz/76910
+[manba: manavakansiya_uz/76910]
+
+4. NOVATIO — Middle PHP dasturchi
+Taklif: Autsors dasturlash (sayt/backend)
+Aloqa: https://hirely.uz/j/7ZZRZH
+[manba: hirelyuz/1791]
+
+💡 Makkadagi hayot'ga darhol 1 ta namunaviy montaj yuboring — onlayn va tez yopiladi.
+✅ 1 ta PM oladi, natijani shu yerga yozadi.
+
+(Yuborilmadi/o'tkazildi: manavakansiya_uz/76917 — NAF Media SMM, bugun 13:00 da yuborilgan; 76921 — SMM Academy onlayn administrator; 76920 — eshik savdosi; 76911 — BIOSHA sotuv; joblinkuz/8366, rizqimuz/10788 — call-operator; ish_qidiring/12202 — savdo agenti; 12198 — o'quv markazi (CRM operator); rizqimuz/10789 — BrandFace kanal reklamasi; Bernamgo/3977 — foydali post.)
+
 ## 2026-12-29 13:00 — 3 ta lid (20 soat, 53 ta post ko'rildi, 10 tasi kalit so'zga mos) → PROYEKT MENEJERLAR (sinovdagilar)
 (13:05 da yuborildi. 29-dek 08:00 sloti bajarilmagan, shuning uchun 28-dek 18:00 dan beri skan qilindi.)
 📋 Vakansiyalar · 29-dekabr, 13:00

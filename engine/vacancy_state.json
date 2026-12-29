@@ -187,6 +187,25 @@
  ],
  "last_sent": "2026-12-29T13:00+05:00",
  "first_digest": "19-dek 17:30: 11 ta lid (3 ta onlayn), aloqa ma'lumotlari bilan.",
- "last_run": "2026-12-29T13:00+05:00 slot, 13:05 da bajarildi (3 ta lid yuborildi; 08:00 sloti o'tkazib yuborilgan, 20 soat skan qilindi)",
- "targetolog_digest": "27-dek 15:25: bir martalik targetolog tahlili (13–27-dek), 7 ta lid PM guruhiga yuborildi."
+ "last_run": "2026-12-29T18:00+05:00 slot, 22:28 da ishga tushdi (22:00 dan keyin) — skan qilindi, 4 ta lid topildi, guruhga YUBORILMADI",
+ "targetolog_digest": "27-dek 15:25: bir martalik targetolog tahlili (13–27-dek), 7 ta lid PM guruhiga yuborildi.",
+ "catch_up_from": "2026-12-29T12:30+05:00",
+ "pending": {
+  "note": "29-dek 18:00 sloti 22:28 da ishga tushdi; VACANCY.md bo'yicha 22:00 dan keyin yuborilmaydi. Keyingi (30-dek 08:00) run catch_up_from dan beri skan qilsin va bu lidlarni (hali faol bo'lsa) yangi e'lonlar bilan birga yuborsin, so'ng 'sent'ga yozib, bu maydonni o'chirsin.",
+  "posts": [
+   "rizqimuz/10792",
+   "hirelyuz/1792",
+   "rizqimuz/10791",
+   "freelancer_Uzbek/11387",
+   "kasbdoruz/5909",
+   "manavakansiya_uz/76910",
+   "hirelyuz/1791"
+  ],
+  "companies": [
+   "Makkadagi hayot MCHJ (video montajchi)",
+   "Mono Flowers",
+   "NXTA marketing agentligi (video montajor)",
+   "NOVATIO (PHP)"
+  ]
+ }
 }

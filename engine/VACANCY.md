@@ -10,6 +10,7 @@ Aloqa: @segment_mijozlar · +998 93 169 30 70 · Instagram: @ai_tadbirkor, @ai_s
 ## Ish tartibi
 1. Telegram Web (WORKFLOW.md 5.0 boot) → `wk_helpers.js` + `vacancy.js` ni o'rnating.
 2. `await __vacScan(soat)` — 08:00 da 14 soat (tungi e'lonlar), 13:00 va 18:00 da 6 soat. `__vacList(0,40)` bilan o'qing.
+   Avval `vacancy_state.json` → `catch_up_from` va `pending` ni tekshiring: bo'lsa, skan oynasini `catch_up_from` dan hozirgacha qiling, `pending` lidlarini (hali faol bo'lsa) shu xabarga qo'shing, yuborgach `sent`/`companies_sent` ga o'tkazib, ikkala maydonni o'chiring. Ishga tushish 22:00 dan keyin bo'lsa — skan qilib qoralamani `pending` ga saqlang, guruhga yubormang.
 3. `vacancy_state.json` → `sent` dagi (kanal/id) va bir xil kompaniyaning dublikat (cross-post) e'lonlarini o'tkazib yuboring. "xodim topildi" / yopilgan e'lonlar, rezyumelar, kurs reklamalari, foydali postlar, call-operator/sotuvchi kabi bizga mos bo'lmagan ishlar — o'tkazing.
    **KERAK EMAS (foydalanuvchi, 28-dek 2026):** sotuv menejeri / savdo menejeri / ROP / sotuv operatori va **mobilograf** e'lonlari — umuman yubormang ("Real video" yoki "montaj" taklifi bilan ham). `vacancy.js` dagi `__VAC_EX` ularni avtomatik o'tkazadi.
 4. **QISQA FORMAT (foydalanuvchi talabi, 20-dek 2026).** Har lid ko'pi bilan 3 qator:
