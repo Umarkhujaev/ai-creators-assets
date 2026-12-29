@@ -1,5 +1,29 @@
 # Vakansiyalar tahlili — jurnal (eng yangisi tepada)
 
+## 2026-12-29 13:00 — 3 ta lid (20 soat, 53 ta post ko'rildi, 10 tasi kalit so'zga mos) → PROYEKT MENEJERLAR (sinovdagilar)
+(13:05 da yuborildi. 29-dek 08:00 sloti bajarilmagan, shuning uchun 28-dek 18:00 dan beri skan qilindi.)
+📋 Vakansiyalar · 29-dekabr, 13:00
+
+1. NAF Media (kreativ agentlik) — SMM-menejer, loyiha boshiga KPI 1,2–2 mln, gibrid (haftada 2–3 marta ofis)
+Taklif: SMM autsors — kontent reja + Reels g'oyalari (SMM)
+Aloqa: +998 93 523 39 62 · Instagram: @nafmedia.uz
+[manba: manavakansiya_uz/76901]
+
+2. BITO — Marketolog, 5 mln + KPI, ofis
+Taklif: SMM + target (Meta/Telegram Ads) autsors paketi
+Aloqa: @recruiter_Bito · +998 94 711 37 00
+[manba: marketingdaishla/2154, hirelyuz/1790]
+
+3. Beemark Agency — Videograf (Reels, YouTube montaj), 700–1500$, ofis, Toshkent
+Taklif: Syomka + montaj autsors (real video + montaj)
+Aloqa: https://forms.gle/wWUTc1Sz3AZzF94w7
+[manba: marketingdaishla/2153]
+
+💡 Uchchalasi shtat izlayapti — portfolio bilan oylik paket narxini tayyorlab, hamkor jamoa sifatida yozing.
+✅ 1 ta PM oladi, natijani shu yerga yozadi.
+
+(Yuborilmadi: manavakansiya_uz/76894 — SAVOD call-markaz operatori; 76884 — BIOSHA sotuv menejeri; 76883 — eshik savdosi konsultanti; ish_qidiring/12187 — savdo agenti; Bernamgo/3969 — EZGO fabrikasi (OTK, HR, buxgalter); marketingbolimi/5639 — foydali post. Qolganlari: sotuvchi, administrator va b. — mos emas.)
+
 ## 2026-12-28 18:00 — 2 ta lid (6 soat, 29 ta post ko'rildi, 5 tasi kalit so'zga mos) → PROYEKT MENEJERLAR (sinovdagilar)
 (17:57 da yuborildi.)
 📋 Vakansiyalar · 28-dekabr, 18:00
