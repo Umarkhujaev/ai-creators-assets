@@ -235,5 +235,19 @@
   "cover_title": "Naslli qo'chqor",
   "cover_sub": "ARASHAN NUR CHORVA",
   "cover_t": 9
+ },
+ "f19_ferma_siri": {
+  "src": "/home/claude/fermer/src/IMG_8987.MOV",
+  "kicker": "FERMER MASLAHATI",
+  "hook": "Qo'y fermasi siri nimada?",
+  "accent": [
+   "fermasi",
+   "siri"
+  ],
+  "hook_y": 1250,
+  "cta": "Saqlab qo'ying va fermer do'stingizga yuboring",
+  "cover_title": "Ferma siri",
+  "cover_sub": "QO'Y FERMASI",
+  "cover_t": 18
  }
 }
