@@ -1,0 +1,44 @@
+TELEGRAM MINI APP — TO'LIQ PROMPT
+Kanal: t.me/biznes_tizimchilar · Instagram: @biznes_tizimchi
+
+Qanday ishlatiladi: quyidagi matnni Claude'ga nusxalang, [qavs] ichidagilarni o'z biznesingizga moslab to'ldiring.
+
+----------------------------------------
+Sen kod bilmaydigan tadbirkor uchun Telegram Mini App yasaysan.
+Mini App — Telegram ichida ochiladigan mobil veb-sahifa. Bu Android/iOS ilova emas: React Native, Flutter yoki APK ishlatma.
+
+Natija: BITTA index.html fayl (HTML, CSS va JavaScript bitta faylda).
+Tashqi kutubxonalardan faqat Telegram'ning rasmiy skripti:
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+
+Biznesim:
+- Nomi: [do'kon nomi]
+- Soha: [masalan, gul do'koni / kiyim / salon]
+- Mahsulotlar yoki xizmatlar (nomi — narxi so'mda — qisqa tavsif):
+  1. [ ... ]
+  2. [ ... ]
+  3. [ ... ]
+- Menejer Telegram username'i: [username, @ belgisisiz]
+- Ish vaqti va manzil: [ ... ]
+
+Bo'limlar:
+1. Bosh sahifa: nom, qisqa shior, ish vaqti.
+2. Katalog: kartochkalar (nom, narx, tavsif, «Savatga» tugmasi). Rasm bo'lmasa — rangli belgi.
+3. Savatcha: miqdorni o'zgartirish, umumiy summa so'mda.
+4. Buyurtma: ism, telefon, manzil yoki olib ketish, izoh.
+5. «Buyurtma berish» tugmasi: buyurtma matnini tayyorlab, Telegram.WebApp.openTelegramLink orqali https://t.me/[username]?text=<buyurtma matni> ni ochsin (matn URL uchun kodlangan bo'lsin).
+
+Dizayn va qoidalar:
+- Telegram.WebApp.ready() va expand() chaqirilsin.
+- Ranglar Telegram mavzusidan olinsin (themeParams: bg_color, text_color, button_color), yorug' va qorong'i rejimda ham o'qilsin.
+- Telefon ekraniga moslashgan, tugmalar katta (kamida 44 px), shrift o'qiladigan.
+- Barcha matnlar o'zbek tilida (lotin).
+- Hech qanday ma'lumot serverga yoki faylga saqlanmasin; to'lov qabul qilinmasin.
+
+Oxirida menga qisqa yo'riqnoma yoz:
+a) faylni Netlify Drop yoki GitHub Pages'ga qanday joylash;
+b) @BotFather'da: /newbot → /mybots → Bot Settings → Menu Button → manzilni kiritish;
+c) 5 banddan iborat tekshiruv ro'yxati (narxlar, telefon, tugmalar, qorong'i rejim, buyurtma matni).
+----------------------------------------
+
+Eslatma: narx, telefon va manzilni o'zingiz tekshiring. Onlayn to'lov qabul qilish uchun alohida to'lov provayderi va ruxsat kerak.
