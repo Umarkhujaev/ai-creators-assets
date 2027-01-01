@@ -1,6 +1,6 @@
 # Zarvon namuna sayti. Yuqori papkadagi qat'iy qoidalar bu saytga mos emas, shu yerda o'ziniki qo'yiladi.
 Options -Indexes
-DirectoryIndex index.html
+DirectoryIndex index.html index.php
 <IfModule mod_rewrite.c>
 RewriteEngine On
 </IfModule>
