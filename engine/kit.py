@@ -52,7 +52,7 @@ p.body{font-size:40px;line-height:1.42;color:#D8D2C8;font-weight:500}
 .big-q{font-family:'Inter Display';font-weight:800;font-size:300px;line-height:.7;color:var(--a);opacity:.9}
 """
 
-ACC = {"YANGILIK": "#FF7A45", "QO‘LLANMA": "#B79CFF", "MONTAJ": "#3FD8C2", "QIZIQARLI": "#FFC94A", "FOYDALI": "#7CC4FF", "INTEGRATSIYA": "#FF6FAE", "STARTAP": "#9BE15D", "BOT": "#4DA3FF"}
+ACC = {"YANGILIK": "#FF7A45", "QO‘LLANMA": "#B79CFF", "MONTAJ": "#3FD8C2", "QIZIQARLI": "#FFC94A", "FOYDALI": "#7CC4FF", "INTEGRATSIYA": "#FF6FAE", "STARTAP": "#9BE15D", "BOT": "#4DA3FF", "TIZIM": "#5EE6A8"}
 
 
 def esc(s):
@@ -75,14 +75,14 @@ def frame(cat, idx, total, inner, last=False, glow=True):
     a = ACC[cat]
     cnt = f"{idx:02d} / {total:02d}" if total > 1 else ""
     sw = "" if (last or total == 1) else '<span class="swipe">Varaqlang <i></i></span>'
-    foot_l = "Saqlab qo‘ying" if (last or total == 1) else cat
+    foot_l = "Instagram @biznes_tizimchi · Telegram @biznes_tizimchilar" if (last or total == 1) else cat
     g = ""
     if glow:
         g = (f'<div class="glow" style="width:640px;height:640px;background:{a};top:-260px;right:-240px"></div>'
              f'<div class="glow" style="width:420px;height:420px;background:{a};bottom:-300px;left:-200px;opacity:.18"></div>')
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head>
 <body style="--a:{a}"><div class="s"><div class="bg-grid"></div>{g}
-<div class="top"><div class="brand"><span class="dot"></span>AI CREATORS</div><div class="cnt">{cnt}</div></div>
+<div class="top"><div class="brand"><span class="dot"></span>BIZNES TIZIMCHILARI</div><div class="cnt">{cnt}</div></div>
 <div class="main">{inner}</div>
 <div class="bot"><span>{foot_l}</span>{sw}</div></div></body></html>"""
 
