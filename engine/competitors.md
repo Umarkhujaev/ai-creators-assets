@@ -1,5 +1,19 @@
 # Raqobatchilar monitoringi (eng yangisi tepada)
 
+## 2027-01-01 (25-dek – 1-yan, bayram haftasi; qo'lda tahlil)
+| Kanal | Obunachi | Post | Eng zo'r post (ko'rish / forward) | Kimga qiziq |
+|---|---|---|---|---|
+| @Mahmudjon_Inomjonov | 16 213 | 2 | AI video (Opus 5.6 bilan) 2 552; AI-seriya "KURYER 1-qism" 1 418 | AI video/hikoya qiluvchi kreatorlar |
+| @xondamirai | 6 567 | 2 | Inglizcha copy-paste prompt: Telegram Mini App 3 050 / 48; telefonda ilova (YouTube) 2 620 | Kod bilmay ilova yasamoqchilar |
+| @aicreatorsuz | 5 882 | 4 | So'rovnoma → "blog yuritishga qiynalasizmi" 940 → bepul diagnostika | Bloger, SMM mutaxassislari |
+| @Abdulloh_Zokirovai | 3 486 | 22 | GPT-6.3 Astra keysi 1 175; Claude yashirin tekshiruvi 719; bitta promptdan ralli o'yini 621 | Yangilik kuzatuvchilar, maxfiylik |
+| @vibecodingkurs | 3 181 | 1 | Najot Ta'lim hamkorlik e'loni 846 | O'quvchilar |
+| @ilmixuz | 1 906 | 28 | "7 pullik xizmatning bepul muqobili" 720/32; Claude Academy bepul 727/15; o'yin/video .txt promptlar 12–15 fwd; ovoz firibgarligidan oilani himoya 620 | Bepul vosita izlovchilar, oddiy foydalanuvchi |
+| @rsadullaev, @pulatovjurabek, @oybekustemirov | — | 0–1 | bayramda jim | — |
+
+Xulosa: (1) kod bilmay ilova/o'yin yasash + nusxalanadigan prompt — eng ko'p forward; (2) AI video/seriya — eng ko'p ko'rish; (3) bepul vositalar va bepul o'qish; (4) maxfiylik va firibgarlik; (5) post + alohida .txt prompt fayli forward oladi.
+Biz moslab chiqardik (5–6-yan): Mini App do'kon katalogi + .txt prompt; AI ovoz firibgarligi (to'lov SOP); AI-seriya reklama; "AI sizni maqtayaptimi" 5 prompt.
+
 ## 2026-12-28 (oxirgi 7 kun, 9 kanal + biz; haftalik avtomatik)
 Δ = 26-dek baseline'ga nisbatan obunachi farqi. O'rtacha ko'rish 7 kunlik (baseline 30 kunlik edi); 26–27-dek postlari hali ko'rish yig'yapti.
 | Kanal | Obunachi (Δ) | Post/7 kun | O'rtacha ko'rish (% obun.) | Haftaning eng zo'ri (format · mavzu) |

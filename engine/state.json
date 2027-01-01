@@ -11,7 +11,7 @@
     12,
     18
   ],
-  "last_scheduled_slot": "2026-12-28T12:00",
+  "last_scheduled_slot": "2027-01-06T18:00",
   "topics_done": [
     "Claude Fable 5.2 va Mythos 5.2 chiqishi (9-noyabr)",
     "Claude'dan yaxshi javob olishning 5 qoidasi (prompt formulasi)",
@@ -84,7 +84,11 @@
     "Yanvar — tizim oyi: 4 haftalik reja + 3 prompt",
     "2027 uchun 6 ta AI-startap g'oyasi + 7 kunlik sinov",
     "Claude maxfiylik: Desktop testi 15–27-dek, Sift, 5 qadam",
-    "Loyihalar bir-biriga yozadi (22-dek beta) — 3 ssenariy"
+    "Loyihalar bir-biriga yozadi (22-dek beta) — 3 ssenariy",
+    "Telegram Mini App kod yozmasdan (katalog, BotFather Menu Button, Netlify Drop) + .txt prompt",
+    "AI ovoz firibgarligi: to'lov SOP, maxfiy so'z, ikki tasdiq",
+    "AI-seriya reklama: 3 qism tuzilmasi + ssenariy prompti",
+    "AI maqtovi: halol baho uchun 5 prompt"
   ],
   "history": [
     {
@@ -294,7 +298,7 @@
   ],
   "note": "Rasmlar: github.com/Umarkhujaev/ai-creators-assets (posts/<slug>). Rejalashtirish: Telegram Web (Claude ichki brauzeri), computer use EMAS. Gap: 8-dek 22:00 – 9-dek 22:00 oralig'ida post chiqmagan. 10-dek: yashirin panelda media popup 15 s dan ko'p ochilishi mumkin — __paste()/__cap() (40 s kutish) ishlating. 12-dek: oxirgi albom yuklanishi 30 s dan uzoq davom etishi mumkin — qayta rejalashtirishdan oldin 2-3 daqiqa kutib, yana tekshiring (dublikat xavfi). 15-dek: Telegram Web yashirin panelda umuman chizilmaydi (rAF/IntersectionObserver ishlamaydi) — WORKFLOW 5.0 dagi boot usuli. Solid tugmalari (sana, SEND) .click() ga javob bermaydi — __sclick ($$click). Rejalashtirilgan xabarlar limiti 100 — har partiyadan oldin __schedCount(). 16-dek: UI yuklash osilib qolishi mumkin — WORKFLOW 5.0.A (API usuli: __upPar + __sendAlbum) ni birinchi ishlating.",
   "quiet_hours": "23:00-06:00 — post qo'yilmaydi (18-dek dan: kuniga 3 ta post, 06/12/18)",
-  "next_slug_prefix": 109,
+  "next_slug_prefix": 113,
   "pending_schedule": [
     {
       "slug": "102_claude-username",
