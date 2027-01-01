@@ -1,0 +1,88 @@
+// Umumiy ma'lumot, vaqt hisobi va baza qatlami. Narx, mijoz va bronlar namuna.
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const HALLS={gold:{n:'Gold Hall',cap:550,img:'gold',d:"Vitrajli gumbaz, oltin billur halqa",hr:6e6},silver:{n:'Silver Hall',cap:250,img:'silver',d:"Billur qandillar, ko'zgu tokchalar",hr:4e6},kichik:{n:'Kichik zal',cap:60,img:'kichik',d:'Yaqinlar davrasi uchun',hr:1.5e6}};
+for(const i of[1,2,3,4])HALLS['k'+i]={n:'VIP kabina '+i,cap:12,img:'kabina',d:'Alohida xona, bitta uzun stol',hr:5e5};
+const HK=Object.keys(HALLS),isK=h=>/^k\d$/.test(h);
+const TY={toy:["To'y",200,360,1380],osh:['Osh',250,300,480],yub:['Yubiley',200,360,1380],korp:['Korporativ',550,360,1380]};
+const GAP=60; // zalni yig'ishtirish, daqiqa
+const MENU={a:['Klassik',800e3,"Salatlar, uch xil somsa, sho'rva, bitta issiq taom, desert"],b:['Saroy',1e6,"Tempura krevetka, ikki xil issiq taom, meva stendi, limonli tart"],c:['Imperial',1.3e6,"Forel, bon file va til ruleti, jonli pishirish burchagi, tort"]};
+const DEC={gold:['Zarvon bog\'i',0,'Qizil va pushti atirgul'],oq:['Oq klassika',12e6,'Oq orxideya va sham'],milliy:['Milliy',9e6,"So'zana, xonatlas, anor"]};
+const EX={foto:['Foto va video jamoasi',14e6],kvartet:['Torli kvartet',8e6],boshlovchi:['Boshlovchi va DJ',12e6],karnay:['Karnay-surnay',3e6],led:['Ikki LED ekran',7e6],tort:["To'y torti",5e6],favvora:['Sovuq uchqun',4e6],valet:['Avtomobil qabuli',3e6],tutun:["Birinchi raqs tutuni",4e6],kortej:["Oq avtomobillar korteji",9e6],mushak:['Mushakbozlik',10e6]};
+const GR={kelin:['Kelin tomoni','var(--g1)'],kuyov:['Kuyov tomoni','var(--g2)'],dost:["Do'stlar",'var(--g3)'],vip:['Faxriy mehmon','var(--g4)']};
+const ST={yangi:'Yangi ariza',korish:"Zalni ko'rmoqda",ushlab:'Ushlab turildi',avans:'Avans oldi',tayyor:"O'tkazildi",yoq:'Kelishilmadi'};
+const CHK=['Shartnoma imzolandi','Menyu tasdiqlandi','Bezak eskizi tasdiqlandi','Stollar rejasi tayyor','Musiqa va boshlovchi kelishildi',"Qoldiq to'landi","Oshxona varag'i topshirildi"];
+const OY='Yanvar Fevral Mart Aprel May Iyun Iyul Avgust Sentabr Oktabr Noyabr Dekabr'.split(' '),HF='yakshanba dushanba seshanba chorshanba payshanba juma shanba'.split(' ');
+const p2=n=>String(n).padStart(2,'0'),iso=d=>d.getFullYear()+'-'+p2(d.getMonth()+1)+'-'+p2(d.getDate()),D=s=>new Date(s+'T12:00');
+const plus=(s,n)=>{const d=D(s);d.setDate(d.getDate()+n);return iso(d)},today=()=>iso(new Date),add=n=>plus(today(),n),fd=s=>D(s).getDate()+'-'+OY[D(s).getMonth()].toLowerCase()+', '+HF[D(s).getDay()];
+const T=m=>p2(Math.floor(m/60))+':'+p2(m%60),soat=(a,b)=>T(a)+'–'+T(b),dur=(a,b)=>{const m=b-a;return Math.floor(m/60)+' soat'+(m%60?' '+m%60+' daqiqa':'')};
+const num=n=>Math.round(n).toLocaleString('ru-RU').replace(/\u00a0/g,' '),mln=n=>(Math.round(n/1e5)/10).toLocaleString('ru-RU').replace(/\u00a0/g,' ');
+const wd=s=>{const k=D(s).getDay();return k>0&&k<5};
+const calc=o=>{const m=MENU[o.menu][1]*o.g,x=o.ex.reduce((s,k)=>s+EX[k][1],0)+DEC[o.dec][1],off=wd(o.date)?m*.15:0,hr=Math.max(0,Math.ceil((o.b-o.a-300)/60)),q=hr*HALLS[o.hall].hr;return{m,x,off,hr,q,t:m+x+q-off}};
+const paid=e=>(e.pay||[]).reduce((s,p)=>s+p.s,0);
+const TBL=(()=>{const g=[],s=[];for(let j=8;j>=0;j--)for(const x of[8.8,12.3,15.8])for(const q of[-1,1])g.push([q*x,-16+j*3.5]);for(let j=5;j>=0;j--)for(const x of[5.2,8.6])for(const q of[-1,1])s.push([q*x,-12.6+j*3.45]);s.push([0,-12.6]);
+return{gold:{t:g,box:[-19,-20,38,40],st:7.2},silver:{t:s,box:[-11,-15,22,30],st:6},kichik:{t:[[-2.7,2.6],[2.7,2.6],[-2.7,-1],[2.7,-1],[-2.7,-4.6],[2.7,-4.6]],box:[-5.5,-7,11,14],st:1.8}}})();
+const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+const ROLE={ega:'Egasi',mamur:"Ma'mur",oshpaz:'Bosh oshpaz',zalb:"Zal boshlig'i"};
+// Namuna: faqat tugma bosilganda yoki bazasiz rejimda ishlatiladi
+function sample(){let n=30;while(D(add(n)).getDay()!==6)n++;const N=Date.now();
+const e=(id,nm,tel,type,hall,off,a,b,g,menu,dec,ex,st,pay=[],chk=0,src='Instagram',cars=0,team=[])=>{const o={id:'n'+id,demo:1,nm,tel:'+998 90 555 01 '+tel,type,hall,date:add(off),a:a*60,b:b*60,g,menu,dec,ex,st,src,seat:{},note:'',...(st==='yangi'?{}:{ans:N-id*7e6+(9+id*7%46)*6e4}),at:st==='yangi'?N-(id*37%190+12)*6e4:N-id*7e6,until:N+(id%2?31:9)*36e5,pay:pay.map(([d,s],i)=>({d:add(d),s:s*1e6,w:i?'karta':'naqd'})),chk:CHK.map((_,i)=>i<chk),pk:LAY.stall.slice(id%5*7,id%5*7+cars).map(s=>s[0]),team};if(st==='yoq')o.why='Sana band edi';o.total=calc(o).t;return o};
+const x=(id,d,cat,s,note)=>({id:'n'+id,demo:1,d:add(d),cat,s:s*1e6,note}),t=(id,n,d,who,ev='',ok=0)=>({id:'n'+id,demo:1,n,d:add(d),who,ev,ok}),k=(id,n,u,q,min)=>({id:'n'+id,demo:1,n,u,q,min}),w=(id,n,r,tel,pay)=>({id:'n'+id,demo:1,n,r,tel:'+998 90 555 02 '+tel,pay:pay*1e3});
+return{ev:[e(1,'Jasur va Malika','07','toy','gold',3,18,23,200,'b','gold',['foto','boshlovchi','kvartet'],'avans',[[-40,70],[-12,60]],5,'Instagram',26,['n1','n2','n4']),e(2,'Orient savdo jamoasi','12','korp','gold',5,17.5,22.5,420,'a','oq',['boshlovchi','led'],'avans',[[-20,150]],3,'Tavsiya',54,['n1','n3']),
+e(3,'Otabek aka','80','osh','silver',9,5.5,7.5,250,'a','milliy',[],'avans',[[-9,180]],6,"Qo'ng'iroq",30,['n4']),e(4,'Nilufar opa','42','yub','kichik',3,12,16,60,'b','oq',['tort','kvartet'],'avans',[[-5,30]],2,'Instagram',8,['n3']),
+e(5,'Sardor va Laylo','18','toy','gold',n,18,23,200,'c','milliy',['foto','boshlovchi','karnay','tort'],'avans',[[-3,90]],1,'Tavsiya',30,['n1']),e(6,'Bekzod','63','toy','silver',n+7,17,22,200,'b','gold',['foto'],'ushlab',[],0,'Telegram',20),e(7,'Dilnoza','31','toy','gold',n+14,18,23,200,'b','oq',['kvartet'],'ushlab',[],0,'Instagram',24),
+e(8,'Kamol','55','yub','k1',8,19,22.5,12,'c','gold',[],'korish',[],0,'Telegram'),{...e(9,'Zarina va Anvar','27','toy','silver',n+21,12,17,180,'a','milliy',['karnay'],'korish'),visit:{d:add(1),a:960}},e(10,'Umida','90','toy','gold',n+28,18,23,200,'b','gold',['foto','tort'],'yangi'),e(11,'Rustam','36','korp','silver',16,18.5,22.5,150,'a','oq',['led'],'yangi',[],0,'Telegram'),
+e(12,'Shahzod','74','toy','gold',n+35,18,23,200,'a','gold',[],'yoq'),e(13,'Aziz va Madina','49','toy','gold',-6,18,23,200,'b','gold',['foto'],'tayyor',[[-60,100],[-9,114]],7,'Instagram',28,['n1','n2']),e(14,'Jasur va Malika','07','osh','silver',2,5,7.5,200,'a','milliy',[],'avans',[[-12,136]],6,'Instagram',18,['n4']),e(15,'Feruza opa','71','yub','kichik',0,18,22,50,'a','gold',['tort'],'avans',[[-10,20],[-1,22]],7,'Tavsiya',9,['n3']),e(16,'Akmal','15','yub','k2',0,19,22,10,'b','gold',[],'avans',[[-2,8]],5,"Qo'ng'iroq",3)],
+busy:[{id:'x1',demo:1,h:'silver',d:add(4),a:600,b:840,pk:[],st:'blok',t:0,why:"Qandil ta'miri"},{id:'x2',demo:1,h:'k3',d:add(3),a:1080,b:1260,pk:[],st:'blok',t:0,why:'Egasining mehmoni'}],
+task:[t(1,"Gul yetkazuvchi bilan vaqtni aniqlash",1,"Ma'mur",'n1'),t(2,'Kvartetga avans berish',2,'Egasi','n1'),t(3,'LED ekranni sinash',4,"Zal boshlig'i",'n2'),t(4,"Osh uchun guruch va go'sht olish",1,'Bosh oshpaz','n14'),t(5,"Bekzodga qo'ng'iroq: ushlash muddati tugayapti",0,"Ma'mur",'n6'),t(6,'Gumbaz chiroqlarini tekshirish',-1,"Zal boshlig'i",'',1)],
+staff:[w(1,'Shuhrat',"Zal boshlig'i",'11',350),w(2,'Gulnora','Ofitsiant boshi','12',250),w(3,'Farrux','Ovoz va yorug\'lik','13',300),w(4,'Botir','Bosh oshpaz','14',500),w(5,'Nodira',"Ma'mur",'15',300),w(6,'Ilhom','Avtoturargoh','16',200)],
+exp:[x(1,-8,'Mahsulot',62,'Aziz va Madina'),x(2,-6,'Ish haqi',14,''),x(3,-15,'Kommunal',11,'Gaz va elektr'),x(4,-3,"Ta'mir",6,'Silver qandili'),x(5,-2,'Gul va bezak',18,'Jasur va Malika')],
+cfg:[],stock:[k(1,'Guruch','kg',45,30),k(2,"Go'sht",'kg',60,50),k(3,'Non','dona',40,60),k(4,'Meva','kg',90,40),k(5,'Ichimlik','litr',320,150),k(6,'Oq dasturxon','dona',70,60),k(7,'Sham','dona',35,80)]}}
+const COL=['ev','busy','task','staff','exp','stock','cfg'],QS=['log','sozlama'],KEY='versal-konsept-3';
+// Narxlar CRM'dan o'zgaradi (cfg/narx)
+const N0={menu:MENU,dec:DEC,ex:EX},NAR={};for(const g in N0)for(const k in N0[g])NAR[g+'_'+k]=[N0[g][k][0],N0[g][k][1]];
+const applyCfg=()=>{const c=(S.cfg||[]).find(x=>x.id==='narx')||{};for(const q in NAR){const[g,k]=q.split('_'),v=Number(c[q]);N0[g][k][1]=c[q]!==undefined&&v>=0?v:NAR[q][1]}};
+// Bazadan kelgan yozuvni tekshirish: noto'g'ri yozuv sahifani buzmasin
+const okD=d=>/^\d{4}-\d\d-\d\d$/.test(d),NM=v=>Number(v)||0,PK=a=>(Array.isArray(a)?a:[]).filter(p=>/^[A-D]\d{1,2}$/.test(p));
+const clean=(c,o)=>{if(c==='ev'){if(!HALLS[o.hall]||!TY[o.type]||!MENU[o.menu]||!DEC[o.dec]||!ST[o.st]||!okD(o.date))return null;return{...o,a:NM(o.a),b:NM(o.b),g:NM(o.g),total:NM(o.total),until:NM(o.until),nm:String(o.nm||''),tel:String(o.tel||''),ex:(o.ex||[]).filter(k=>EX[k]),pk:PK(o.pk),team:(o.team||[]).map(String),chk:CHK.map((_,i)=>!!(o.chk||[])[i]),pay:(o.pay||[]).filter(p=>okD(p.d)).map(p=>({...p,s:NM(p.s)})),visit:o.visit&&okD(o.visit.d)?{d:o.visit.d,a:NM(o.visit.a)}:null,ans:NM(o.ans),at:NM(o.at),src:String(o.src||''),seat:Object.fromEntries(Object.entries(o.seat||{}).filter(([,v])=>GR[v]))}}
+if(c==='busy')return HALLS[o.h]&&okD(o.d)&&(ST[o.st]||o.st==='blok')?{...o,a:NM(o.a),b:NM(o.b),until:NM(o.until),pk:PK(o.pk)}:null;if(c==='task'||c==='exp')return okD(o.d)?{...o,s:NM(o.s)}:null;if(c==='stock')return{...o,q:NM(o.q),min:NM(o.min),n:String(o.n)};if(c==='staff')return{...o,pay:NM(o.pay)};return o};
+const S={};COL.forEach(c=>S[c]=[]);S.log=[];S.sozlama=[];
+let F0;{let n=30;while(D(add(n)).getDay()!==6)n++;F0={type:'toy',hall:'gold',date:add(n+1),a:1080,b:1380,g:200,menu:'b',dec:'gold',ex:['foto'],nm:'',tel:'',seat:{},pk:[],cars:20}}
+S.draft=F0;try{const d=JSON.parse(localStorage.getItem(KEY+'-ariza'));if(d&&HALLS[d.hall]&&d.date>today())S.draft={...F0,...d}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY+'-ariza',JSON.stringify(S.draft))}catch(e){}};
+// Band vaqtlar: shaxsiy ma'lumotsiz, hammaga ochiq to'plam
+const liveB=q=>q.st!=='ushlab'||q.until>Date.now();
+const onDay=(h,d)=>S.busy.filter(q=>q.h===h&&q.d===d&&liveB(q)).sort((x,y)=>x.a-y.a);
+const clash=(h,d,a,b,skip,L=S.busy)=>L.find(q=>q.id!==skip&&q.h===h&&q.d===d&&liveB(q)&&a<q.b+GAP&&b+GAP>q.a);
+const pkBusy=(d,a,b,skip,L=S.busy)=>{const s=new Map;for(const q of L)if(q.id!==skip&&q.d===d&&liveB(q)&&a<q.b+30&&b+30>q.a)for(const p of q.pk||[])s.set(p,q);return s};
+const freeAt=(h,d,len,lo,hi)=>{const r=[];for(let a=lo;a+len<=hi;a+=30)if(!clash(h,d,a,a+len))r.push(a);return r};
+const holds=e=>['ushlab','avans','tayyor'].includes(e.st),toBusy=e=>({h:e.hall,d:e.date,a:e.a,b:e.b,pk:e.pk||[],st:e.st,until:e.until||0,...(e.demo?{demo:1}:{})});
+// Baza qatlami. rejim: 'baza' (umumiy, jonli) | 'korish' (faqat band vaqtlar) | 'mahalliy' (shu brauzer)
+const store=(()=>{let db=null,toliq=false,rejim='kutish',subs=[],Q={},t=0,cid=uid();const cb=()=>{clearTimeout(t);t=setTimeout(()=>subs.forEach(f=>f()),30)};
+const loc=()=>{try{localStorage.setItem(KEY,JSON.stringify(Object.fromEntries([...COL,'log'].map(c=>[c,S[c]]))))}catch(e){}};
+const local=()=>{let o;try{o=JSON.parse(localStorage.getItem(KEY))}catch(e){}if(!o){o=sample();o.busy.push(...o.ev.filter(holds).map(e=>({id:e.id,...toBusy(e)})));o.log=[]}for(const c of[...COL,'log'])S[c]=o[c]||[];applyCfg()};
+const put=(c,o)=>{const i=S[c].findIndex(x=>x.id===o.id);i<0?S[c].push(o):S[c][i]=o};
+const push=(p,f)=>{Q[p]=(Q[p]||Promise.resolve()).then(f).catch(e=>{toast(e&&e.code==='quota_exceeded'?"Baza to'lgan. Eski yozuvlarni o'chiring":"Saqlanmadi. Internetni tekshirib, yana urinib ko'ring");throw e});Q[p].catch(()=>{});return Q[p]};
+const qoll=L=>{for(const[c,id,o]of L)o?put(c,{...o,id}):S[c]=S[c].filter(x=>x.id!==id);if(L.some(x=>x[0]==='cfg'))applyCfg();cb()},toza=o=>{const v=JSON.parse(JSON.stringify(o));delete v.id;return v};
+// O'z domenidagi server (api/): bron hammaga ochiq, rahbar parol bilan kiradi, Telegramni server yuboradi
+let me={in:false,setup:false,login:''},ver=-1,ws=0,pend=0,pt=0,nam=false;
+const rq=async(a,b)=>{const r=await fetch('api/?a='+a,b===undefined?{credentials:'same-origin',cache:'no-store'}:{method:'POST',credentials:'same-origin',cache:'no-store',headers:{'Content-Type':'application/json','X-Zarvon':'1'},body:JSON.stringify(b)});let j=null;try{j=await r.json()}catch(e){}if(!j||typeof j!=='object')throw{code:'tarmoq'};return j};
+const qabul=j=>{if(j.same||j.v===undefined)return;ver=j.v;me=j.me||me;toliq=!!me.in;const K=toliq?[...COL,...QS]:['busy','cfg'];for(const k of[...COL,...QS])S[k]=K.includes(k)?(j[k]||[]).map(o=>clean(k,o)).filter(Boolean):[];applyCfg();api.ready=true;api.err=false;cb()};
+async function sync(hamma){if(rejim!=='server')return;const w=ws;try{const j=await rq('sync&v='+(hamma?-1:ver)+'&i='+(toliq?1:0));if(w===ws&&!pend)qabul(j)}catch(e){if(!api.ready){api.err=true;cb()}}}
+const navbat=()=>{clearTimeout(pt);if(rejim!=='server')return;pt=setTimeout(async()=>{if(!document.hidden)await sync();navbat()},toliq?4000:25000)};
+const yoz=async(a,b)=>{ws++;pend++;try{const j=await rq(a,b);pend--;return j}catch(e){pend--;return{err:"Serverga ulanib bo'lmadi. Internetni tekshirib, yana urinib ko'ring."}}};
+async function write(L){qoll(L);if(rejim==='server'){const j=await yoz('write',{L:L.map(([c,id,o])=>[c,id,o?toza(o):null])});if(j.err){toast(j.err);sync(1);throw j}return}if(rejim!=='baza'){loc();return}
+await Promise.all(L.map(([c,id,o])=>push(c+'/'+id,()=>o?db.doc(c+'/'+id).set(toza(o)):db.doc(c+'/'+id).delete())))}
+// Bir vaqtga ikki kishi talashsa: qisqa qulf, bazadan qayta o'qish, keyin yozish
+async function reserve(e,extra=[]){const chk=L=>{const w=clash(e.hall,e.date,e.a,e.b,e.id,L);if(w)return`Bu vaqt band: ${soat(w.a,w.b)}, keyin ${GAP} daqiqa tozalash.`;const k=pkBusy(e.date,e.a,e.b,e.id,L),z=(e.pk||[]).filter(p=>k.has(p));return z.length?`Avtoturargoh joyi band: ${z.join(', ')}. Boshqa joy tanlang.`:''};
+let m=chk(S.busy);if(m)return m;if(rejim==='server'){const j=await yoz('reserve',{e:{...toza(e),id:e.id},extra:extra.map(([c,id,o])=>[c,id,o?toza(o):null])});if(j.err){sync(1);return j.err}if(j.e)Object.assign(e,j.e);qoll([['ev',e.id,e],['busy',e.id,toBusy(e)],...extra]);navbat();return''}if(rejim==='baza'){try{let r;for(let i=0;i<4;i++){r=await db.doc('lock/'+e.date).acquire({holder:cid,ttlMs:6000});if(r.acquired)break;await new Promise(y=>setTimeout(y,900))}if(!r.acquired)return'Shu kunni hozir boshqa xodim band qilmoqda. Yana bir marta bosing.';
+const q=await db.collection('busy').where('d','==',e.date).get();m=chk(q.docs.map(s=>clean('busy',{...s.data(),id:s.id})).filter(Boolean));if(m)return m}catch(x){return'Bazaga ulanib bo\'lmadi. Yana urinib ko\'ring.'}}
+try{await write([['ev',e.id,e],['busy',e.id,toBusy(e)],...extra])}catch(x){return'Saqlanmadi. Yana urinib ko\'ring.'}return''}
+function log(who,x){const id=today()+'-'+cid,o=S.log.find(l=>l.id===id)||{id,d:today(),it:[]};const n={id,d:o.d,it:[...o.it,{t:Date.now(),who,x}].slice(-300)};if(rejim==='server'){if(toliq){put('log',n);rq('write',{L:[['log',id,{d:n.d,it:n.it}]]}).catch(()=>{})}return}put('log',n);if(rejim==='baza')push('log/'+id,()=>db.doc('log/'+id).set({d:n.d,it:n.it}));else loc()}
+const start=(async()=>{const c=window.claude;if(!c||!c.use){if(/^https?:$/.test(location.protocol)){try{const j=await rq('sync&v=-1&i=0');if(j.v!==undefined){rejim='server';qabul(j);navbat();document.addEventListener('visibilitychange',()=>{if(!document.hidden&&rejim==='server')sync().then(navbat)});return}}catch(e){}}local();rejim='mahalliy';toliq=true;cb();return}
+const lim=setTimeout(()=>{if(rejim==='kutish'){local();rejim='mahalliy';toliq=true;cb()}},9000);let u=null;try{[db,u]=await Promise.all([c.use('db'),c.use('user')])}catch(e){}
+if(!db){clearTimeout(lim);if(rejim==='kutish'){local();rejim='mahalliy';toliq=true;cb()}return}
+let w=null,ed=false;try{w=u?await u.can('data.write'):null;ed=u?await u.canEdit():false}catch(e){}clearTimeout(lim);const R=w===false?'korish':'baza',need=R==='baza'&&ed?[...COL,...QS]:['busy','cfg'];toliq=R==='baza'&&ed;for(const k of[...COL,...QS])S[k]=[];const got=new Set;rejim=R;
+for(const k of need)db.collection(k).onSnapshot(q=>{S[k]=q.docs.map(s=>clean(k,{...s.data(),id:s.id})).filter(Boolean);if(k==='cfg')applyCfg();got.add(k);api.ready=need.every(z=>got.has(z));cb()},()=>{api.err=true;cb()});cb()})();
+const api={ready:false,err:false,get rejim(){return rejim},get rahbar(){return toliq},ping:cb,get namunada(){return nam},namuna(){nam=true;clearTimeout(pt);rejim='mahalliy';local();toliq=true;cb()},
+srv:{get me(){return me},async kir(a,b){const j=await yoz(a,b);if(!j.err){ver=-1;await sync(1);navbat()}return j},async chiq(){await yoz('logout',{});ver=-1;await sync(1);navbat()},async soz(a,b){const j=await yoz(a,b);if(!j.err&&a!=='tgtest')await sync(1);return j}},kir:{async get(){if(rejim!=='baza'){try{return JSON.parse(localStorage.getItem(KEY+'-kir'))}catch(e){return null}}const s=await db.doc('kirish/rahbar').get();if(!s.exists&&s.metadata&&s.metadata.fromCache)throw 0;return s.exists?s.data():null},async set(d){if(rejim!=='baza'){localStorage.setItem(KEY+'-kir',JSON.stringify(d));return}await(d?db.doc('kirish/rahbar').set(d):db.doc('kirish/rahbar').delete())}},async qulf(k){const r=await db.doc('lock/'+k).acquire({holder:cid,ttlMs:3e4});return r.acquired},async ol(c,id){const s=await db.doc(c+'/'+id).get();return s.exists?clean(c,{...s.data(),id}):null},on:f=>subs.push(f),write,reserve,log,reset(){localStorage.removeItem(KEY);local();cb()},start};return api})();
+let tt,undoF=null;const toast=(t,u)=>{($('dlg').open?$('dlg'):document.body).append($('toast'));$('toast').hidden=false;$('toast').firstChild.textContent=t;$('undo').hidden=!u;undoF=u||null;clearTimeout(tt);tt=setTimeout(()=>$('toast').hidden=true,7000)};

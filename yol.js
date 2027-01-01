@@ -1,0 +1,13 @@
+// Yo'llar: mijoz sahifasi (bo'limlar), tizim haqida sahifa va rahbar sahifasi
+const yol=(()=>{const top_=$('top'),J=$('jami'),O=$('otish');let joriy='',ot=0;
+const to=(id,tez)=>{const e=$(id);if(!e)return;const y=id==='bosh'?0:id==='bino'?e.offsetTop+(e.offsetHeight-innerHeight)*.6:e.offsetTop-56;silliq.to(y,tez)};
+const go=(id,first)=>{xona.close();const r=id==='rahbar'||id==='boshqaruv',z=id==='tizim',k=r?'rahbar':z?'tizim':'mijoz',
+qoy=tez=>{$('rahbar').hidden=!r;$('tizim').hidden=!z;$('mijoz').hidden=r||z;document.body.classList.toggle('rh',r);document.body.classList.toggle('tz',z);$('rb').textContent=r?'Mijoz sahifasi':z?'Zarvon sayti':'Rahbar uchun';$('rb').href=r||z?'#bosh':'#rahbar';xabar.belgi();
+if(r){silliq.to(0,1);rahbar.draw()}else if(z)silliq.to(0,1);else if(id&&$(id)){first?setTimeout(()=>{to(id,1);upd()},60):to(id,tez)}else if(tez)silliq.to(0,1);upd()};
+// Sahifa almashganda qisqa parda: keskin sakrash o'rniga
+if(first||k===joriy||RM){joriy=k;qoy(first);return}joriy=k;clearTimeout(ot);O.classList.add('on');ot=setTimeout(()=>{qoy(1);ot=setTimeout(()=>O.classList.remove('on'),90)},330)};
+addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(h)go(h)});document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash){e.preventDefault();go(location.hash.slice(1))}});
+function upd(){if($('mijoz').hidden){const r=!$('rahbar').hidden;fon.shift(0);fon.tint('#070d1a',innerWidth<700?'.72':'.62');fon.show(r&&!kirish.ok());top_.classList.add('sol');top_.classList.remove('yopiq');J.classList.remove('on');return}const fx=$('aloqa').getBoundingClientRect();const y=scrollY,h=innerHeight,b=$('bron').getBoundingClientRect(),x=$('bino').getBoundingClientRect();top_.classList.toggle('sol',y>h*.5&&!(x.top<60&&x.bottom>h));top_.classList.toggle('yopiq',x.top<10&&x.bottom>h);J.classList.toggle('on',$('turargoh').getBoundingClientRect().top<h*.5&&b.top>h*.75);fon.shift(fon.tik?0:.15*Math.max(0,1-y/h));bino.upd();const past=fx.top<h;fon.tint('#070d1a',past?'.35':'0');fon.show(x.bottom>0||past)}
+let q=0;addEventListener('scroll',()=>{if(!q){q=1;requestAnimationFrame(()=>{q=0;upd()})}},{passive:true});addEventListener('resize',()=>{bino.re();upd()});store.on(()=>{if($('mijoz').hidden)upd()});
+new IntersectionObserver(L=>L.forEach(e=>sahna.vis(e.isIntersecting)),{rootMargin:'300px'}).observe($('sahna'));new IntersectionObserver(L=>L.forEach(e=>lot.vis(e.isIntersecting)),{threshold:.25}).observe($('lwrap'));
+$('hd').min=add(1);$('tel').value=S.draft.tel;sahna.list();app.draw();bino.re();go(location.hash.slice(1),1);kirish.load();return id=>{location.hash===('#'+id)?go(id):location.hash=id}})();
