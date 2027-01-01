@@ -1,5 +1,7 @@
 # Vakansiyalar tahlili — jurnal (eng yangisi tepada)
 
+## 2027-01-01 13:00 — yangi mos e'lon yo'q (24 ta post ko'rildi; 3 tasi kalit so'zga mos: joblinkuz/8373 — call-markaz operatori, manavakansiya_uz/76978 — BIOSHA sotuv menejeri, manavakansiya_uz/76973 — SAVOD call-operator, 8:00 da ham tashlangan)
+
 ## 2027-01-01 08:00 — 7 ta lid (69,5 soat — 29-dek 12:30 dan beri catch-up; 173 ta post ko'rildi, 44 tasi kalit so'zga mos) → PROYEKT MENEJERLAR (sinovdagilar)
 (09:58 da yuborildi. 30–31-dek slotlari bajarilmagan. 29-dek pending qoralamasidan: Mono Flowers, NXTA, NOVATIO qo'shildi; Makkadagi hayot — #topildi, tashlandi.)
 📋 Vakansiyalar · 1-yanvar, 08:00
