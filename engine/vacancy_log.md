@@ -1,5 +1,49 @@
 # Vakansiyalar tahlili — jurnal (eng yangisi tepada)
 
+## 2027-01-01 08:00 — 7 ta lid (69,5 soat — 29-dek 12:30 dan beri catch-up; 173 ta post ko'rildi, 44 tasi kalit so'zga mos) → PROYEKT MENEJERLAR (sinovdagilar)
+(09:58 da yuborildi. 30–31-dek slotlari bajarilmagan. 29-dek pending qoralamasidan: Mono Flowers, NXTA, NOVATIO qo'shildi; Makkadagi hayot — #topildi, tashlandi.)
+📋 Vakansiyalar · 1-yanvar, 08:00
+
+1. 🔥 Verve — Senior Full Stack Engineer (JS/React, SQL, ingliz tili), masofaviy
+Taklif: Autsors full stack dasturlash (dasturlash)
+Aloqa: https://hirely.uz/j/APF9WP
+[manba: hirelyuz/1800]
+
+2. 🔥 Andersen — Full Stack Developer (Java/React, ingliz B2), masofaviy
+Taklif: Autsors dasturchi (dasturlash)
+Aloqa: https://hirely.uz/j/ZDZ243
+[manba: hirelyuz/1795]
+
+3. NUMA family — SMM menejer, 4–12 mln, ofis
+Taklif: SMM + target kreativlari + montaj paketi
+Aloqa: @zoirova_r
+[manba: freelancer_Uzbek/11388, rizqimuz/10793, hirelyuz/1796, hirelyuz/1794]
+
+4. Mono Flowers (gul do'koni) — SMM menejer, 6 mln, kuniga 3–4 soat do'konda
+Taklif: SMM yuritish + Reels syomka/montaj
+Aloqa: @monoflowers_uz_admin
+[manba: rizqimuz/10791 (#aktiv), freelancer_Uzbek/11387, kasbdoruz/5909]
+
+5. Tibbiy sog'lomlashtirish markazi — Community menejer, 6 mln, ofis
+Taklif: SMM: izoh/xabarlarga javob + Stories
+Aloqa: @usmonovworks (portfolio bilan)
+[manba: freelancer_Uzbek/11390, marketingdaishla/2156]
+
+6. NXTA marketing agentligi — Video montajor (After Effects, Premiere), oylik, ofis
+Taklif: Montaj subpodryad (video montaj)
+Aloqa: @utkirkhodjaev
+[manba: manavakansiya_uz/76931, 76910]
+
+7. NOVATIO — Middle PHP dasturchi
+Taklif: Autsors dasturlash (sayt/backend)
+Aloqa: https://hirely.uz/j/7ZZRZH
+[manba: hirelyuz/1791]
+
+💡 Bayramdan keyingi birinchi kunlar — SMM e'lonlariga bugun portfolio va oylik paket narxi bilan birinchi bo'lib yozing.
+✅ 1 ta PM oladi, natijani shu yerga yozadi.
+
+(Yuborilmadi: rizqimuz/10792, hirelyuz/1792 — Makkadagi hayot #topildi; freelancer_Uzbek/11392 — BITO, 29-dek yuborilgan; hirelyuz/1799 — SoftTeam Pro DevOps (Kubernetes, xizmatlarimizdan tashqari); hirelyuz/1798 — UNIFUN Product Manager; manavakansiya_uz/76973, 76949, 76925, joblinkuz/8370, freelancer_Uzbek/11391 — call-operator; 76954, 76930 — BIOSHA sotuv; 76945 — eshik savdosi; 76921 — SMM Academy onlayn administrator; ish_qidiring/12208 — ofis menejeri; 12206 — ofis operatori; teamwork_uz/2851, 2852, marketingbolimi/5643, 5644, Bernamgo/3983 — maqola/foydali post; Bernamgo/3985 — EZGO fabrikasi.)
+
 ## 2026-12-29 18:00 — 4 ta lid topildi, guruhga YUBORILMADI (ishga tushish 22:28 ga surildi — 22:00 dan keyin yuborilmaydi)
 (10 soat skan qilindi: 50 ta post ko'rildi, 17 tasi kalit so'zga mos. Tayyor qoralama quyida; 30-dek 08:00 run'i vacancy_state.json → pending/catch_up_from bo'yicha yuborsin.)
 📋 Vakansiyalar · 30-dekabr, 08:00 (qoralama)
