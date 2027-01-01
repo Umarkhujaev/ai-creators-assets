@@ -1,5 +1,7 @@
 # Vakansiyalar tahlili — jurnal (eng yangisi tepada)
 
+## 2027-01-01 18:00 — yangi mos e'lon yo'q (16 ta post ko'rildi; 1 tasi kalit so'zga mos: joblinkuz/8373 — call-markaz operatori, avval tashlangan. Qolganlari: ish_qidiring/12238–12243 — enaga, sut/mebel sexi, haydovchi, KLINIKA TKACHEVA qo'ng'iroq administratori, uy yordamchisi; manavakansiya_uz/76982–76988 — avtomaktab administratori, lombard, do'kon sotuvchilari, onlayn call-center; joblinkuz/8374 — noaniq «onlayn ish» (yopiq guruh havolasi); Bernamgo/3998 — Lola Lavash)
+
 ## 2027-01-01 13:00 — yangi mos e'lon yo'q (24 ta post ko'rildi; 3 tasi kalit so'zga mos: joblinkuz/8373 — call-markaz operatori, manavakansiya_uz/76978 — BIOSHA sotuv menejeri, manavakansiya_uz/76973 — SAVOD call-operator, 8:00 da ham tashlangan)
 
 ## 2027-01-01 08:00 — 7 ta lid (69,5 soat — 29-dek 12:30 dan beri catch-up; 173 ta post ko'rildi, 44 tasi kalit so'zga mos) → PROYEKT MENEJERLAR (sinovdagilar)
