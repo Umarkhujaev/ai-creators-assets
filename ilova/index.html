@@ -977,8 +977,10 @@ const T = {
   homeScan: ['Raqamni skanerlash', 'Сканировать номер'], homeScanSub: ['Kamerani avtomobilga qarating — raqam o‘zi o‘qiladi va ro‘yxat bilan solishtiriladi', 'Наведите камеру на автомобиль — номер прочитается сам и сверится со списком'],
   homeUntil: ['Ro‘yxat muddati', 'Срок списка'], homeLast: ['Oxirgi tekshiruvlar', 'Последние проверки'], homeEmpty: ['Hali tekshiruv yo‘q', 'Проверок пока нет'],
   photoFail: ['Rasm ochilmadi — qayta tanlang', 'Снимок не открылся — выберите ещё раз'], photoWait: ['Rasm yuklanmoqda…', 'Снимок загружается…'],
+  storeFail: ['Ro‘yxat qurilmaga saqlanmadi — xotirada joy yetmayapti', 'Список не сохранён на устройстве — не хватает памяти'],
+  svBaseFail: ['Server ro‘yxatni hozircha qabul qilmadi — qurilmada saqlandi, keyinroq yana yuboriladi', 'Сервер пока не принял список — он сохранён на устройстве и будет отправлен позже'],
   camWait: ['Kamera hali ochilmadi — bir soniya kuting', 'Камера ещё не готова — подождите секунду'],
-  w1: ['Kamera — bir zumda', 'Камера — мгновенно'], w1d: ['Belgi avval tez usulda topiladi, faqat o‘sha joy o‘qiladi: kamera ochilgach javob taxminan yarim soniyada.', 'Номер сначала находится быстрым способом, читается только он: ответ примерно через полсекунды после открытия камеры.'],
+  w1: ['Katta ro‘yxat saqlanadi', 'Большой список сохраняется'], w1d: ['50 000+ yozuvli ro‘yxat ham qurilmada saqlanadi — ilova yopilib, qayta ochilganda joyida turadi.', 'Список на 50 000+ записей тоже сохраняется на устройстве — после перезапуска он на месте.'],
   w2: ['Galereya birinchi tanlashda', 'Галерея с первого раза'], w2d: ['Tanlangan rasm darhol ko‘rinadi va o‘qiladi; bitta mashinali rasm ~0,2 soniya.', 'Выбранный снимок сразу показывается и читается; снимок с одной машиной ~0,2 с.'],
   w3: ['Ekran himoyasi', 'Защита экрана'], w3d: ['Android ilovada skrinshot va ekran yozuvi taqiqlangan — ekran qora chiqadi.', 'В Android-приложении скриншоты и запись экрана запрещены — экран чёрный.'],
   w4: ['Umumiy baza serverda', 'Общая база на сервере'], w4d: ['Administrator yuklagan ro‘yxat, xodimlar va rollar bir necha soniyada barcha telefonlarga tushadi.', 'Список, сотрудники и роли, загруженные администратором, за секунды попадают на все телефоны.'],
@@ -1339,6 +1341,21 @@ const hm = d => `${pad(d.getHours())}:${pad(d.getMinutes())}`;
 const isoTxt = s => { if (!s) return '—'; const [y, m, d] = s.split('-'); return `${d}.${m}.${y}`; };
 const addDays = n => { const d = new Date(); d.setDate(d.getDate() + n); return iso(d); };
 const store = { get(k, d) { try { const v = localStorage.getItem('mibq.' + k); return v == null ? d : JSON.parse(v); } catch { return d; } }, set(k, v) { try { localStorage.setItem('mibq.' + k, JSON.stringify(v)); } catch { } } };
+
+/* Katta ma'lumot (qidiruv ro'yxati) IndexedDB'da saqlanadi: localStorage ~5 MB bilan cheklangan,
+   50 000+ qatorli ro'yxat unga sig'maydi va ilova qayta ochilganda eski ro'yxat qolib ketardi. */
+const IDB = (() => {
+  let dbp = null;
+  const open = () => dbp || (dbp = new Promise((res, rej) => {
+    try { const r = indexedDB.open('mibq', 1); r.onupgradeneeded = () => r.result.createObjectStore('kv'); r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); r.onblocked = () => rej(new Error('blocked')); } catch (e) { rej(e); }
+  }).catch(e => { dbp = null; throw e; }));
+  const tx = async (mode, fn) => { const db = await open(); return new Promise((res, rej) => {
+    let t; try { t = db.transaction('kv', mode, { durability: 'strict' }); } catch { t = db.transaction('kv', mode); }
+    const q = fn(t.objectStore('kv')); t.oncomplete = () => res(q.result); t.onerror = t.onabort = () => rej(t.error || new Error('idb')); }); };
+  return { get: k => tx('readonly', o => o.get(k)), set: (k, v) => tx('readwrite', o => o.put(v, k)), del: k => tx('readwrite', o => o.delete(k)) };
+})();
+// ro'yxatning «imzosi»: qurilmadagi nusxa server bilan kelishilgan nusxaning o'zimi — shuni bilish uchun
+const baseSig = b => [b.rows.length, b.pc, b.file, b.loaded, b.until, b.ts || 0, b.rows.length ? String(b.rows[0]).slice(0, 60) + '~' + String(b.rows[b.rows.length - 1]).slice(0, 60) : ''].join('|');
 
 /* ---------- Til ---------- */
 const LANGS = [['uz', 'O‘zbekcha', 'Lotin yozuvi', 'UZ'], ['uzc', 'Ўзбекча', 'Кирилл ёзуви', 'ЎЗ'], ['ru', 'Русский', 'Русский язык', 'RU']];
@@ -1701,7 +1718,7 @@ ${A.reg.length ? `<p class="sec">${esc(tr('anReg'))}</p><div class="card regs">$
 <div class="perm"><div class="tx"><b>${esc(tr('vibration'))}</b><small>${esc(tr('vibrationSub'))}</small></div><button class="sw" role="switch" aria-checked="${S.vib}" data-a="pref" data-k="vib" aria-label="${esc(tr('vibration'))}"></button></div></div>
 <div class="rows" style="margin-top:14px">
 <button class="row" data-a="changepw"><span class="ic">${ic('key')}</span><span class="tx"><b>${esc(tr('changePw'))}</b></span><span class="go">${ic('go', 18)}</span></button>
-<button class="row" data-a="whatsnew"><span class="ic">${ic('gift')}</span><span class="tx"><b>${esc(tr('newTitle'))}</b><small>2.8.0</small></span><span class="go">${ic('go', 18)}</span></button>
+<button class="row" data-a="whatsnew"><span class="ic">${ic('gift')}</span><span class="tx"><b>${esc(tr('newTitle'))}</b><small>2.8.1</small></span><span class="go">${ic('go', 18)}</span></button>
 <button class="row" data-a="about"><span class="ic">${ic('info')}</span><span class="tx"><b>${esc(tr('about'))}</b><small>${esc(tr('aboutSub'))}</small></span><span class="go">${ic('go', 18)}</span></button>
 <button class="row" data-a="lock"><span class="ic">${ic('lock')}</span><span class="tx"><b>${esc(tr('lock'))}</b></span></button>
 <button class="row dng" data-a="logout"><span class="ic">${ic('logout')}</span><span class="tx"><b>${esc(tr('logout'))}</b></span></button></div></div>`;
@@ -2026,7 +2043,9 @@ function check(k, via) {
    dalolatnomalar markazga yuboriladi. Parol serverda bcrypt xeshi bilan tekshiriladi, qurilmada faqat PBKDF2 xeshi. */
 const API = 'https://markazcrm.uz/mibapi/api.php';
 const SV = Object.assign({ tok: '', login: '', rev: 0, baseRev: -1, authFp: '', dirtyBase: false }, store.get('srv', {}), { st: 'off', busy: false, at: 0, applying: false, first: true });
-const svSave = () => store.set('srv', { tok: SV.tok, login: SV.login, rev: SV.rev, baseRev: SV.baseRev, authFp: SV.authFp, dirtyBase: SV.dirtyBase });
+const svSave = () => store.set('srv', { tok: SV.tok, login: SV.login, rev: SV.rev, baseRev: SV.baseRev, authFp: SV.authFp, dirtyBase: SV.dirtyBase, baseSig: SV.baseSig, dirtySig: SV.dirtySig });
+const setDirty = () => { SV.dirtyBase = true; SV.dirtySig = baseSig(S.base); svSave(); };
+const permOf = (login, p) => { const u = S.users.find(x => x.login === login), r = u && S.roles.find(x => x.id === u.role); return !!(r && r.perms.includes(p)); };
 const devName = () => { const ua = navigator.userAgent, m = ua.match(/Android[^;)]*;\s*([^;)]+?)(?:\sBuild|\))/); return (m ? m[1] : /iPhone|iPad/.test(ua) ? 'iPhone' : /Windows/.test(ua) ? 'Windows' : /Mac OS/.test(ua) ? 'Mac' : 'Brauzer').replace(/[^\w .-]/g, '').slice(0, 40); };
 async function api(a, body, q = '', ms = 12000) {
   const ctl = new AbortController(), to = setTimeout(() => ctl.abort(), ms);
@@ -2052,7 +2071,7 @@ function setNet(st) {
 const netBadge = () => SV.st === 'on' || SV.st === 'sync' ? `${ic(SV.st === 'sync' ? 'sync' : 'cloud', 13)}${esc(tr('netOn'))}` : `${ic('plane', 13)}${esc(tr('offChip'))}`;
 const agoTxt = t => { if (!t) return tr('netNever'); const s = Math.round((Date.now() - t) / 1000); return s < 10 ? tr('netNow') : s < 60 ? tr('netSec', s) : tr('netMin', Math.round(s / 60)); };
 const netCard = () => `<div class="card offcard" id="netcard" data-s="${SV.st}"><span class="pl0">${ic(SV.st === 'on' || SV.st === 'sync' ? 'cloud' : 'plane', 20)}</span><div><b>${esc(tr(SV.st === 'on' || SV.st === 'sync' ? 'netTitle' : 'offTitle'))}</b><small>${esc(SV.tok ? tr(SV.st === 'on' || SV.st === 'sync' ? 'netSub' : 'netOffSub', agoTxt(SV.at)) : tr('netNoTok'))}</small></div><span class="chip ${SV.st === 'on' || SV.st === 'sync' ? 'g' : 'y'}"><i></i>${esc(SV.st === 'on' || SV.st === 'sync' ? tr('netOn') : tr('offChip'))}</span></div>`;
-function markBase() { if (S.me && SV.tok && can('base') && !SV.applying) { SV.dirtyBase = true; svSave(); svSoon(); } }
+function markBase() { if (S.me && SV.tok && can('base') && !SV.applying) { setDirty(); svSoon(); } }
 let svT = 0; const svSoon = () => { clearTimeout(svT); svT = setTimeout(() => svSync(true), 300); };
 function svKick(e) {
   SV.tok = ''; svSave(); setNet('off');
@@ -2068,11 +2087,13 @@ function svApply(r) {
       if (!u || u.status === 'blocked') { svKick(u ? 'blocked' : 'gone'); return; }
       if (S.me && S.me !== u.id) S.me = u.id;
     }
-    if (r.base) {
-      S.base = r.base.doc; IDX = null; persistBase(); SV.baseRev = r.base.rev; SV.dirtyBase = false; ch.add('base');
+    // Qurilmada serverga hali yetib bormagan yangi ro'yxat bo'lsa (administrator yuklagan) — serverdagi eski ro'yxat uni bosib ketmaydi
+    const keepMine = SV.dirtyBase && permOf(SV.login, 'base') && S.base.rows.length && SV.dirtySig === baseSig(S.base);
+    if (r.base && !keepMine) {
+      S.base = r.base.doc; IDX = null; persistBase(); SV.baseRev = r.base.rev; SV.baseSig = baseSig(S.base); SV.dirtyBase = false; ch.add('base');
       if (!SV.first) toast(tr('svBase', S.base.rows.length.toLocaleString('ru-RU')), 'db');
     } else if (!SV.dirtyBase) SV.baseRev = r.baseRev;
-    if (r.baseRev === 0 && can('base') && S.base.rows.length && !SV.dirtyBase) { SV.dirtyBase = true; svSoon(); }   // server bo'sh — birinchi administrator ro'yxatni yuklaydi
+    if (r.baseRev === 0 && can('base') && S.base.rows.length && !SV.dirtyBase) { setDirty(); svSoon(); }   // server bo'sh — birinchi administrator ro'yxatni yuklaydi
     let hot = null;
     for (const e of r.ev || []) {
       const v = { ...e.v, sv: 1 }, L = e.kind === 'act' ? S.acts : S.log, by = x => e.kind === 'act' ? (x.id || x.no) === (v.id || v.no) : x.id === v.id;
@@ -2101,8 +2122,11 @@ async function svSync(force) {
       if (r.ok) SV.authFp = authFp(); else { toast(tr('svFail'), 'alert'); SV.authFp = ''; SV.rev = 0; }
     }
     if (SV.dirtyBase && can('base') && SV.authFp) {
-      const r = await api('base', { doc: (({ stored, ...b }) => b)(S.base) }, '', 120000); if (!r.net) return setNet('off'); if (r.code === 401) return svKick(r.e);
-      if (r.ok) { SV.dirtyBase = false; SV.baseRev = r.rev; toast(tr('svBaseSent'), 'cloud'); } else if (r.code === 403) SV.dirtyBase = false;
+      const sent = S.base, sig = baseSig(sent);
+      const r = await api('base', { doc: (({ stored, ...b }) => b)(sent) }, '', 300000); if (!r.net) return setNet('off'); if (r.code === 401) return svKick(r.e);
+      if (r.ok) { if (S.base === sent && baseSig(S.base) === sig) { SV.dirtyBase = false; SV.baseRev = r.rev; SV.baseSig = sig; svSave(); } toast(tr('svBaseSent'), 'cloud'); }
+      else if (r.code === 403) { SV.dirtyBase = false; SV.baseRev = -1; }
+      else if (!SV.baseFailT || Date.now() - SV.baseFailT > 120000) { SV.baseFailT = Date.now(); toast(tr('svBaseFail'), 'alert'); }   // server qabul qilmadi — ro'yxat qurilmada saqlanib turadi, keyin yana urinadi
     }
     const r = await api('sync', null, `&since=${SV.authFp ? SV.rev : 0}&base=${SV.baseRev}`, 60000);
     if (!r.net) return setNet('off'); if (r.code === 401) return svKick(r.e); if (!r.ok) return setNet('off');
@@ -2150,7 +2174,7 @@ function loginAs(u) {
   u.fails = 0; S.me = u.id; S.form = {}; const d = new Date(); u.last = `${dmy(d)} ${hm(d)}`; saveAuth();
   S.lastLogin = u.login; savePrefs(); S.stack = [];
   if (u.must) { dir = 'fwd'; S.view = 'newpw'; render(); return; }
-  SFX.login(); dir = 'fade'; S.view = 'admin'; render(); toast(tr('welcome', u.name.split(' ')[1] || u.name)); try { OCR.init(); } catch { } if (!store.get('seen280', false)) setTimeout(whatsNew, 1400);
+  SFX.login(); dir = 'fade'; S.view = 'admin'; render(); toast(tr('welcome', u.name.split(' ')[1] || u.name)); try { OCR.init(); } catch { } if (!store.get('seen281', false)) setTimeout(whatsNew, 1400);
   resetIdle(); svSoon();
 }
 const pwOk = p => p.length >= 8 && /\d/.test(p) && /[A-Za-zА-Яа-я]/.test(p);
@@ -2211,7 +2235,7 @@ function analyze(m, pc) {
 function saveImport(pc) {
   const m = S.imp; const rows = m.rows.filter(r => { const k = key(r[pc] ?? ''); return isPlate(k) && REG[k.slice(0, 2)]; });
   const d = new Date();
-  S.base = { cols: m.cols, rows, pc, file: m.name, loaded: `${dmy(d)} ${hm(d)}`, by: me()?.name.split(' ').slice(0, 2).join(' ') || '—', until: S.base.until && S.base.until > iso(d) ? S.base.until : addDays(30) };
+  S.base = { ts: d.getTime(), cols: m.cols, rows, pc, file: m.name, loaded: `${dmy(d)} ${hm(d)}`, by: me()?.name.split(' ').slice(0, 2).join(' ') || '—', until: S.base.until && S.base.until > iso(d) ? S.base.until : addDays(30) };
   S.imp = null; persistBase(); return rows.length;
 }
 function importFile(f) {
@@ -2234,7 +2258,20 @@ function importFile(f) {
   };
   r.readAsArrayBuffer(f);
 }
-function persistBase() { try { if (S.base.rows.length) localStorage.setItem('mibq.base', JSON.stringify(S.base)); else localStorage.removeItem('mibq.base'); S.base.stored = true; } catch { S.base.stored = false; } markBase(); }
+let persistSeq = 0, persistP = Promise.resolve();
+function persistBase() {
+  const b = S.base, seq = ++persistSeq; b.stored = true;
+  persistP = persistP.catch(() => { }).then(async () => {
+    if (seq !== persistSeq) return;   // undan keyin yangiroq saqlash so'ralgan
+    const { stored, ...doc } = b;
+    try { if (doc.rows.length) await IDB.set('base', doc); else await IDB.del('base'); try { localStorage.removeItem('mibq.base'); } catch { } }
+    catch {   // IndexedDB ishlamasa — kichik ro'yxat eski usulda saqlanadi
+      try { if (doc.rows.length) localStorage.setItem('mibq.base', JSON.stringify(doc)); else localStorage.removeItem('mibq.base'); }
+      catch { if (S.base === b) { b.stored = false; toast(tr('storeFail'), 'alert'); } }
+    }
+  });
+  markBase(); return persistP;
+}
 async function loadSample(open) {
   const m = parseBook(Uint8Array.from(atob(BAZA_XLSX), c => c.charCodeAt(0)), 'baza.xlsx');
   m.kind = 'xlsx'; if (open) { S.imp = m; go('picker'); } else { S.imp = m; saveImport(m.guess); S.base.by = 'G‘aniyev Axrorjon'; persistBase(); }
@@ -2373,9 +2410,9 @@ function livePlate() {
   if (r.length === 2) { if (REG[r]) rl.innerHTML = `${ic('pin2', 13)}${esc(L2(REG[r]))} · ${esc(tr(legal ? 'typeOrg' : 'typeInd'))}`; else { rl.className = 'regline bad'; rl.textContent = tr('regionBad', r); } }
 }
 function whatsNew() {
-  store.set('seen280', true);
+  store.set('seen281', true);
   const it = [['cam', 'w1'], ['admin', 'w2'], ['book', 'w3'], ['cloud', 'w4'], ['list', 'w5']];
-  openSheet(`<div class="wn"><span class="wnv">2.8.0</span><h3>${esc(tr('newTitle'))}</h3><ul>${it.map(([i, k], j) => `<li style="animation-delay:${.08 + j * .07}s"><span class="ic">${ic(i, 20)}</span><div><b>${esc(tr(k))}</b><small>${esc(tr(k + 'd'))}</small></div></li>`).join('')}</ul><button class="btn" data-a="close">${esc(tr('gotIt'))}</button></div>`);
+  openSheet(`<div class="wn"><span class="wnv">2.8.1</span><h3>${esc(tr('newTitle'))}</h3><ul>${it.map(([i, k], j) => `<li style="animation-delay:${.08 + j * .07}s"><span class="ic">${ic(i, 20)}</span><div><b>${esc(tr(k))}</b><small>${esc(tr(k + 'd'))}</small></div></li>`).join('')}</ul><button class="btn" data-a="close">${esc(tr('gotIt'))}</button></div>`);
 }
 function actSheet(a, fresh) {
   const u = user(a.u), r = a.rec || [];
@@ -2502,7 +2539,17 @@ async function start(d) {
   document.addEventListener('visibilitychange', () => { if (document.hidden) camStop(); else if (pickT || $('#fxls')?.dataset.picking) pickReturned(); else if (S.view === 'scan' && S.cam === 'live' && S.me) camStart(); });
   const restored = d && Array.isArray(d.users);
   if (restored) { for (const k of KEEP) if (k in d) S[k] = d[k]; }
-  else { const sb = store.get('base', null); if (sb && Array.isArray(sb.rows) && sb.rows.length) { S.base = sb; S.base.stored = true; } else { try { await loadSample(false); } catch { } } }
+  else {
+    let sb = null, old = false; try { sb = await IDB.get('base'); } catch { }
+    if (!(sb && Array.isArray(sb.rows) && sb.rows.length)) { sb = store.get('base', null); old = true; }
+    if (sb && Array.isArray(sb.rows) && sb.rows.length) { S.base = sb; S.base.stored = true; if (old) IDB.set('base', (({ stored, ...b }) => b)(sb)).then(() => { try { localStorage.removeItem('mibq.base'); } catch { } }).catch(() => { }); }
+    else { try { await loadSample(false); } catch { } }
+    // Qurilmadagi ro'yxat server bilan kelishilgan nusxa bo'lmasa (masalan, oldingi versiyada saqlanmay qolgan) — serverdan qayta olinadi,
+    // va eski ro'yxat serverga «yangi» deb yuborilmaydi.
+    const sig = baseSig(S.base);
+    if (SV.dirtyBase ? SV.dirtySig !== sig : SV.baseSig !== sig) { SV.dirtyBase = false; SV.baseRev = -1; svSave(); }
+    try { navigator.storage?.persist?.(); } catch { }
+  }
   if (S.me && !user(S.me)) S.me = null;
   if (!S.me && !['lang', 'login'].includes(S.view)) S.view = S.lang ? 'login' : 'lang';
   if (S.view === 'result' && !S.res) S.view = 'scan';
