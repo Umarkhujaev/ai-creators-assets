@@ -118,3 +118,11 @@ window.__compet=async(users=['Mahmudjon_Inomjonov','vibecodingkurs','pulatovjura
 window.__botSend=async(text)=>{const rr=await window.__api('contacts.resolveUsername',{username:'segment_SMM_bot'}); const u=rr.users[0]; if(!u||!(u.bot||u.pFlags?.bot)) throw new Error('not bot');
  const r=await window.__api('messages.sendMessage',{peer:{_:'inputPeerUser',user_id:u.id,access_hash:u.access_hash},message:text,random_id:window.__rid(),no_webpage:true}); return r?._;};
 'helpers3 ok';
+// 2027-01-01: har izoh oxirida Instagram va Telegram havolalari (foydalanuvchi talabi). Kanal: @biznes_tizimchilar.
+window.__withLinks=(t)=>{const text=t+'\n\n📸 Instagram  ·  ✈️ Telegram'; const e=window.__ents(text);
+ const a=text.lastIndexOf('Instagram'); e.push({_:'messageEntityTextUrl',offset:a,length:9,url:'https://www.instagram.com/biznes_tizimchi/'});
+ const b=text.lastIndexOf('Telegram'); e.push({_:'messageEntityTextUrl',offset:b,length:8,url:'https://t.me/biznes_tizimchilar'});
+ e.push({_:'messageEntityBold',offset:a,length:9},{_:'messageEntityBold',offset:b,length:8}); return {text,e};};
+window.__sendAlbum2=async(media,caption,ts)=>{const ip=await rootScope.managers.appPeersManager.getInputPeerById(-4450294652); const {text,e}=window.__withLinks(caption);
+ const mm=media.map((m,i)=>{const o={_:'inputSingleMedia',media:m,random_id:window.__rid(),message:i===0?text:''}; if(i===0&&e.length) o.entities=e; return o;});
+ const r=await window.__api('messages.sendMultiMedia',{peer:ip,multi_media:mm,schedule_date:ts}); return r?._;};

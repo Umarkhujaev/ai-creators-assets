@@ -2,6 +2,14 @@
 
 > 27-dek: kanal qayta nomlandi → **BIZNES TIZIMCHILARI | RAQAMLI G'OYALAR**, https://t.me/biznes_tizimchilar (eski @aicreators_page ishlamaydi). Peer: `appPeersManager.getInputPeerById(-4450294652)`.
 
+> **2027-01-01 — YANGI QOIDALAR (foydalanuvchi tasdiqlagan, eskilaridan ustun):**
+> - Kanal: **BIZNES TIZIMCHILARI | RAQAMLI G'OYALAR** — https://t.me/biznes_tizimchilar (peer `getInputPeerById(-4450294652)`).
+> - Jadval: kuniga **2 ta** karusel — **12:00 va 18:00** (Toshkent). 23:00–06:00 post yo'q. Navbatda doim kamida keyingi 2 kun bo'lsin.
+> - Mavzular (aralashtirib): foydali qo'llanmalar; Claude skillari va yangi imkoniyatlari; montaj (Reels, ovoz, subtitr); biznesni tizimlashtirish (SOP, jarayon, KPI, avtomatlashtirish); startaplar; Claude yangiliklari (faqat tekshirilgan, manbali).
+> - Format: Instagram'dagidek suriladigan karusel (albom, 5–8 rasm, 1080×1350, `kit.py`; brend "BIZNES TIZIMCHILARI", oxirgi slayd pastida Instagram/Telegram manzillari). Izoh rasmlar ostida.
+> - **Har izoh oxirida** `__sendAlbum2` avtomatik qo'shadi: "📸 Instagram  ·  ✈️ Telegram" — Instagram → https://www.instagram.com/biznes_tizimchi/ , Telegram → https://t.me/biznes_tizimchilar (messageEntityTextUrl). Izoh matnining o'zi ≤850 belgi.
+> - Namuna: `engine/batch15.py`, `engine/captions15.py` (7 post, 1–4-yanvar). Keyingi slug raqami: 109.
+
 Kanal: **BIZNES TIZIMCHILARI | RAQAMLI G'OYALAR** — https://t.me/biznes_tizimchilar (Telegram Desktop'da "Kanallar" papkasida).
 Til: o'zbekcha (lotin). Auditoriya: AI bilan ishlaydigan kreatorlar, SMMchilar, startapchilar, o'quvchilar.
 Jadval (18-dek 2026 dan, foydalanuvchi talabi): har 6 soatda — **06:00, 12:00, 18:00** (Asia/Tashkent), kuniga **3 ta** post. **23:00 dan 06:00 gacha hech qachon post qo'ymang.** Har ishga tushishda keyingi 3 ta slot.
