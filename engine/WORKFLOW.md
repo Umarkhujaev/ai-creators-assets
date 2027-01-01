@@ -8,6 +8,7 @@
 > - Mavzular (aralashtirib): foydali qo'llanmalar; Claude skillari va yangi imkoniyatlari; montaj (Reels, ovoz, subtitr); biznesni tizimlashtirish (SOP, jarayon, KPI, avtomatlashtirish); startaplar; Claude yangiliklari (faqat tekshirilgan, manbali).
 > - Format: Instagram'dagidek suriladigan karusel (albom, 5–8 rasm, 1080×1350, `kit.py`; brend "BIZNES TIZIMCHILARI", oxirgi slayd pastida Instagram/Telegram manzillari). Izoh rasmlar ostida.
 > - **Har izoh oxirida** `__sendAlbum2` avtomatik qo'shadi: "📸 Instagram  ·  ✈️ Telegram" — Instagram → https://www.instagram.com/biznes_tizimchi/ , Telegram → https://t.me/biznes_tizimchilar (messageEntityTextUrl). Izoh matnining o'zi ≤850 belgi.
+> - **RASM MAJBURIY (1-yanvar, foydalanuvchi: "faqat yozuv qilma, mavzuga mos, odamni ushlab qoladigan rasm bo'lsin"):** muqova har doim `vis.vcover(cat, sarlavha, qisqa sub, art)` — tepada katta mavzuli illyustratsiya (telefon ekrani, ilova oynasi, emoji-orb, kartalar, chiplar; `engine/vis.py` dagi art_* namunalari). Har postda yana kamida 1–2 ta `vis.vslide(art, sarlavha, matn)` rasmli slayd bo'lsin. Sarlavha qisqa (≤6 so'z), rasm mavzuni bir qarashda tushuntirsin. Brend logotiplari va real odam suratlari chizilmaydi.
 > - Namuna: `engine/batch15.py`, `engine/captions15.py` (7 post, 1–4-yanvar). Keyingi slug raqami: 109.
 
 Kanal: **BIZNES TIZIMCHILARI | RAQAMLI G'OYALAR** — https://t.me/biznes_tizimchilar (Telegram Desktop'da "Kanallar" papkasida).
