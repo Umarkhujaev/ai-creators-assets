@@ -3,6 +3,11 @@ Options -Indexes
 DirectoryIndex index.html index.php
 <IfModule mod_rewrite.c>
 RewriteEngine On
+# Sertifikat chiqquncha http manzil ishlaydigan https manzilga o'tadi (sertifikat tekshiruvi yo'li ochiq qoladi)
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+RewriteCond %{REQUEST_URI} !^/\.well-known/
+RewriteRule ^ https://markazcrm.uz/toyxona/ [L,R=302]
 </IfModule>
 <IfModule mod_headers.c>
 Header unset Content-Security-Policy
