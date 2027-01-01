@@ -126,3 +126,24 @@ window.__withLinks=(t)=>{const text=t+'\n\n📸 Instagram  ·  ✈️ Telegram';
 window.__sendAlbum2=async(media,caption,ts)=>{const ip=await rootScope.managers.appPeersManager.getInputPeerById(-4450294652); const {text,e}=window.__withLinks(caption);
  const mm=media.map((m,i)=>{const o={_:'inputSingleMedia',media:m,random_id:window.__rid(),message:i===0?text:''}; if(i===0&&e.length) o.entities=e; return o;});
  const r=await window.__api('messages.sendMultiMedia',{peer:ip,multi_media:mm,schedule_date:ts}); return r?._;};
+// 2027-01-01: SURILADIGAN POST (Telegram rich message, pageBlockSlideshow) — Kun.uz'dagidek. Albom o'rniga shu ishlatiladi.
+window.__to=(p,ms,l)=>Promise.race([p,new Promise((_,j)=>setTimeout(()=>j('timeout:'+l),ms))]);
+window.__R=window.__R||{log:[]};
+window.__getImg=async(slug,i)=>{const f=String(i).padStart(2,'0')+'.png'; const u1='https://raw.githubusercontent.com/Umarkhujaev/ai-creators-assets/main/posts/'+slug+'/'+f+'?v='+Date.now();
+ for(let k=0;k<3;k++){ try{ return new Uint8Array(await window.__to(fetch(u1,{cache:'no-store'}).then(r=>{if(!r.ok) throw r.status; return r.arrayBuffer()}),60000,'fetch'+f)); }catch(e){ window.__R.log.push('retry '+f+' '+e);} } throw 'fetch fail '+f;};
+window.__upOne=async(slug,i)=>{ const bytes=await window.__getImg(slug,i); const PART=512*1024;const parts=Math.ceil(bytes.length/PART);const id=window.__rid();
+ for(let p=0;p<parts;p++){await window.__to(window.__api('upload.saveFilePart',{file_id:id,file_part:p,bytes:bytes.slice(p*PART,(p+1)*PART)},{fileUpload:true}),120000,'part');}
+ const ip=await rootScope.managers.appPeersManager.getInputPeerById(-4450294652);
+ const mm=await window.__to(window.__api('messages.uploadMedia',{peer:ip,media:{_:'inputMediaUploadedPhoto',file:{_:'inputFile',id,parts,name:'s.png',md5_checksum:''}}}),90000,'uploadMedia');
+ window.__R.log.push('up '+slug+' '+i); return {_:'inputPhoto',id:mm.photo.id,access_hash:mm.photo.access_hash,file_reference:mm.photo.file_reference};};
+window.__rt=(s)=>({_:'textPlain',text:s});
+// Izoh: 1-qator qalin sarlavha, qolgani oddiy matn, oxirida Instagram va Telegram havolalari.
+window.__richCaption=(cap)=>{ const lines=cap.split('\n'); const title=lines[0]; const rest=lines.slice(1).join('\n');
+ return {_:'textConcat',texts:[{_:'textBold',text:window.__rt(title)}, window.__rt(rest+'\n\n📸 '), {_:'textUrl',text:{_:'textBold',text:window.__rt('Instagram')},url:'https://www.instagram.com/biznes_tizimchi/',webpage_id:'0'}, window.__rt('  ·  ✈️ '), {_:'textUrl',text:{_:'textBold',text:window.__rt('Telegram')},url:'https://t.me/biznes_tizimchilar',webpage_id:'0'}]};};
+// __sendRich(slug, rasmlar_soni, izoh, unix_ts): rasmlar raw.githubusercontent'dan, 1 oqimda (sekin internetga chidamli).
+window.__sendRich=async(slug,n,cap,ts)=>{ const ip=await rootScope.managers.appPeersManager.getInputPeerById(-4450294652);
+ const photos=[]; for(let i=1;i<=n;i++){ photos.push(await window.__upOne(slug,i)); }
+ const empty={_:'pageCaption',text:{_:'textEmpty'},credit:{_:'textEmpty'}};
+ const rich={_:'inputRichMessage',pFlags:{},blocks:[{_:'pageBlockSlideshow',items:photos.map(p=>({_:'pageBlockPhoto',pFlags:{},photo_id:p.id,caption:empty})),caption:empty},{_:'pageBlockParagraph',text:window.__richCaption(cap)}],photos};
+ const r=await window.__to(window.__api('messages.sendMessage',{peer:ip,message:'',random_id:window.__rid(),rich_message:rich,schedule_date:ts}),90000,'send');
+ return r?._;};
