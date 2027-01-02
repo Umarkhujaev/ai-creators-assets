@@ -1,5 +1,18 @@
 # Vakansiyalar tahlili — jurnal (eng yangisi tepada)
 
+## 2027-01-02 13:00 — 1 ta lid (6,5 soat skan; 27 ta post ko'rildi, 5 tasi kalit so'zga mos) → PROYEKT MENEJERLAR (sinovdagilar)
+📋 Vakansiyalar · 2-yanvar, 13:00
+
+1. 🔥 Buyurtma №1418 — tayyor taksi ilova + ovqat yetkazish, narx va muddat kelishiladi, onlayn
+Taklif: Mobil ilova (taksi + delivery) ishlab berish (dasturlash)
+Aloqa: @gethelp_support_uz · https://teamwork.uz/task/1418
+[manba: teamwork_uz/2853]
+
+💡 "Tayyor" so'ralgan — avval qaysi funksiyalar (haydovchi/mijoz ilovasi, admin panel, to'lov) kerakligini aniqlang, keyin bosqichma-bosqich narx ayting.
+✅ 1 ta PM oladi, natijani shu yerga yozadi.
+
+(Yuborilmadi: manavakansiya_uz/76999, ish_kerak_edu/6663 — BIOSHA sotuv menejeri; Bernamgo/4003 — IlmHub sotuv menejeri; FaqatOnlayn/2997 — Active Academy sotuv operatori; manavakansiya_uz/76994, 76998 — call-operator; freelancer_Uzbek/11395 — rezyume; qolganlari — administrator, kassir, sotuvchi, kuryer, bog'cha, reklama.)
+
 ## 2027-01-02 08:00 — yangi mos e'lon yo'q (11:13 da Telegram Web login so'radi; foydalanuvchi qayta kirgach 11:29 da 1-yan 17:50 dan beri skan qilindi: 22 ta post; 1 tasi kalit so'zga mos: manavakansiya_uz/76994 — SAVOD call-operator. Qolganlari: ish_qidiring/12244–12251 — kassir, bog'cha, ASKO, Korzinka kuryer, Uzum Tezkor, LOOOK restorani, qandolat sexi, Okey pharm; manavakansiya_uz/76989–76998 — avtomaktab/Savod administratori, ЗИЯР do'koni, kosmetika do'koni, somsa sotuvchi, onlayn call-center, kanal reklamasi; Bernamgo/3998–4002 — Lola Lavash, EZGO, Pegasus reklamasi, erkaklar uchun ish)
 
 ## 2027-01-01 18:00 — yangi mos e'lon yo'q (16 ta post ko'rildi; 1 tasi kalit so'zga mos: joblinkuz/8373 — call-markaz operatori, avval tashlangan. Qolganlari: ish_qidiring/12238–12243 — enaga, sut/mebel sexi, haydovchi, KLINIKA TKACHEVA qo'ng'iroq administratori, uy yordamchisi; manavakansiya_uz/76982–76988 — avtomaktab administratori, lombard, do'kon sotuvchilari, onlayn call-center; joblinkuz/8374 — noaniq «onlayn ish» (yopiq guruh havolasi); Bernamgo/3998 — Lola Lavash)
