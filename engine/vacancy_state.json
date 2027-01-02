@@ -208,7 +208,6 @@
   ],
   "last_sent": "2027-01-01T08:00+05:00",
   "first_digest": "19-dek 17:30: 11 ta lid (3 ta onlayn), aloqa ma'lumotlari bilan.",
-  "last_run": "2027-01-02T08:00+05:00 slot, 11:13 da ishga tushdi — Telegram Web sessiyasi bekor qilingan (AUTH_KEY_UNREGISTERED, QR login so'raldi), skan qilinmadi",
-  "targetolog_digest": "27-dek 15:25: bir martalik targetolog tahlili (13–27-dek), 7 ta lid PM guruhiga yuborildi.",
-  "catch_up_from": "2027-01-01T17:56+05:00"
+  "last_run": "2027-01-02T08:00+05:00 slot — 11:13 da Telegram Web login so'radi; foydalanuvchi qayta kirgach 11:29 da 17,7 soat (1-yan 17:50 dan) skan: 22 ta post, 1 tasi kalit so'zga mos (manavakansiya_uz/76994 SAVOD call-operator) — yangi mos e'lon yo'q, guruhga yuborilmadi",
+  "targetolog_digest": "27-dek 15:25: bir martalik targetolog tahlili (13–27-dek), 7 ta lid PM guruhiga yuborildi."
 }

@@ -1,6 +1,6 @@
 # Vakansiyalar tahlili — jurnal (eng yangisi tepada)
 
-## 2027-01-02 08:00 — SKAN QILINMADI: Telegram Web'dan chiqib ketilgan (11:13 da ishga tushdi; AUTH_KEY_UNREGISTERED, QR-kod bilan qayta kirish kerak). catch_up_from = 2027-01-01 17:56 — keyingi run shu vaqtdan beri skan qilsin.
+## 2027-01-02 08:00 — yangi mos e'lon yo'q (11:13 da Telegram Web login so'radi; foydalanuvchi qayta kirgach 11:29 da 1-yan 17:50 dan beri skan qilindi: 22 ta post; 1 tasi kalit so'zga mos: manavakansiya_uz/76994 — SAVOD call-operator. Qolganlari: ish_qidiring/12244–12251 — kassir, bog'cha, ASKO, Korzinka kuryer, Uzum Tezkor, LOOOK restorani, qandolat sexi, Okey pharm; manavakansiya_uz/76989–76998 — avtomaktab/Savod administratori, ЗИЯР do'koni, kosmetika do'koni, somsa sotuvchi, onlayn call-center, kanal reklamasi; Bernamgo/3998–4002 — Lola Lavash, EZGO, Pegasus reklamasi, erkaklar uchun ish)
 
 ## 2027-01-01 18:00 — yangi mos e'lon yo'q (16 ta post ko'rildi; 1 tasi kalit so'zga mos: joblinkuz/8373 — call-markaz operatori, avval tashlangan. Qolganlari: ish_qidiring/12238–12243 — enaga, sut/mebel sexi, haydovchi, KLINIKA TKACHEVA qo'ng'iroq administratori, uy yordamchisi; manavakansiya_uz/76982–76988 — avtomaktab administratori, lombard, do'kon sotuvchilari, onlayn call-center; joblinkuz/8374 — noaniq «onlayn ish» (yopiq guruh havolasi); Bernamgo/3998 — Lola Lavash)
 
