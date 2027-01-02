@@ -1,5 +1,9 @@
 # Raqobatchilar monitoringi (eng yangisi tepada)
 
+## 2027-01-02 (1–2-yanvar, qo'lda tekshiruv)
+Bayram: 9 kanaldan faqat 2 tasida post. @ilmixuz — "2027 yilda kerakli ilovalarni o'zingiz tayyorlang": tayyor .html ilova (365 katak, odat va pul maqsadi) + PROMPT.txt (~320 ko'rish, 4 forward). @Abdulloh_Zokirovai — Claude chat nomlari tashqi kompaniyaga ketgani (290 ko'rish) — bizda 4-yan 12:00 maxfiylik postida bor.
+Moslab chiqardik: 3-yan 15:00 "AI hidisiz matn" skill (.zip, Mahmudjon'ning 85 forward olgan "AI hidini yo'qotish" formatidan usul), 5-yan 15:00 "Kunlik savdo paneli" (.html, ilmix formatidan usul, biznesga moslangan).
+
 ## 2027-01-01 (25-dek – 1-yan, bayram haftasi; qo'lda tahlil)
 | Kanal | Obunachi | Post | Eng zo'r post (ko'rish / forward) | Kimga qiziq |
 |---|---|---|---|---|
