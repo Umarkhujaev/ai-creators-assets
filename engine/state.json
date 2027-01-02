@@ -485,5 +485,24 @@
     "slug": "113_sorovnoma-natija-sop",
     "action": "6-yanvardagi run (09:22): kanal tarixidan 4-yan 15:00 dagi so'rovnomani top (messages.getHistory, media messageMediaPoll), results.results dagi voters bo'yicha foizlarni hisobla. 6-yan 15:00 dagi rejalashtirilgan albomning izohli (birinchi) xabarida izohning 2-qatoridan keyin 'Natija: 📊 X% · 💬 Y% · 👀 Z% · 📦 W% (N kishi ovoz berdi)' qatorini qo'shib messages.editMessage (message, entities qayta hisoblanadi — __withLinks ishlatma, mavjud entities offsetlarini qo'shilgan uzunlikka sur, schedule_date o'sha) qil. Ovoz 0 bo'lsa tegma. Bajarilgach bu maydonni o'chir."
   },
-  "plan_file": "engine/plan_10kun.json"
+  "plan_file": "engine/plan_10kun.json",
+  "news_done": [
+    {
+      "sana": "2027-01-02",
+      "mavzu": "Holiday 2026: 2x limit 3-yan 4pm PT (4-yan 05:00 Toshkent) tugaydi; Max/Ultra qo'shimcha Guest Pass",
+      "manba": "support.claude.com/en/articles/19096155",
+      "post": "2027-01-02T14:30"
+    },
+    {
+      "sana": "2027-01-02",
+      "mavzu": "Claude'ni arzon ishlatish: Free, Guest Pass 7 kun, yillik Pro $17/oy, Claude for Startups",
+      "manba": "support.claude.com guest pass, claude.com/pricing, claude.com/programs/startups",
+      "post": "2027-01-03T09:00"
+    }
+  ],
+  "daily_task": {
+    "id": "trig_01Hrhi3TkYxBP94tJyKHn5mm",
+    "name": "Biznes Tizimchilari: reja va Claude yangiliklari",
+    "cron": "09:38, 16:38 Toshkent"
+  }
 }
