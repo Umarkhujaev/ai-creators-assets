@@ -1,0 +1,7 @@
+{
+ "G6_pdf": "📎 Rahbar hisoboti agenti — bepul PDF\n\nHar kuni 19:00 da savdo va lidlar bo‘yicha 5 qatorli hisobot. Claude o‘zi yozadi, siz 30 soniyada o‘qiysiz.\n\nIchida:\n• 5 qatorli hisobot namunasi\n• Savdo jadvali: 7 ta ustun\n• Claude Project uchun tayyor ko‘rsatma\n• Kodsiz variant — kuniga 1 daqiqa\n• Avtomatik variant — Claude’dagi rejali vazifa (pullik tariflarda)\n• Haftalik xulosa prompti va xavfsizlik qoidalari\n\n📤 Hamkoringizga yuboring — u ham vaqt tejasin.\nSozlashda yordam kerak bo‘lsa: @segment_admin",
+ "113_sorovnoma-natija-sop": "⏱ Vaqt qayerga ketyapti? So‘rovnoma natijasi\n\nDushanba kuni so‘ragandik: biznesingizda eng ko‘p vaqt qayerga ketadi? Har bir javob uchun bittadan tizim yechimi tayyorladik.\n\nIchida:\n• Hisobot, mijozlarga javob, xodim nazorati, ombor — har biriga yechim\n• Hammasining asosi: SOP\n• «Jarayonni SOP’ga aylantir» prompti\n• Do‘kon misoli: oldin → keyin\n\n📎 To‘liq prompt keyingi xabarda .txt faylda.\n💬 Natijangizni izohga tashlang. Bepul 15 daqiqalik diagnostika: @segment_admin",
+ "sop_txt": "📎 «Jarayonni SOP’ga aylantir» — to‘liq prompt va do‘kon misoli. Faylni oching, matnni Claude’ga nusxalang va [qavs]larni to‘ldiring.",
+ "poll_q": "Biznesingizda eng ko‘p vaqt qayerga ketadi?",
+ "poll_opts": ["📊 Hisobot tayyorlash", "💬 Mijozlarga javob berish", "👀 Xodimlarni nazorat qilish", "📦 Ombor va buyurtmalar"]
+}

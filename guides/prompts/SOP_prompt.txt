@@ -1,0 +1,37 @@
+«JARAYONNI SOP'GA AYLANTIR» — TAYYOR PROMPT
+Kanal: t.me/biznes_tizimchilar · Instagram: @biznes_tizimchi
+
+Qanday ishlatiladi: quyidagi matnni Claude'ga nusxalang, [qavs]larni to'ldiring. Ishni ovozli xabar qilib aytsangiz ham bo'ladi.
+
+----------------------------------------
+Men [jarayon nomi, masalan: do'konda buyurtma qabul qilish]ni og'zaki tushuntiraman:
+[matn yoki ovozli xabar]
+
+Uni 1 sahifalik SOP (standart ish tartibi) ga aylantir:
+1. Maqsad — bu ish nima uchun kerak (1 gap).
+2. Qachon boshlanadi — qaysi holatda bu tartib ishga tushadi.
+3. Qadamlar — raqamlangan, har biri buyruq shaklida, har qadamda: mas'ul, vosita, taxminiy vaqt.
+4. Tayyor natija qanday ko'rinadi.
+5. Ko'p uchraydigan 3 ta xato va ularning oldini olish.
+6. Tekshiruv ro'yxati (5 banddan oshmasin).
+
+Qoidalar:
+- Yangi xodim birinchi kuni o'qib bajara oladigan oddiy tilda yoz.
+- Men aytmagan raqam, narx yoki qoidani o'ylab topma — kerak bo'lsa, savol ber.
+- Oxirida shu jarayonni avtomatlashtirishning 1 ta yo'lini taklif qil.
+----------------------------------------
+
+MISOL (do'kon, oldin → keyin)
+
+OLDIN (og'zaki):
+«Buyurtma kelsa, qarab, omborga aytib, keyin mijozga yozib qo'yasan...»
+
+KEYIN (SOP qisqacha):
+1. Buyurtmani CRM'ga yoz (mas'ul: sotuvchi, 5 daqiqa).
+2. Omborda qoldiqni tekshir (mas'ul: omborchi).
+3. Mijozga tayyor bo'lish muddatini yoz (shablon bo'yicha).
+4. Buyurtmani omborga topshir va CRM'da holatini «yig'ilmoqda» qil.
+5. Yetkazilgach, CRM'da «yetkazildi» deb belgila va mijozdan baho so'ra.
+
+Natijani izohga tashlang — eng yaxshi SOP'ni kanalda tahlil qilamiz.
+Bepul 15 daqiqalik biznes-tizim diagnostikasi: @segment_admin
