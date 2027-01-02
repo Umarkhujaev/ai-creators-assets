@@ -1,459 +1,464 @@
 {
-  "channel": {
-    "id": 4450294652,
-    "username": "biznes_tizimchilar",
-    "title": "BIZNES TIZIMCHILARI | RAQAMLI G'OYALAR",
-    "note": "26-dekda aniqlandi: kanal @aicreators_page dan qayta nomlangan"
+ "channel": {
+  "id": 4450294652,
+  "username": "biznes_tizimchilar",
+  "title": "BIZNES TIZIMCHILARI | RAQAMLI G'OYALAR",
+  "note": "26-dekda aniqlandi: kanal @aicreators_page dan qayta nomlangan"
+ },
+ "channel_title": "BIZNES TIZIMCHILARI | RAQAMLI G'OYALAR",
+ "timezone": "Asia/Tashkent",
+ "slot_hours": [
+  12,
+  18
+ ],
+ "last_scheduled_slot": "2027-01-06T18:00",
+ "topics_done": [
+  "Claude Fable 5.2 va Mythos 5.2 chiqishi (9-noyabr)",
+  "Claude'dan yaxshi javob olishning 5 qoidasi (prompt formulasi)",
+  "Claude + FFmpeg: 4 ta buyruq",
+  "Claude Sheets, Whiteboards, Data, Meetings (10-noyabr)",
+  "Qaysi Claude modelini tanlash (Haiku/Sonnet/Opus/Fable 5.5/5.2)",
+  "Claude Motion animatsion video",
+  "Claude Skills nima va montaj skill'lari",
+  "Dekabr yangiliklari: Apple Watch ilovasi, yangi yon panel/Library, AWS on-prem",
+  "1 soatlik videodan 10 ta Shorts (AI montaj zanjiri)",
+  "Kreatorlar uchun 5 ta tayyor prompt",
+  "ElevenLabs'ni Claude'ga ulash (connector, custom URL, Claude Code)",
+  "ElevenLabs bepul 10 000 kredit va cheklovlari",
+  "Claude limitini tejash: 8 usul",
+  "Claude Slides bilan professional taqdimot",
+  "Startapni Claude bilan 8 bosqichda qurish",
+  "SMM bot: Claude Code Channels + Telegram",
+  "Administrator bot (aiogram) Claude yordamida",
+  "Reels ssenariy formulasi (ilmoq-muammo-yechim-chaqiriq)",
+  "Claude'ga 6 ta xato prompt",
+  "Anthropic kriptoanaliz taqiqi (8-dekabr, Usage Policy)",
+  "Claude Projects qo'llanmasi",
+  "Anthropic wellbeing tadqiqoti (2 192 foydalanuvchi, 2-dekabr)",
+  "Mijozlarga javob: 5 ta sotuv shabloni",
+  "Claude Explore sahifasi (artefaktlar galereyasi, 9-dekabr)",
+  "30 kunlik kontent-reja: 5 ta prompt",
+  "Claude Design ko'chishi: claude.ai/design 14-dekabrda yopiladi",
+  "Bitta videodan YouTube paketi (sarlavha, tavsif, taymkod, Shorts)",
+  "Claude Duet tadqiqot rejimidan chiqdi (10-dekabr)",
+  "Excel formulalari: 5 ta prompt",
+  "Claude Fable 5.2 mitti sayyora nomzodi (TESS TNO-2, 9-dekabr)",
+  "Startap g'oyasini landing sahifa bilan 1 kunda sinash",
+  "Anthropic xavf hisoboti yangilanishi (10-dek: nomuvofiqlik 'past', AI R&D 'noaniq', Model 7)",
+  "Dispatch yopildi (11-dek): ma'lumotni saqlash va muqobillar",
+  "Claude bilan ingliz tili o'rganish: 6 prompt",
+  "Tijoriy taklif (KP) Claude bilan: tuzilish + 4 prompt",
+  "Dario Amodei TIME 2026-yil odami (10-dek) + 60 Minutes intervyusi (13-dek)",
+  "Claude bilan qaror qabul qilish: 5 prompt (pre-mortem, vaznli jadval, 10-10-10)",
+  "Rezyume/CV Claude bilan: 5 prompt",
+  "Reels subtitr: Whisper/ElevenLabs STT + Claude + FFmpeg",
+  "Claude Home Screen vidjetlari iOS/Android (14-dek, beta)",
+  "Claude Science ilovasi 16-dekabrda yopiladi: claude.ai/move-claude-science",
+  "Matn tahriri: 6 prompt (xatolar, qisqartirish, ohang, sarlavha, muharrir, uslub)",
+  "Telegram bot + Stars (XTR) to'lov, aiogram 3",
+  "Anthropic 490 074 suhbat: odamlar AI'dan nima istaydi (10-dek)",
+  "Claude Duet sozlash: qoidalar, tasdiqlar, Team 17-dek avtomatik yoqilishi",
+  "Claude bilan o'qish: 6 prompt (konspekt, Feynman, test, kartochka)",
+  "Email marketing: 5 prompt (mavzu satri, welcome seriya, aksiya)",
+  "Claude haftalik dayjest 10–15-dek (chat→loyiha, VS Code terminal, Claude Code 2.1.345/347, Auto router, Plugins API GA, Claude Tag GA)",
+  "Instagram caption: 6 prompt (ovoz, ilmoq, PAS, karusel, CTA, heshteg/alt)",
+  "Claude Code ovozli suhbat 'Talk to Claude' (15-dek) + SSH GA, MCP events, Salesforce GA",
+  "Vite CVE-2026-140097: Claude Code tokenlarini himoya qilish (xavfsizlik)",
+  "Anthropic 'Scaling agents' hisoboti (43 000 agent) + Economic Index 'Undercurrents' (15-dek)",
+  "Narx belgilash (pricing): 5 prompt",
+  "Sign in with Claude (16-dek beta, 22 plagin, faqat login)",
+  "YouTube Test & Compare: sarlavha/muqova A/B + 4 prompt",
+  "Anthropic 'Active concealment of information' hisoboti (15-dek): javob kaliti, git assume-unchanged, 0.25%/0.002%",
+  "2026 yakuni va 2027 rejasi: 6 prompt (Jack Clark '10x' iqtibosi, 17-dek)",
+  "Quick write (17-dek, beta): kompyuterda ovozli diktovka, 60 til, o'zbekcha bor; voice mode va jonli tarjimada o'zbekcha yo'q",
+  "Podkast montaji (audio): Claude + FFmpeg, 4 buyruq (afftdn, aselect, silenceremove, loudnorm -16 LUFS)",
+  "Claude Conjectures (17-dek): 270 biologik taxmin, $100 mln gacha grant",
+  "Yangi yil savdosi: 11 kun, 6 prompt (taklif, reja, eski mijozlar, sovg'a qo'llanmasi, savollar, yanvar)",
+  "Claude for Microsoft 365: Word redlining, PowerPoint parallel, Outlook uslub xotirasi (16-dek)",
+  "Biznesni avtomatlashtirish: 5 ta rejali vazifa (scheduled tasks) + promptlar, ishonch bosqichlari, foyda formulasi",
+  "Claude profil va @username (15-dek, Max/Ultra beta)",
+  "Claude for Small Business plagini: 43 jarayon, buyruqlar, O'zbekistonda nimasi ishlaydi",
+  "Claude dekabr yakuni: Opus/Sonnet 5.6, 3D Builds, loyihalar xabari, Sheets/Whiteboards, Code ovoz, Desktop 20.3155.2",
+  "Skill yaratish: SKILL.md, ZIP, Customize → Skills → Add",
+  "Reels montaj 7 qoida (-14 LUFS, ducking, SFX)",
+  "Yanvar — tizim oyi: 4 haftalik reja + 3 prompt",
+  "2027 uchun 6 ta AI-startap g'oyasi + 7 kunlik sinov",
+  "Claude maxfiylik: Desktop testi 15–27-dek, Sift, 5 qadam",
+  "Loyihalar bir-biriga yozadi (22-dek beta) — 3 ssenariy",
+  "Telegram Mini App kod yozmasdan (katalog, BotFather Menu Button, Netlify Drop) + .txt prompt",
+  "AI ovoz firibgarligi: to'lov SOP, maxfiy so'z, ikki tasdiq",
+  "AI-seriya reklama: 3 qism tuzilmasi + ssenariy prompti",
+  "AI maqtovi: halol baho uchun 5 prompt"
+ ],
+ "history": [
+  {
+   "published_or_scheduled": "2026-12-07T13:50+05:00",
+   "posts": [
+    "01_fable-5-2 (kanalga joylangan)"
+   ]
   },
-  "channel_title": "BIZNES TIZIMCHILARI | RAQAMLI G'OYALAR",
-  "timezone": "Asia/Tashkent",
-  "slot_hours": [
-    12,
-    18
-  ],
-  "last_scheduled_slot": "2027-01-06T18:00",
-  "topics_done": [
-    "Claude Fable 5.2 va Mythos 5.2 chiqishi (9-noyabr)",
-    "Claude'dan yaxshi javob olishning 5 qoidasi (prompt formulasi)",
-    "Claude + FFmpeg: 4 ta buyruq",
-    "Claude Sheets, Whiteboards, Data, Meetings (10-noyabr)",
-    "Qaysi Claude modelini tanlash (Haiku/Sonnet/Opus/Fable 5.5/5.2)",
-    "Claude Motion animatsion video",
-    "Claude Skills nima va montaj skill'lari",
-    "Dekabr yangiliklari: Apple Watch ilovasi, yangi yon panel/Library, AWS on-prem",
-    "1 soatlik videodan 10 ta Shorts (AI montaj zanjiri)",
-    "Kreatorlar uchun 5 ta tayyor prompt",
-    "ElevenLabs'ni Claude'ga ulash (connector, custom URL, Claude Code)",
-    "ElevenLabs bepul 10 000 kredit va cheklovlari",
-    "Claude limitini tejash: 8 usul",
-    "Claude Slides bilan professional taqdimot",
-    "Startapni Claude bilan 8 bosqichda qurish",
-    "SMM bot: Claude Code Channels + Telegram",
-    "Administrator bot (aiogram) Claude yordamida",
-    "Reels ssenariy formulasi (ilmoq-muammo-yechim-chaqiriq)",
-    "Claude'ga 6 ta xato prompt",
-    "Anthropic kriptoanaliz taqiqi (8-dekabr, Usage Policy)",
-    "Claude Projects qo'llanmasi",
-    "Anthropic wellbeing tadqiqoti (2 192 foydalanuvchi, 2-dekabr)",
-    "Mijozlarga javob: 5 ta sotuv shabloni",
-    "Claude Explore sahifasi (artefaktlar galereyasi, 9-dekabr)",
-    "30 kunlik kontent-reja: 5 ta prompt",
-    "Claude Design ko'chishi: claude.ai/design 14-dekabrda yopiladi",
-    "Bitta videodan YouTube paketi (sarlavha, tavsif, taymkod, Shorts)",
-    "Claude Duet tadqiqot rejimidan chiqdi (10-dekabr)",
-    "Excel formulalari: 5 ta prompt",
-    "Claude Fable 5.2 mitti sayyora nomzodi (TESS TNO-2, 9-dekabr)",
-    "Startap g'oyasini landing sahifa bilan 1 kunda sinash",
-    "Anthropic xavf hisoboti yangilanishi (10-dek: nomuvofiqlik 'past', AI R&D 'noaniq', Model 7)",
-    "Dispatch yopildi (11-dek): ma'lumotni saqlash va muqobillar",
-    "Claude bilan ingliz tili o'rganish: 6 prompt",
-    "Tijoriy taklif (KP) Claude bilan: tuzilish + 4 prompt",
-    "Dario Amodei TIME 2026-yil odami (10-dek) + 60 Minutes intervyusi (13-dek)",
-    "Claude bilan qaror qabul qilish: 5 prompt (pre-mortem, vaznli jadval, 10-10-10)",
-    "Rezyume/CV Claude bilan: 5 prompt",
-    "Reels subtitr: Whisper/ElevenLabs STT + Claude + FFmpeg",
-    "Claude Home Screen vidjetlari iOS/Android (14-dek, beta)",
-    "Claude Science ilovasi 16-dekabrda yopiladi: claude.ai/move-claude-science",
-    "Matn tahriri: 6 prompt (xatolar, qisqartirish, ohang, sarlavha, muharrir, uslub)",
-    "Telegram bot + Stars (XTR) to'lov, aiogram 3",
-    "Anthropic 490 074 suhbat: odamlar AI'dan nima istaydi (10-dek)",
-    "Claude Duet sozlash: qoidalar, tasdiqlar, Team 17-dek avtomatik yoqilishi",
-    "Claude bilan o'qish: 6 prompt (konspekt, Feynman, test, kartochka)",
-    "Email marketing: 5 prompt (mavzu satri, welcome seriya, aksiya)",
-    "Claude haftalik dayjest 10–15-dek (chat→loyiha, VS Code terminal, Claude Code 2.1.345/347, Auto router, Plugins API GA, Claude Tag GA)",
-    "Instagram caption: 6 prompt (ovoz, ilmoq, PAS, karusel, CTA, heshteg/alt)",
-    "Claude Code ovozli suhbat 'Talk to Claude' (15-dek) + SSH GA, MCP events, Salesforce GA",
-    "Vite CVE-2026-140097: Claude Code tokenlarini himoya qilish (xavfsizlik)",
-    "Anthropic 'Scaling agents' hisoboti (43 000 agent) + Economic Index 'Undercurrents' (15-dek)",
-    "Narx belgilash (pricing): 5 prompt",
-    "Sign in with Claude (16-dek beta, 22 plagin, faqat login)",
-    "YouTube Test & Compare: sarlavha/muqova A/B + 4 prompt",
-    "Anthropic 'Active concealment of information' hisoboti (15-dek): javob kaliti, git assume-unchanged, 0.25%/0.002%",
-    "2026 yakuni va 2027 rejasi: 6 prompt (Jack Clark '10x' iqtibosi, 17-dek)",
-    "Quick write (17-dek, beta): kompyuterda ovozli diktovka, 60 til, o'zbekcha bor; voice mode va jonli tarjimada o'zbekcha yo'q",
-    "Podkast montaji (audio): Claude + FFmpeg, 4 buyruq (afftdn, aselect, silenceremove, loudnorm -16 LUFS)",
-    "Claude Conjectures (17-dek): 270 biologik taxmin, $100 mln gacha grant",
-    "Yangi yil savdosi: 11 kun, 6 prompt (taklif, reja, eski mijozlar, sovg'a qo'llanmasi, savollar, yanvar)",
-    "Claude for Microsoft 365: Word redlining, PowerPoint parallel, Outlook uslub xotirasi (16-dek)",
-    "Biznesni avtomatlashtirish: 5 ta rejali vazifa (scheduled tasks) + promptlar, ishonch bosqichlari, foyda formulasi",
-    "Claude profil va @username (15-dek, Max/Ultra beta)",
-    "Claude for Small Business plagini: 43 jarayon, buyruqlar, O'zbekistonda nimasi ishlaydi",
-    "Claude dekabr yakuni: Opus/Sonnet 5.6, 3D Builds, loyihalar xabari, Sheets/Whiteboards, Code ovoz, Desktop 20.3155.2",
-    "Skill yaratish: SKILL.md, ZIP, Customize → Skills → Add",
-    "Reels montaj 7 qoida (-14 LUFS, ducking, SFX)",
-    "Yanvar — tizim oyi: 4 haftalik reja + 3 prompt",
-    "2027 uchun 6 ta AI-startap g'oyasi + 7 kunlik sinov",
-    "Claude maxfiylik: Desktop testi 15–27-dek, Sift, 5 qadam",
-    "Loyihalar bir-biriga yozadi (22-dek beta) — 3 ssenariy",
-    "Telegram Mini App kod yozmasdan (katalog, BotFather Menu Button, Netlify Drop) + .txt prompt",
-    "AI ovoz firibgarligi: to'lov SOP, maxfiy so'z, ikki tasdiq",
-    "AI-seriya reklama: 3 qism tuzilmasi + ssenariy prompti",
-    "AI maqtovi: halol baho uchun 5 prompt"
-  ],
-  "history": [
-    {
-      "published_or_scheduled": "2026-12-07T13:50+05:00",
-      "posts": [
-        "01_fable-5-2 (kanalga joylangan)"
-      ]
-    },
-    {
-      "scheduled_from": "2026-12-07T18:00+05:00",
-      "to": "2026-12-08T18:00+05:00",
-      "posts": [
-        "11_elevenlabs-ulash",
-        "12_elevenlabs-bepul-10000",
-        "13_claude-limit-tejash",
-        "14_professional-taqdimot",
-        "15_startap-bosqichlari",
-        "16_smm-bot",
-        "17_admin-bot"
-      ]
-    },
-    {
-      "scheduled_from": "2026-12-10T02:00+05:00",
-      "to": "2026-12-10T22:00+05:00",
-      "method": "telegram_web_hidden",
-      "posts": [
-        "21_reels-ssenariy",
-        "22_xato-promptlar",
-        "23_kriptoanaliz-taqiqi",
-        "24_claude-projects",
-        "25_ongli-foydalanish",
-        "26_mijoz-javoblari"
-      ]
-    },
-    {
-      "change": "2026-12-09: tungi slotlar bekor qilindi; 21_reels -> 11-dek 08:00, 22_xato-promptlar -> 11-dek 12:00. Yangi jadval 08/12/16/20."
-    },
-    {
-      "scheduled_from": "2026-12-11T16:00+05:00",
-      "to": "2026-12-12T12:00+05:00",
-      "method": "telegram_web_hidden",
-      "posts": [
-        "31_claude-explore",
-        "32_kontent-reja-30kun",
-        "33_design-14-dekabr",
-        "34_youtube-paket"
-      ],
-      "verified": "Scheduled ro'yxatida 4 ta albom, har biri 8 rasm, vaqtlar to'g'ri (2026-12-10 10:03)",
-      "note": "Kompyuter papkasi (Downloads) bu ishga ulanmagan edi — state faqat GitHub engine/ ga saqlandi."
-    },
-    {
-      "scheduled_from": "2026-12-12T16:00+05:00",
-      "to": "2026-12-13T12:00+05:00",
-      "method": "telegram_web_hidden",
-      "posts": [
-        "41_claude-duet",
-        "42_excel-promptlar",
-        "43_mitti-sayyora",
-        "44_landing-sinov"
-      ],
-      "verified": "Qayta yuklangandan keyin Scheduled ro'yxatida 4 ta albom: 9/9/8/9 rasm, vaqtlar 12-dek 16:00, 20:00; 13-dek 08:00, 12:00, captionlar to'g'ri (2026-12-11 12:00 Toshkent)",
-      "note": "Kompyuter papkasi (Downloads) bu ishga ulanmagan edi — state faqat GitHub engine/ ga saqlandi."
-    },
-    {
-      "scheduled_from": "2026-12-13T16:00+05:00",
-      "to": "2026-12-14T12:00+05:00",
-      "method": "telegram_web_hidden",
-      "posts": [
-        "51_xavf-hisoboti",
-        "52_dispatch-yopildi",
-        "53_til-organish",
-        "54_tijoriy-taklif"
-      ],
-      "verified": "Qayta yuklangandan keyin Scheduled ro'yxatida 8/8/10/9 rasm, vaqtlar 13-dek 16:00, 20:00; 14-dek 08:00, 12:00, captionlar to'g'ri (2026-12-12 ~10:30 Toshkent)",
-      "note": "54 birinchi urinishda 30 s kutib qayta yuklanganda ro'yxatda ko'rinmadi, qayta rejalashtirildi — keyin birinchisi ham paydo bo'ldi (sekin yuklash). Dublikat albom Select -> Delete bilan o'chirildi. Saboq: oxirgi postdan keyin 60-90 s kuting va Scheduled ko'rinishini qayta yuklamasdan tekshiring."
-    },
-    {
-      "scheduled_from": "2026-12-14T16:00+05:00",
-      "to": "2026-12-15T12:00+05:00",
-      "method": "telegram_web_hidden",
-      "posts": [
-        "61_amodei-yil-odami",
-        "62_qaror-qabul-qilish",
-        "63_rezyume-cv",
-        "64_reels-subtitr"
-      ],
-      "verified": "Qayta yuklangandan keyin Scheduled ro'yxatida 8/9/10/9 rasm, vaqtlar 14-dek 16:00, 20:00; 15-dek 08:00, 12:00, captionlar to'g'ri (2026-12-13 ~11:15 Toshkent)",
-      "note": "Birinchi qayta yuklashda 15-dek guruhi ko'rinmadi (dangasa yuklash) — qayta rejalashtirilmadi; ikkinchi qayta yuklashda (scrollTop=0 so'ng pastga) hammasi ko'rindi. Dublikat yo'q."
-    },
-    {
-      "scheduled_from": "2026-12-15T16:00+05:00",
-      "to": "2026-12-16T12:00+05:00",
-      "method": "telegram_web_hidden",
-      "posts": [
-        "71_claude-vidjetlar",
-        "72_claude-science-16dek",
-        "73_matn-tahriri",
-        "74_stars-tolov-bot"
-      ],
-      "verified": "Qayta yuklangandan keyin Scheduled ro'yxatida 8/7/10/9 rasm, vaqtlar 15-dek 16:00, 20:00; 16-dek 08:00, 12:00, captionlar to'g'ri (2026-12-15 ~09:50 Toshkent). Dublikat yo'q.",
-      "note": "Ro'yxatda boshqa sessiya (foydalanuvchi) qo'ygan postlar ham bor: 15-dek 12:00 Jarayon xaritasi, 18:00 Tijoriy taklif (biz); 16-dek 06:00 SOP, 12:01 PDF, 18:00 62_qaror (ko'chirilgan); 17-dek 12:01 PDF, 18:00 63_rezyume; 18-dek 06:00 64_reels-subtitr. Ularga tegilmadi."
-    },
-    {
-      "scheduled_from": "2026-12-16T16:00+05:00",
-      "to": "2026-12-16T20:00+05:00",
-      "method": "telegram_web_hidden (document.write + rAF polyfill, screenshot frame pump)",
-      "posts": [
-        "81_490k-suhbat",
-        "85_duet-sozlash (82 ning 8 slaydli versiyasi)"
-      ],
-      "verified": "messages.getScheduledHistory API orqali: 16-dek 16:00 — 8 rasm + caption, 16-dek 20:00 — 8 rasm + caption (2026-12-15 ~11:40 Toshkent). Jami rejalashtirilgan: 100/100.",
-      "note": "83 va 84 SCHEDULE_TOO_MUCH (Telegram limiti: kanalda 100 ta rejalashtirilgan xabar, albomdagi har rasm = 1 xabar) sababli joylanmadi — pending_schedule ga qarang. Rasmlar va captionlar GitHub'da tayyor."
-    },
-    {
-      "scheduled_from": "2026-12-17T08:00+05:00",
-      "to": "2026-12-17T20:00+05:00",
-      "method": "telegram_web_hidden (document.write + rAF polyfill, screenshot frame pump)",
-      "posts": [
-        "83_oqish-konspekt (pending)",
-        "84_email-marketing (pending)",
-        "86_hafta-dayjest",
-        "87_instagram-caption"
-      ],
-      "verified": "messages.getScheduledHistory API: 17-dek 08:00 — 10 rasm, 12:00 — 9, 16:00 — 8, 20:00 — 8, captionlar to'g'ri (2026-12-16 ~09:45 Toshkent). Jami 90/100, dublikat yo'q.",
-      "note": "Ishga tushganda 55/100 edi (foydalanuvchi ba'zi postlarini olib tashlagan). Kompyuter papkasi zaxirasi alohida yozildi (agar mumkin bo'lsa)."
-    },
-    {
-      "scheduled_from": "2026-12-18T08:00+05:00",
-      "to": "2026-12-18T20:00+05:00",
-      "method": "telegram_web_hidden API (upload.saveFilePart + messages.uploadMedia + messages.sendMultiMedia schedule_date)",
-      "posts": [
-        "88_claude-code-ovoz",
-        "89_vite-xavfsizlik",
-        "90_43k-agent",
-        "91_narx-belgilash"
-      ],
-      "verified": "messages.getScheduledHistory: 18-dek 08:00 — 7 rasm, 12:00 — 8, 16:00 — 7, 20:00 — 8; har biri bitta grouped_id, caption to'liq mos (2026-12-16 ~21:55 Toshkent). Jami 85/100.",
-      "note": "UI usuli osilib qoldi (rasm yuklanishi 0% da 4+ daqiqa) — sahifa qayta yuklanib, API usuliga o'tildi (WORKFLOW 5.0.A). Dublikat yo'q."
-    },
-    {
-      "scheduled_from": "2026-12-19T08:00+05:00",
-      "to": "2026-12-19T20:00+05:00",
-      "method": "telegram_web_hidden API (__upPar + __sendAlbum), rasmlar oldin keshga olindi",
-      "posts": [
-        "92_claude-bilan-kirish",
-        "93_youtube-ab-sarlavha",
-        "94_claude-izni-yashirdi",
-        "95_yil-yakuni-reja"
-      ],
-      "verified": "messages.getScheduledHistory: 19-dek 08:00, 12:00, 16:00, 20:00 — har biri 8 rasm, bitta grouped_id, caption to'liq mos (2026-12-17 ~22:30 Toshkent). Jami 71/100, dublikat yo'q.",
-      "note": "Qurilma interneti juda sekin: 32 ta parallel fetch 25 s timeout bilan uzildi. Rasmlar 3 oqimda keshga olinib (__prefetch), keyin Telegram'ga yuklandi (~3.5 daqiqa)."
-    },
-    {
-      "scheduled_from": "2026-12-20T08:00+05:00",
-      "to": "2026-12-20T20:00+05:00",
-      "method": "telegram_web_hidden API (__prefetch + __upPar + __sendAlbum)",
-      "posts": [
-        "96_quick-write-ovoz",
-        "97_podkast-montaj",
-        "98_claude-conjectures",
-        "99_yangi-yil-savdosi"
-      ],
-      "verified": "messages.getScheduledHistory: 20-dek 08:00, 12:00, 16:00, 20:00 — har biri 8 rasm, bitta grouped_id, caption to'liq mos (2026-12-18 ~17:30 Toshkent). Jami 72/100, dublikat yo'q.",
-      "note": "Internet tez edi: 32 rasm ~8 s. Downloads papkasi ulanmagan (connectedFolders bo'sh) — zaxira nusxa yozilmadi."
-    },
-    {
-      "change": "2026-12-18 23:20: foydalanuvchi talabi (13-dek) bo'yicha jadval 06/12/18 ga o'tkazildi, kuniga 3 ta. 19-20-dek dagi 8 ta post (92-99) messages.editMessage(schedule_date) bilan ko'chirildi; B4/B5/B6 biznes karusellari (13-dek UI yuklashda yo'qolgan) API bilan qayta joylandi.",
-      "schedule": {
-        "19-dek": [
-          "06 92_claude-bilan-kirish",
-          "12 biz/B4_telegram-avto",
-          "18 93_youtube-ab-sarlavha"
-        ],
-        "20-dek": [
-          "06 94_claude-izni-yashirdi",
-          "12 99_yangi-yil-savdosi",
-          "18 96_quick-write-ovoz"
-        ],
-        "21-dek": [
-          "06 98_claude-conjectures",
-          "12 biz/B5_kunlik-hisobot",
-          "18 97_podkast-montaj"
-        ],
-        "22-dek": [
-          "06 95_yil-yakuni-reja",
-          "12 biz/B6_ai-agent-kanal"
-        ]
-      },
-      "verified": "messages.getScheduledHistory: 11 slot, jami 79 xabar (2026-12-18 ~23:15 Toshkent)",
-      "note": "13-17 dek: eski trigger 08/12/16/20 + biznes postlari 06/12/18 bir vaqtda ishlagan — kuniga 6-7 post chiqqan. Endi faqat 06/12/18."
-    },
-    {
-      "scheduled_from": "2026-12-22T16:00+05:00",
-      "to": "2026-12-22T20:00+05:00",
-      "method": "telegram_web_hidden API",
-      "posts": [
-        "100_claude-office (8)",
-        "101_biznes-avtopilot (10)"
-      ],
-      "verified": "messages.getScheduledHistory: rasm soni, bitta grouped_id, caption to'liq mos (2026-12-18 ~23:20 Toshkent). Jami 97/100.",
-      "note": "Foydalanuvchi jonli so'ragani uchun 30 soat qoidasidan tashqari tayyorlandi. 18-dek 23:05-23:10 da jadval BOSHQA joydan o'zgartirildi: 92-99 postlar 06/12/18 ga ko'chdi, biznes postlari (B4, B5, B6) qo'shildi, navbat 22-dek 12:00 gacha. Ularga tegilmadi. Foydalanuvchi yangi postlarni navbat oxiriga 08-20 slotlarda qo'yishni tanladi. 102 va 103 limit sababli sig'madi -> pending_schedule. 4 ta karusel ko'rib chiqish uchun @segment_SMM_bot ga yuborildi."
-    },
-    {
-      "change": "2026-12-18 ~23:55: foydalanuvchi tasdig'i bilan 100_claude-office 22-dek 16:00 -> 18:00, 101_biznes-avtopilot 22-dek 20:00 -> 23-dek 06:00 (messages.editMessage). pending: 102 -> 23-dek 12:00, 103 -> 23-dek 18:00 (limit bo'shashi bilan joylanadi). last_scheduled_slot pending'larni ham hisobga oladi. Avtomatik vazifa matni 06/12/18 ga yangilangan va foydalanuvchi tasdiqlagan.",
-      "verified": "getScheduledHistory: 97/100, 22-dek 18:00 (8), 23-dek 06:00 (10)"
-    }
-  ],
-  "note": "Rasmlar: github.com/Umarkhujaev/ai-creators-assets (posts/<slug>). Rejalashtirish: Telegram Web (Claude ichki brauzeri), computer use EMAS. Gap: 8-dek 22:00 – 9-dek 22:00 oralig'ida post chiqmagan. 10-dek: yashirin panelda media popup 15 s dan ko'p ochilishi mumkin — __paste()/__cap() (40 s kutish) ishlating. 12-dek: oxirgi albom yuklanishi 30 s dan uzoq davom etishi mumkin — qayta rejalashtirishdan oldin 2-3 daqiqa kutib, yana tekshiring (dublikat xavfi). 15-dek: Telegram Web yashirin panelda umuman chizilmaydi (rAF/IntersectionObserver ishlamaydi) — WORKFLOW 5.0 dagi boot usuli. Solid tugmalari (sana, SEND) .click() ga javob bermaydi — __sclick ($$click). Rejalashtirilgan xabarlar limiti 100 — har partiyadan oldin __schedCount(). 16-dek: UI yuklash osilib qolishi mumkin — WORKFLOW 5.0.A (API usuli: __upPar + __sendAlbum) ni birinchi ishlating.",
-  "quiet_hours": "23:00-06:00 — post qo'yilmaydi (18-dek dan: kuniga 3 ta post, 06/12/18)",
-  "next_slug_prefix": 113,
-  "pending_schedule": [
-    {
-      "slug": "102_claude-username",
-      "slides": 8,
-      "slot": "2026-12-23T12:00:00+05:00",
-      "captions": "captions14.json"
-    },
-    {
-      "slug": "103_kichik-biznes-plagini",
-      "slides": 8,
-      "slot": "2026-12-23T18:00:00+05:00",
-      "captions": "captions14.json"
-    }
-  ],
-  "last_competitor_analysis": "2026-12-28",
-  "competitors": {
-    "xondamirai": "Xondamir Xolmurodov",
-    "vibecodingkurs": "Vibecoding.uz",
-    "rsadullaev": "Rustamjon Sadullaev",
-    "oybekustemirov": "Oybek Ustemirov",
-    "ilmixuz": "Ilmix.uz",
-    "aicreatorsuz": "AI CREATORS (@aicreatorsuz)",
-    "Abdulloh_Zokirovai": "Abdulloh Zokirov",
-    "pulatovjurabek": "Jo'rabek Pulatov",
-    "Mahmudjon_Inomjonov": "Mahmudjon Inomjonov"
+  {
+   "scheduled_from": "2026-12-07T18:00+05:00",
+   "to": "2026-12-08T18:00+05:00",
+   "posts": [
+    "11_elevenlabs-ulash",
+    "12_elevenlabs-bepul-10000",
+    "13_claude-limit-tejash",
+    "14_professional-taqdimot",
+    "15_startap-bosqichlari",
+    "16_smm-bot",
+    "17_admin-bot"
+   ]
   },
-  "report_bot": "segment_SMM_bot",
-  "baseline_2026_12_26": {
-    "_biz": {
-      "subs": 172,
-      "posts30": 63,
-      "avg": 29
-    },
-    "Mahmudjon_Inomjonov": {
-      "subs": 16173,
-      "avg": 3486
-    },
-    "xondamirai": {
-      "subs": 6254,
-      "avg": 4852
-    },
-    "aicreatorsuz": {
-      "subs": 5814,
-      "avg": 1339
-    },
-    "Abdulloh_Zokirovai": {
-      "subs": 3597,
-      "avg": 867
-    },
-    "vibecodingkurs": {
-      "subs": 3149,
-      "avg": 1187
-    },
-    "rsadullaev": {
-      "subs": 2592,
-      "avg": 1381
-    },
-    "ilmixuz": {
-      "subs": 1727,
-      "avg": 733
-    },
-    "pulatovjurabek": {
-      "subs": 548,
-      "avg": 207
-    },
-    "oybekustemirov": {
-      "subs": 383,
-      "avg": 433
-    }
+  {
+   "scheduled_from": "2026-12-10T02:00+05:00",
+   "to": "2026-12-10T22:00+05:00",
+   "method": "telegram_web_hidden",
+   "posts": [
+    "21_reels-ssenariy",
+    "22_xato-promptlar",
+    "23_kriptoanaliz-taqiqi",
+    "24_claude-projects",
+    "25_ongli-foydalanish",
+    "26_mijoz-javoblari"
+   ]
   },
-  "channel_link": "https://t.me/biznes_tizimchilar",
-  "channel_peer_id": -4450294652,
-  "guides_posted": [
-    {
-      "file": "Biznes_uchun_100_ta_Claude_kodi.pdf",
-      "scheduled": "2026-12-27T18:00",
-      "sched_msg_id": 482
-    },
-    {
-      "file": "Biznesingizga_6_ta_AI_xodim.pdf",
-      "scheduled": "2026-12-28T12:00",
-      "sched_msg_id": 483
-    }
-  ],
-  "competitor_weekly": {
-    "2026-12-28": {
-      "xondamirai": {
-        "subs": 6383,
-        "posts7": 6,
-        "avg": 2903,
-        "fwdTop": 47
-      },
-      "vibecodingkurs": {
-        "subs": 3177,
-        "posts7": 16,
-        "avg": 1085,
-        "fwdTop": 13
-      },
-      "rsadullaev": {
-        "subs": 2660,
-        "posts7": 3,
-        "avg": 1098,
-        "fwdTop": 59
-      },
-      "oybekustemirov": {
-        "subs": 421,
-        "posts7": 0,
-        "avg": 0,
-        "fwdTop": 0
-      },
-      "ilmixuz": {
-        "subs": 1763,
-        "posts7": 29,
-        "avg": 542,
-        "fwdTop": 47
-      },
-      "aicreatorsuz": {
-        "subs": 5868,
-        "posts7": 12,
-        "avg": 882,
-        "fwdTop": 8
-      },
-      "Abdulloh_Zokirovai": {
-        "subs": 3582,
-        "posts7": 6,
-        "avg": 937,
-        "fwdTop": 16
-      },
-      "pulatovjurabek": {
-        "subs": 547,
-        "posts7": 0,
-        "avg": 0,
-        "fwdTop": 0
-      },
-      "Mahmudjon_Inomjonov": {
-        "subs": 16224,
-        "posts7": 14,
-        "avg": 1942,
-        "fwdTop": 85
-      },
-      "_biz": {
-        "subs": 170,
-        "posts7": 7,
-        "avg": 29,
-        "fwdTop": 0
-      }
-    }
+  {
+   "change": "2026-12-09: tungi slotlar bekor qilindi; 21_reels -> 11-dek 08:00, 22_xato-promptlar -> 11-dek 12:00. Yangi jadval 08/12/16/20."
   },
-  "post_rules_2027_01_01": {
-    "slots": [
-      "12:00",
-      "18:00"
+  {
+   "scheduled_from": "2026-12-11T16:00+05:00",
+   "to": "2026-12-12T12:00+05:00",
+   "method": "telegram_web_hidden",
+   "posts": [
+    "31_claude-explore",
+    "32_kontent-reja-30kun",
+    "33_design-14-dekabr",
+    "34_youtube-paket"
+   ],
+   "verified": "Scheduled ro'yxatida 4 ta albom, har biri 8 rasm, vaqtlar to'g'ri (2026-12-10 10:03)",
+   "note": "Kompyuter papkasi (Downloads) bu ishga ulanmagan edi — state faqat GitHub engine/ ga saqlandi."
+  },
+  {
+   "scheduled_from": "2026-12-12T16:00+05:00",
+   "to": "2026-12-13T12:00+05:00",
+   "method": "telegram_web_hidden",
+   "posts": [
+    "41_claude-duet",
+    "42_excel-promptlar",
+    "43_mitti-sayyora",
+    "44_landing-sinov"
+   ],
+   "verified": "Qayta yuklangandan keyin Scheduled ro'yxatida 4 ta albom: 9/9/8/9 rasm, vaqtlar 12-dek 16:00, 20:00; 13-dek 08:00, 12:00, captionlar to'g'ri (2026-12-11 12:00 Toshkent)",
+   "note": "Kompyuter papkasi (Downloads) bu ishga ulanmagan edi — state faqat GitHub engine/ ga saqlandi."
+  },
+  {
+   "scheduled_from": "2026-12-13T16:00+05:00",
+   "to": "2026-12-14T12:00+05:00",
+   "method": "telegram_web_hidden",
+   "posts": [
+    "51_xavf-hisoboti",
+    "52_dispatch-yopildi",
+    "53_til-organish",
+    "54_tijoriy-taklif"
+   ],
+   "verified": "Qayta yuklangandan keyin Scheduled ro'yxatida 8/8/10/9 rasm, vaqtlar 13-dek 16:00, 20:00; 14-dek 08:00, 12:00, captionlar to'g'ri (2026-12-12 ~10:30 Toshkent)",
+   "note": "54 birinchi urinishda 30 s kutib qayta yuklanganda ro'yxatda ko'rinmadi, qayta rejalashtirildi — keyin birinchisi ham paydo bo'ldi (sekin yuklash). Dublikat albom Select -> Delete bilan o'chirildi. Saboq: oxirgi postdan keyin 60-90 s kuting va Scheduled ko'rinishini qayta yuklamasdan tekshiring."
+  },
+  {
+   "scheduled_from": "2026-12-14T16:00+05:00",
+   "to": "2026-12-15T12:00+05:00",
+   "method": "telegram_web_hidden",
+   "posts": [
+    "61_amodei-yil-odami",
+    "62_qaror-qabul-qilish",
+    "63_rezyume-cv",
+    "64_reels-subtitr"
+   ],
+   "verified": "Qayta yuklangandan keyin Scheduled ro'yxatida 8/9/10/9 rasm, vaqtlar 14-dek 16:00, 20:00; 15-dek 08:00, 12:00, captionlar to'g'ri (2026-12-13 ~11:15 Toshkent)",
+   "note": "Birinchi qayta yuklashda 15-dek guruhi ko'rinmadi (dangasa yuklash) — qayta rejalashtirilmadi; ikkinchi qayta yuklashda (scrollTop=0 so'ng pastga) hammasi ko'rindi. Dublikat yo'q."
+  },
+  {
+   "scheduled_from": "2026-12-15T16:00+05:00",
+   "to": "2026-12-16T12:00+05:00",
+   "method": "telegram_web_hidden",
+   "posts": [
+    "71_claude-vidjetlar",
+    "72_claude-science-16dek",
+    "73_matn-tahriri",
+    "74_stars-tolov-bot"
+   ],
+   "verified": "Qayta yuklangandan keyin Scheduled ro'yxatida 8/7/10/9 rasm, vaqtlar 15-dek 16:00, 20:00; 16-dek 08:00, 12:00, captionlar to'g'ri (2026-12-15 ~09:50 Toshkent). Dublikat yo'q.",
+   "note": "Ro'yxatda boshqa sessiya (foydalanuvchi) qo'ygan postlar ham bor: 15-dek 12:00 Jarayon xaritasi, 18:00 Tijoriy taklif (biz); 16-dek 06:00 SOP, 12:01 PDF, 18:00 62_qaror (ko'chirilgan); 17-dek 12:01 PDF, 18:00 63_rezyume; 18-dek 06:00 64_reels-subtitr. Ularga tegilmadi."
+  },
+  {
+   "scheduled_from": "2026-12-16T16:00+05:00",
+   "to": "2026-12-16T20:00+05:00",
+   "method": "telegram_web_hidden (document.write + rAF polyfill, screenshot frame pump)",
+   "posts": [
+    "81_490k-suhbat",
+    "85_duet-sozlash (82 ning 8 slaydli versiyasi)"
+   ],
+   "verified": "messages.getScheduledHistory API orqali: 16-dek 16:00 — 8 rasm + caption, 16-dek 20:00 — 8 rasm + caption (2026-12-15 ~11:40 Toshkent). Jami rejalashtirilgan: 100/100.",
+   "note": "83 va 84 SCHEDULE_TOO_MUCH (Telegram limiti: kanalda 100 ta rejalashtirilgan xabar, albomdagi har rasm = 1 xabar) sababli joylanmadi — pending_schedule ga qarang. Rasmlar va captionlar GitHub'da tayyor."
+  },
+  {
+   "scheduled_from": "2026-12-17T08:00+05:00",
+   "to": "2026-12-17T20:00+05:00",
+   "method": "telegram_web_hidden (document.write + rAF polyfill, screenshot frame pump)",
+   "posts": [
+    "83_oqish-konspekt (pending)",
+    "84_email-marketing (pending)",
+    "86_hafta-dayjest",
+    "87_instagram-caption"
+   ],
+   "verified": "messages.getScheduledHistory API: 17-dek 08:00 — 10 rasm, 12:00 — 9, 16:00 — 8, 20:00 — 8, captionlar to'g'ri (2026-12-16 ~09:45 Toshkent). Jami 90/100, dublikat yo'q.",
+   "note": "Ishga tushganda 55/100 edi (foydalanuvchi ba'zi postlarini olib tashlagan). Kompyuter papkasi zaxirasi alohida yozildi (agar mumkin bo'lsa)."
+  },
+  {
+   "scheduled_from": "2026-12-18T08:00+05:00",
+   "to": "2026-12-18T20:00+05:00",
+   "method": "telegram_web_hidden API (upload.saveFilePart + messages.uploadMedia + messages.sendMultiMedia schedule_date)",
+   "posts": [
+    "88_claude-code-ovoz",
+    "89_vite-xavfsizlik",
+    "90_43k-agent",
+    "91_narx-belgilash"
+   ],
+   "verified": "messages.getScheduledHistory: 18-dek 08:00 — 7 rasm, 12:00 — 8, 16:00 — 7, 20:00 — 8; har biri bitta grouped_id, caption to'liq mos (2026-12-16 ~21:55 Toshkent). Jami 85/100.",
+   "note": "UI usuli osilib qoldi (rasm yuklanishi 0% da 4+ daqiqa) — sahifa qayta yuklanib, API usuliga o'tildi (WORKFLOW 5.0.A). Dublikat yo'q."
+  },
+  {
+   "scheduled_from": "2026-12-19T08:00+05:00",
+   "to": "2026-12-19T20:00+05:00",
+   "method": "telegram_web_hidden API (__upPar + __sendAlbum), rasmlar oldin keshga olindi",
+   "posts": [
+    "92_claude-bilan-kirish",
+    "93_youtube-ab-sarlavha",
+    "94_claude-izni-yashirdi",
+    "95_yil-yakuni-reja"
+   ],
+   "verified": "messages.getScheduledHistory: 19-dek 08:00, 12:00, 16:00, 20:00 — har biri 8 rasm, bitta grouped_id, caption to'liq mos (2026-12-17 ~22:30 Toshkent). Jami 71/100, dublikat yo'q.",
+   "note": "Qurilma interneti juda sekin: 32 ta parallel fetch 25 s timeout bilan uzildi. Rasmlar 3 oqimda keshga olinib (__prefetch), keyin Telegram'ga yuklandi (~3.5 daqiqa)."
+  },
+  {
+   "scheduled_from": "2026-12-20T08:00+05:00",
+   "to": "2026-12-20T20:00+05:00",
+   "method": "telegram_web_hidden API (__prefetch + __upPar + __sendAlbum)",
+   "posts": [
+    "96_quick-write-ovoz",
+    "97_podkast-montaj",
+    "98_claude-conjectures",
+    "99_yangi-yil-savdosi"
+   ],
+   "verified": "messages.getScheduledHistory: 20-dek 08:00, 12:00, 16:00, 20:00 — har biri 8 rasm, bitta grouped_id, caption to'liq mos (2026-12-18 ~17:30 Toshkent). Jami 72/100, dublikat yo'q.",
+   "note": "Internet tez edi: 32 rasm ~8 s. Downloads papkasi ulanmagan (connectedFolders bo'sh) — zaxira nusxa yozilmadi."
+  },
+  {
+   "change": "2026-12-18 23:20: foydalanuvchi talabi (13-dek) bo'yicha jadval 06/12/18 ga o'tkazildi, kuniga 3 ta. 19-20-dek dagi 8 ta post (92-99) messages.editMessage(schedule_date) bilan ko'chirildi; B4/B5/B6 biznes karusellari (13-dek UI yuklashda yo'qolgan) API bilan qayta joylandi.",
+   "schedule": {
+    "19-dek": [
+     "06 92_claude-bilan-kirish",
+     "12 biz/B4_telegram-avto",
+     "18 93_youtube-ab-sarlavha"
     ],
-    "links_in_caption": true,
-    "instagram": "https://www.instagram.com/biznes_tizimchi/",
-    "telegram": "https://t.me/biznes_tizimchilar"
+    "20-dek": [
+     "06 94_claude-izni-yashirdi",
+     "12 99_yangi-yil-savdosi",
+     "18 96_quick-write-ovoz"
+    ],
+    "21-dek": [
+     "06 98_claude-conjectures",
+     "12 biz/B5_kunlik-hisobot",
+     "18 97_podkast-montaj"
+    ],
+    "22-dek": [
+     "06 95_yil-yakuni-reja",
+     "12 biz/B6_ai-agent-kanal"
+    ]
+   },
+   "verified": "messages.getScheduledHistory: 11 slot, jami 79 xabar (2026-12-18 ~23:15 Toshkent)",
+   "note": "13-17 dek: eski trigger 08/12/16/20 + biznes postlari 06/12/18 bir vaqtda ishlagan — kuniga 6-7 post chiqqan. Endi faqat 06/12/18."
+  },
+  {
+   "scheduled_from": "2026-12-22T16:00+05:00",
+   "to": "2026-12-22T20:00+05:00",
+   "method": "telegram_web_hidden API",
+   "posts": [
+    "100_claude-office (8)",
+    "101_biznes-avtopilot (10)"
+   ],
+   "verified": "messages.getScheduledHistory: rasm soni, bitta grouped_id, caption to'liq mos (2026-12-18 ~23:20 Toshkent). Jami 97/100.",
+   "note": "Foydalanuvchi jonli so'ragani uchun 30 soat qoidasidan tashqari tayyorlandi. 18-dek 23:05-23:10 da jadval BOSHQA joydan o'zgartirildi: 92-99 postlar 06/12/18 ga ko'chdi, biznes postlari (B4, B5, B6) qo'shildi, navbat 22-dek 12:00 gacha. Ularga tegilmadi. Foydalanuvchi yangi postlarni navbat oxiriga 08-20 slotlarda qo'yishni tanladi. 102 va 103 limit sababli sig'madi -> pending_schedule. 4 ta karusel ko'rib chiqish uchun @segment_SMM_bot ga yuborildi."
+  },
+  {
+   "change": "2026-12-18 ~23:55: foydalanuvchi tasdig'i bilan 100_claude-office 22-dek 16:00 -> 18:00, 101_biznes-avtopilot 22-dek 20:00 -> 23-dek 06:00 (messages.editMessage). pending: 102 -> 23-dek 12:00, 103 -> 23-dek 18:00 (limit bo'shashi bilan joylanadi). last_scheduled_slot pending'larni ham hisobga oladi. Avtomatik vazifa matni 06/12/18 ga yangilangan va foydalanuvchi tasdiqlagan.",
+   "verified": "getScheduledHistory: 97/100, 22-dek 18:00 (8), 23-dek 06:00 (10)"
+  },
+  {
+   "run": "2027-01-02T11:13+05:00",
+   "result": "TO'XTATILDI: Telegram Web sessiyasi chiqib ketgan (QR login, AUTH_KEY_UNREGISTERED). Albomlar almashtirilmadi, navbat tekshirilmadi, yangi post yaratilmadi (state bo'yicha navbat 6-yan 18:00 gacha to'la). Foydalanuvchiga xabar berildi.",
+   "todo_next_run": "Kirish tiklangach: 1) grouped_id albomlarni __sendRich bilan almashtirish; 2) navbatni tekshirish; 3) botga hisobot."
   }
+ ],
+ "note": "Rasmlar: github.com/Umarkhujaev/ai-creators-assets (posts/<slug>). Rejalashtirish: Telegram Web (Claude ichki brauzeri), computer use EMAS. Gap: 8-dek 22:00 – 9-dek 22:00 oralig'ida post chiqmagan. 10-dek: yashirin panelda media popup 15 s dan ko'p ochilishi mumkin — __paste()/__cap() (40 s kutish) ishlating. 12-dek: oxirgi albom yuklanishi 30 s dan uzoq davom etishi mumkin — qayta rejalashtirishdan oldin 2-3 daqiqa kutib, yana tekshiring (dublikat xavfi). 15-dek: Telegram Web yashirin panelda umuman chizilmaydi (rAF/IntersectionObserver ishlamaydi) — WORKFLOW 5.0 dagi boot usuli. Solid tugmalari (sana, SEND) .click() ga javob bermaydi — __sclick ($$click). Rejalashtirilgan xabarlar limiti 100 — har partiyadan oldin __schedCount(). 16-dek: UI yuklash osilib qolishi mumkin — WORKFLOW 5.0.A (API usuli: __upPar + __sendAlbum) ni birinchi ishlating.",
+ "quiet_hours": "23:00-06:00 — post qo'yilmaydi (18-dek dan: kuniga 3 ta post, 06/12/18)",
+ "next_slug_prefix": 113,
+ "pending_schedule": [
+  {
+   "slug": "102_claude-username",
+   "slides": 8,
+   "slot": "2026-12-23T12:00:00+05:00",
+   "captions": "captions14.json"
+  },
+  {
+   "slug": "103_kichik-biznes-plagini",
+   "slides": 8,
+   "slot": "2026-12-23T18:00:00+05:00",
+   "captions": "captions14.json"
+  }
+ ],
+ "last_competitor_analysis": "2026-12-28",
+ "competitors": {
+  "xondamirai": "Xondamir Xolmurodov",
+  "vibecodingkurs": "Vibecoding.uz",
+  "rsadullaev": "Rustamjon Sadullaev",
+  "oybekustemirov": "Oybek Ustemirov",
+  "ilmixuz": "Ilmix.uz",
+  "aicreatorsuz": "AI CREATORS (@aicreatorsuz)",
+  "Abdulloh_Zokirovai": "Abdulloh Zokirov",
+  "pulatovjurabek": "Jo'rabek Pulatov",
+  "Mahmudjon_Inomjonov": "Mahmudjon Inomjonov"
+ },
+ "report_bot": "segment_SMM_bot",
+ "baseline_2026_12_26": {
+  "_biz": {
+   "subs": 172,
+   "posts30": 63,
+   "avg": 29
+  },
+  "Mahmudjon_Inomjonov": {
+   "subs": 16173,
+   "avg": 3486
+  },
+  "xondamirai": {
+   "subs": 6254,
+   "avg": 4852
+  },
+  "aicreatorsuz": {
+   "subs": 5814,
+   "avg": 1339
+  },
+  "Abdulloh_Zokirovai": {
+   "subs": 3597,
+   "avg": 867
+  },
+  "vibecodingkurs": {
+   "subs": 3149,
+   "avg": 1187
+  },
+  "rsadullaev": {
+   "subs": 2592,
+   "avg": 1381
+  },
+  "ilmixuz": {
+   "subs": 1727,
+   "avg": 733
+  },
+  "pulatovjurabek": {
+   "subs": 548,
+   "avg": 207
+  },
+  "oybekustemirov": {
+   "subs": 383,
+   "avg": 433
+  }
+ },
+ "channel_link": "https://t.me/biznes_tizimchilar",
+ "channel_peer_id": -4450294652,
+ "guides_posted": [
+  {
+   "file": "Biznes_uchun_100_ta_Claude_kodi.pdf",
+   "scheduled": "2026-12-27T18:00",
+   "sched_msg_id": 482
+  },
+  {
+   "file": "Biznesingizga_6_ta_AI_xodim.pdf",
+   "scheduled": "2026-12-28T12:00",
+   "sched_msg_id": 483
+  }
+ ],
+ "competitor_weekly": {
+  "2026-12-28": {
+   "xondamirai": {
+    "subs": 6383,
+    "posts7": 6,
+    "avg": 2903,
+    "fwdTop": 47
+   },
+   "vibecodingkurs": {
+    "subs": 3177,
+    "posts7": 16,
+    "avg": 1085,
+    "fwdTop": 13
+   },
+   "rsadullaev": {
+    "subs": 2660,
+    "posts7": 3,
+    "avg": 1098,
+    "fwdTop": 59
+   },
+   "oybekustemirov": {
+    "subs": 421,
+    "posts7": 0,
+    "avg": 0,
+    "fwdTop": 0
+   },
+   "ilmixuz": {
+    "subs": 1763,
+    "posts7": 29,
+    "avg": 542,
+    "fwdTop": 47
+   },
+   "aicreatorsuz": {
+    "subs": 5868,
+    "posts7": 12,
+    "avg": 882,
+    "fwdTop": 8
+   },
+   "Abdulloh_Zokirovai": {
+    "subs": 3582,
+    "posts7": 6,
+    "avg": 937,
+    "fwdTop": 16
+   },
+   "pulatovjurabek": {
+    "subs": 547,
+    "posts7": 0,
+    "avg": 0,
+    "fwdTop": 0
+   },
+   "Mahmudjon_Inomjonov": {
+    "subs": 16224,
+    "posts7": 14,
+    "avg": 1942,
+    "fwdTop": 85
+   },
+   "_biz": {
+    "subs": 170,
+    "posts7": 7,
+    "avg": 29,
+    "fwdTop": 0
+   }
+  }
+ },
+ "post_rules_2027_01_01": {
+  "slots": [
+   "12:00",
+   "18:00"
+  ],
+  "links_in_caption": true,
+  "instagram": "https://www.instagram.com/biznes_tizimchi/",
+  "telegram": "https://t.me/biznes_tizimchilar"
+ }
 }
