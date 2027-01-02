@@ -1,5 +1,7 @@
 # Vakansiyalar tahlili — jurnal (eng yangisi tepada)
 
+## 2027-01-02 18:00 — skan qilinmadi (18:45 da Telegram Web QR-kod bilan qayta kirishni so'radi; vacancy_state.json → catch_up_from = 2-yan 13:00, keyingi run shu vaqtdan beri skan qiladi)
+
 ## 2027-01-02 13:00 — 1 ta lid (6,5 soat skan; 27 ta post ko'rildi, 5 tasi kalit so'zga mos) → PROYEKT MENEJERLAR (sinovdagilar)
 📋 Vakansiyalar · 2-yanvar, 13:00
 
