@@ -1,0 +1,6 @@
+{
+ "114_ai-hidisiz-matn": "👃 Matndagi AI hidini yo‘qoting: o‘zbekcha biznes matnlari uchun Claude skilli\n\nMijoz «buni AI yozibdi» deb sezsa, ishonch pasayadi. Bu skill Claude’ga odamdek yozishni o‘rgatadi.\n\nIchida:\n• AI’ni sotib qo‘yadigan 6 ta belgi\n• Bir xil xabar: oldin → keyin\n• Tayyor SKILL.md (.zip) va o‘rnatish qadamlari\n• Yuborishdan oldingi 4 savollik tekshiruv\n\n📎 Skill fayli keyingi xabarda.\n💬 Oldingi va keyingi variantingizni izohga tashlang.",
+ "114_zip": "📎 ai-hidisiz-matn.zip — Claude uchun skill. O‘rnatish: Customize → Skills → Add → shu .zip. Keyin yozing: «Shu postni tahrirla: [matn]».",
+ "115_savdo-paneli": "📊 Kunlik savdo paneli — tayyor fayl, internetsiz ishlaydi\n\nSavdoni har kuni 1 daqiqada yozasiz, panel oylik maqsadga qancha qolganini va kuniga qancha sotish kerakligini o‘zi hisoblaydi.\n\nIchida:\n• Oylik maqsad va bajarilish foizi\n• Kunlik kerakli savdo summasi\n• Manbalar bo‘yicha jami (Instagram, Telegram, do‘kon…)\n• Bugungi 3 ta asosiy ish\n• CSV yuklab olish\n\n📎 Fayl keyingi xabarda. Claude bilan o‘z biznesingizga moslash prompti — karuselning 4-slaydida.",
+ "115_html": "📎 savdo-paneli.html — yuklab oling va brauzerda oching (Chrome, Safari). Ro‘yxatdan o‘tish va internet shart emas, ma’lumot shu brauzerda saqlanadi."
+}

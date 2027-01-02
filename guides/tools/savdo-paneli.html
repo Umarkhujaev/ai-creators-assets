@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kunlik savdo paneli</title>
+<style>
+  :root{--bg:#0F0F14;--card:#18181F;--line:#2A2A36;--text:#F2EEE6;--muted:#9C978F;--acc:#5EE6A8;--warn:#FF8A7A}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);padding:20px;max-width:760px;margin:0 auto}
+  h1{font-size:26px;margin-bottom:4px}
+  .muted{color:var(--muted);font-size:14px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin-top:16px}
+  .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+  .stat{background:#20202A;border-radius:14px;padding:12px}
+  .stat b{display:block;font-size:22px;margin-top:4px}
+  input,select{background:#0F0F14;border:1px solid var(--line);color:var(--text);border-radius:10px;padding:10px;font-size:15px;min-width:0}
+  input[type=number]{width:150px}
+  button{background:var(--acc);color:#0F0F14;border:0;border-radius:10px;padding:10px 16px;font-weight:700;font-size:15px;cursor:pointer}
+  button.ghost{background:transparent;color:var(--muted);border:1px solid var(--line)}
+  .bar{height:14px;border-radius:8px;background:#262632;overflow:hidden;margin-top:10px}
+  .bar i{display:block;height:100%;background:var(--acc);width:0;transition:width .3s}
+  table{width:100%;border-collapse:collapse;margin-top:10px;font-size:14px}
+  td,th{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left}
+  th{color:var(--muted);font-weight:600}
+  .task{display:flex;gap:10px;align-items:center;margin:8px 0}
+  .task input[type=text]{flex:1}
+  .task.done input[type=text]{text-decoration:line-through;color:var(--muted)}
+  .x{background:none;color:var(--warn);padding:4px 8px;font-size:16px}
+  .warn{color:var(--warn)}
+  @media(max-width:560px){.grid{grid-template-columns:1fr 1fr}input[type=number]{width:120px}}
+</style>
+</head>
+<body>
+<h1>📊 Kunlik savdo paneli</h1>
+<p class="muted">Internet va ro'yxatdan o'tish shart emas. Ma'lumotlar faqat shu brauzerda saqlanadi. Tayyorladi: t.me/biznes_tizimchilar</p>
+
+<div class="card">
+  <div class="row"><b>Oylik maqsad (so'm):</b><input id="goal" type="number" min="0" step="100000" placeholder="masalan 100000000"></div>
+  <div class="bar"><i id="goalBar"></i></div>
+  <p class="muted" id="goalText" style="margin-top:8px"></p>
+</div>
+
+<div class="card grid">
+  <div class="stat"><span class="muted">Bugun</span><b id="sToday">0</b></div>
+  <div class="stat"><span class="muted">Shu oy</span><b id="sMonth">0</b></div>
+  <div class="stat"><span class="muted">Kunlik kerak</span><b id="sNeed">—</b></div>
+</div>
+
+<div class="card">
+  <b>Savdo qo'shish</b>
+  <div class="row" style="margin-top:10px">
+    <input id="date" type="date">
+    <input id="sum" type="number" min="0" step="1000" placeholder="summa, so'm">
+    <select id="src"><option>Instagram</option><option>Telegram</option><option>Qo'ng'iroq</option><option>Do'kon</option><option>Boshqa</option></select>
+    <button id="add">+ Qo'shish</button>
+  </div>
+  <table><thead><tr><th>Sana</th><th>Manba</th><th>Summa</th><th></th></tr></thead><tbody id="list"></tbody></table>
+  <p class="muted" id="bySrc" style="margin-top:10px"></p>
+</div>
+
+<div class="card">
+  <b>Bugungi 3 ta asosiy ish</b>
+  <div id="tasks"></div>
+</div>
+
+<div class="card row">
+  <button class="ghost" id="csv">⬇ CSV yuklab olish</button>
+  <button class="ghost" id="reset">Hammasini tozalash</button>
+  <span class="muted" id="note"></span>
+</div>
+
+<script>
+  const KEY = "savdo-paneli-v1";
+  const fmt = n => Math.round(n).toLocaleString("ru-RU").replace(/,/g, " ") + " so'm";
+  const today = () => { const d = new Date(); return new Date(d.getTime() - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10); };
+  let mem = { goal: 0, sales: [], tasks: ["", "", ""], done: [false, false, false], day: today() };
+  function load() { try { const s = localStorage.getItem(KEY); if (s) mem = Object.assign(mem, JSON.parse(s)); } catch (e) { note("Brauzer xotirasi yopiq: ma'lumot faqat shu oynada turadi."); } }
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(mem)); } catch (e) {} }
+  function note(t) { document.getElementById("note").textContent = t; }
+  function render() {
+    if (mem.day !== today()) { mem.done = [false, false, false]; mem.day = today(); save(); }
+    const ym = today().slice(0, 7);
+    const monthSales = mem.sales.filter(s => s.date.startsWith(ym));
+    const sumMonth = monthSales.reduce((a, s) => a + s.sum, 0);
+    const sumToday = mem.sales.filter(s => s.date === today()).reduce((a, s) => a + s.sum, 0);
+    document.getElementById("goal").value = mem.goal || "";
+    document.getElementById("sToday").textContent = fmt(sumToday);
+    document.getElementById("sMonth").textContent = fmt(sumMonth);
+    const d = new Date(); const daysLeft = new Date(d.getFullYear(), d.getMonth() + 1, 0).getDate() - d.getDate() + 1;
+    const left = Math.max(0, (mem.goal || 0) - sumMonth);
+    document.getElementById("sNeed").textContent = mem.goal ? fmt(left / daysLeft) : "—";
+    const pct = mem.goal ? Math.min(100, sumMonth / mem.goal * 100) : 0;
+    document.getElementById("goalBar").style.width = pct + "%";
+    document.getElementById("goalText").textContent = mem.goal ? `Bajarildi: ${pct.toFixed(0)}% · qoldi: ${fmt(left)} · oyning ${daysLeft} kuni qoldi` : "Maqsadni kiriting — panel kuniga qancha sotish kerakligini hisoblaydi.";
+    const tb = document.getElementById("list"); tb.innerHTML = "";
+    mem.sales.slice().reverse().slice(0, 15).forEach(s => {
+      const tr = document.createElement("tr");
+      tr.innerHTML = `<td>${s.date}</td><td>${s.src}</td><td>${fmt(s.sum)}</td><td><button class="x" title="O'chirish">✕</button></td>`;
+      tr.querySelector("button").onclick = () => { mem.sales = mem.sales.filter(x => x.id !== s.id); save(); render(); };
+      tb.appendChild(tr);
+    });
+    const by = {}; monthSales.forEach(s => by[s.src] = (by[s.src] || 0) + s.sum);
+    document.getElementById("bySrc").textContent = Object.keys(by).length ? "Shu oy manbalar bo'yicha: " + Object.entries(by).sort((a, b) => b[1] - a[1]).map(([k, v]) => `${k} ${fmt(v)}`).join(" · ") : "";
+    const tw = document.getElementById("tasks"); tw.innerHTML = "";
+    mem.tasks.forEach((t, i) => {
+      const div = document.createElement("div"); div.className = "task" + (mem.done[i] ? " done" : "");
+      div.innerHTML = `<input type="checkbox" ${mem.done[i] ? "checked" : ""}><input type="text" placeholder="${i + 1}-ish">`;
+      const [cb, tx] = div.querySelectorAll("input"); tx.value = t;
+      cb.onchange = () => { mem.done[i] = cb.checked; save(); render(); };
+      tx.onchange = () => { mem.tasks[i] = tx.value; save(); };
+      tw.appendChild(div);
+    });
+  }
+  document.getElementById("goal").onchange = e => { mem.goal = +e.target.value || 0; save(); render(); };
+  document.getElementById("add").onclick = () => {
+    const sum = +document.getElementById("sum").value; const date = document.getElementById("date").value || today();
+    if (!sum || sum <= 0) { note("Summani kiriting."); return; }
+    mem.sales.push({ id: Date.now(), date, sum, src: document.getElementById("src").value });
+    document.getElementById("sum").value = ""; note(""); save(); render();
+  };
+  document.getElementById("csv").onclick = () => {
+    const rows = [["Sana", "Manba", "Summa"]].concat(mem.sales.map(s => [s.date, s.src, s.sum]));
+    const blob = new Blob(["\ufeff" + rows.map(r => r.join(";")).join("\n")], { type: "text/csv" });
+    const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "savdo.csv"; a.click();
+  };
+  document.getElementById("reset").onclick = () => { if (confirm("Barcha ma'lumotlar o'chiriladi. Davom etasizmi?")) { mem = { goal: 0, sales: [], tasks: ["", "", ""], done: [false, false, false], day: today() }; save(); render(); } };
+  document.getElementById("date").value = today();
+  load(); render();
+</script>
+</body>
+</html>
