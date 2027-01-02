@@ -297,8 +297,7 @@
   },
   {
    "run": "2027-01-02T11:13+05:00",
-   "result": "TO'XTATILDI: Telegram Web sessiyasi chiqib ketgan (QR login, AUTH_KEY_UNREGISTERED). Albomlar almashtirilmadi, navbat tekshirilmadi, yangi post yaratilmadi (state bo'yicha navbat 6-yan 18:00 gacha to'la). Foydalanuvchiga xabar berildi.",
-   "todo_next_run": "Kirish tiklangach: 1) grouped_id albomlarni __sendRich bilan almashtirish; 2) navbatni tekshirish; 3) botga hisobot."
+   "result": "Avval Telegram Web chiqib ketgan edi; foydalanuvchi ichki brauzerda qayta kirdi (AI SEGMENT | ADMIN). __sendRich -> RICH_MESSAGE_UNSUPPORTED: appConfig rich_message_posting='premium', akkauntda Premium yo'q. Foydalanuvchi tanlovi: albomlar qolsin. 0 ta almashtirildi, 0 ta yangi post (navbat 6-yan 18:00 gacha to'la, 67/100). Kecha: 102_dekabr-yakuni 11 ko'rish. Botga hisobot yuborildi."
   }
  ],
  "note": "Rasmlar: github.com/Umarkhujaev/ai-creators-assets (posts/<slug>). Rejalashtirish: Telegram Web (Claude ichki brauzeri), computer use EMAS. Gap: 8-dek 22:00 – 9-dek 22:00 oralig'ida post chiqmagan. 10-dek: yashirin panelda media popup 15 s dan ko'p ochilishi mumkin — __paste()/__cap() (40 s kutish) ishlating. 12-dek: oxirgi albom yuklanishi 30 s dan uzoq davom etishi mumkin — qayta rejalashtirishdan oldin 2-3 daqiqa kutib, yana tekshiring (dublikat xavfi). 15-dek: Telegram Web yashirin panelda umuman chizilmaydi (rAF/IntersectionObserver ishlamaydi) — WORKFLOW 5.0 dagi boot usuli. Solid tugmalari (sana, SEND) .click() ga javob bermaydi — __sclick ($$click). Rejalashtirilgan xabarlar limiti 100 — har partiyadan oldin __schedCount(). 16-dek: UI yuklash osilib qolishi mumkin — WORKFLOW 5.0.A (API usuli: __upPar + __sendAlbum) ni birinchi ishlating.",
@@ -460,5 +459,10 @@
   "links_in_caption": true,
   "instagram": "https://www.instagram.com/biznes_tizimchi/",
   "telegram": "https://t.me/biznes_tizimchilar"
+ },
+ "rich_posts_blocked": {
+  "since": "2027-01-02",
+  "reason": "rich_message_posting=premium; admin akkauntda Premium yo'q",
+  "action": "Har ishga tushishda (await __api('users.getUsers',{id:[{_:'inputUserSelf'}]}))[0].pFlags.premium ni tekshir. Premium bo'lmasa albomlarni almashtirishga urinma va o'chirma; yangi postlarni __sendAlbum2 (albom) bilan joyla. Premium bo'lsa — WORKFLOW 2027-01-01 tartibi bo'yicha almashtir."
  }
 }
