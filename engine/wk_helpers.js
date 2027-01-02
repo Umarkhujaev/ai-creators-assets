@@ -147,3 +147,8 @@ window.__sendRich=async(slug,n,cap,ts)=>{ const ip=await rootScope.managers.appP
  const rich={_:'inputRichMessage',pFlags:{},blocks:[{_:'pageBlockSlideshow',items:photos.map(p=>({_:'pageBlockPhoto',pFlags:{},photo_id:p.id,caption:empty})),caption:empty},{_:'pageBlockParagraph',text:window.__richCaption(cap)}],photos};
  const r=await window.__to(window.__api('messages.sendMessage',{peer:ip,message:'',random_id:window.__rid(),rich_message:rich,schedule_date:ts}),90000,'send');
  return r?._;};
+
+// 2027-01-02: foydalanuvchi internetida raw.githubusercontent sekin/uzilib qoladi — jsDelivr birinchi (faqat YANGI slug uchun; eski slug rasmi almashtirilgan bo'lsa jsDelivr eski nusxani beradi).
+window.__getImg=async(slug,i)=>{const f=String(i).padStart(2,'0')+'.png';
+ const urls=['https://cdn.jsdelivr.net/gh/Umarkhujaev/ai-creators-assets@main/posts/'+slug+'/'+f,'https://raw.githubusercontent.com/Umarkhujaev/ai-creators-assets/main/posts/'+slug+'/'+f+'?v='+Date.now()];
+ for(let k=0;k<4;k++){ const u=urls[k%2]; try{ return new Uint8Array(await window.__to(fetch(u,{cache:'no-store'}).then(r=>{if(!r.ok) throw r.status; return r.arrayBuffer()}),60000,'fetch'+f)); }catch(e){ window.__R.log.push('retry '+f+' '+String(e).slice(0,40));} } throw 'fetch fail '+f;};

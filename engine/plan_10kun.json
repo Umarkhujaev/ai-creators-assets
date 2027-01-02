@@ -3,30 +3,144 @@
  "note": "10 kunlik reja (2–11-yanvar). Asosiy slotlar 12:00 va 18:00; 09:00/15:00 — qo'shimcha (fayl, so'rovnoma, tezkor yangilik). Navbat limiti 100 xabar (albomda har rasm = 1): tayyor postlar joy bo'shagan sari kunlik vazifa tomonidan qo'yiladi. status: scheduled | ready | todo.",
  "hot_slot_rule": "Har ishga tushishda: (1) WebSearch — oxirgi 24–48 soatdagi Claude/Anthropic rasmiy yangiliklari (anthropic.com/news, support.claude.com release notes, claude.com/changelog); (2) __competScan(2) — raqobatchilarda ko'rishi kanal o'rtachasidan 1,5x yoki forward >= 20 bo'lgan post. Biznes auditoriyamizga foydali va mavzusi topics_done'da yo'q bo'lsa — moslashtirilgan post tayyorla (matn ko'chirilmaydi) va eng yaqin bo'sh 15:00 slotiga qo'y. Juda muhim yangilik bo'lsa va 15:00 band bo'lsa — eng yaqin 12:00/18:00 dagi 'ready' rejali postni rejaning oxiriga ko'chir (messages.editMessage schedule_date yoki o'chirib qayta qo'yish) va yangilikni o'sha slotga qo'y. Bir kunda ko'pi bilan 1 ta tezkor post.",
  "posts": [
-  {"t":"2027-01-02T12:00","slug":"103_skill-yaratish","status":"scheduled"},
-  {"t":"2027-01-02T18:00","slug":"104_reels-7-qoida","status":"scheduled"},
-  {"t":"2027-01-03T12:00","slug":"105_yanvar-tizim-oyi","status":"scheduled"},
-  {"t":"2027-01-03T15:00","slug":"114_ai-hidisiz-matn","status":"scheduled","file":"ai-hidisiz-matn.zip 15:01"},
-  {"t":"2027-01-03T18:00","slug":"106_startap-goyalar-2027","status":"scheduled"},
-  {"t":"2027-01-04T09:00","slug":"G6 Rahbar_hisoboti_agenti.pdf","status":"scheduled"},
-  {"t":"2027-01-04T12:00","slug":"107_claude-maxfiylik","status":"scheduled"},
-  {"t":"2027-01-04T15:00","slug":"poll vaqt qayerga ketadi","status":"scheduled"},
-  {"t":"2027-01-04T18:00","slug":"108_loyihalar-xabar","status":"scheduled"},
-  {"t":"2027-01-05T12:00","slug":"109_mini-app-dokon","status":"scheduled","file":"Mini_App_prompt.txt 12:01"},
-  {"t":"2027-01-05T15:00","slug":"115_savdo-paneli","status":"scheduled","file":"savdo-paneli.html 15:01"},
-  {"t":"2027-01-05T18:00","slug":"110_ovoz-firibgarlik","status":"scheduled"},
-  {"t":"2027-01-06T12:00","slug":"111_ai-seriya-reklama","status":"scheduled"},
-  {"t":"2027-01-06T15:00","slug":"113_sorovnoma-natija-sop","status":"scheduled","file":"SOP_prompt.txt 15:01"},
-  {"t":"2027-01-06T18:00","slug":"112_halol-baho-prompt","status":"scheduled"},
-  {"t":"2027-01-07T12:00","slug":"116_sotuv-voronkasi","n":6,"status":"ready"},
-  {"t":"2027-01-07T18:00","slug":"117_mahsulot-videosi","n":6,"status":"ready"},
-  {"t":"2027-01-08T12:00","slug":"118_shartnoma-tekshiruv","n":6,"status":"ready"},
-  {"t":"2027-01-08T18:00","slug":"119_birinchi-10-mijoz","n":6,"status":"ready"},
-  {"t":"2027-01-09T12:00","slug":"120_kalit-soz-voronka","n":6,"status":"ready"},
-  {"t":"2027-01-09T18:00","slug":"121_xodim-kpi","n":6,"status":"ready"},
-  {"t":"2027-01-10T12:00","slug":"122_shikoyatga-javob","n":6,"status":"ready"},
-  {"t":"2027-01-10T18:00","slug":"123_claude-sheets-moliya","n":6,"status":"ready"},
-  {"t":"2027-01-11T12:00","slug":"HAFTALIK_DAYJEST","status":"todo","brief":"YANGILIK: 5–11-yanvar haftalik dayjest — rasmiy manbalardan tekshirilgan 4–6 ta Claude/AI yangiligi, har biriga 'biznesga nima beradi' qatori; rasmli muqova (vis.vcover). 10-yanvar run'ida tayyorlanadi."},
-  {"t":"2027-01-11T18:00","slug":"124_muqova-qoidalari","n":6,"status":"ready"}
+  {
+   "t": "2027-01-02T12:00",
+   "slug": "103_skill-yaratish",
+   "status": "scheduled"
+  },
+  {
+   "t": "2027-01-02T18:00",
+   "slug": "104_reels-7-qoida",
+   "status": "scheduled"
+  },
+  {
+   "t": "2027-01-03T12:00",
+   "slug": "105_yanvar-tizim-oyi",
+   "status": "scheduled"
+  },
+  {
+   "t": "2027-01-03T15:00",
+   "slug": "114_ai-hidisiz-matn",
+   "status": "scheduled",
+   "file": "ai-hidisiz-matn.zip 15:01"
+  },
+  {
+   "t": "2027-01-03T18:00",
+   "slug": "106_startap-goyalar-2027",
+   "status": "scheduled"
+  },
+  {
+   "t": "2027-01-04T09:00",
+   "slug": "G6 Rahbar_hisoboti_agenti.pdf",
+   "status": "scheduled"
+  },
+  {
+   "t": "2027-01-04T12:00",
+   "slug": "107_claude-maxfiylik",
+   "status": "scheduled"
+  },
+  {
+   "t": "2027-01-04T15:00",
+   "slug": "poll vaqt qayerga ketadi",
+   "status": "scheduled"
+  },
+  {
+   "t": "2027-01-04T18:00",
+   "slug": "108_loyihalar-xabar",
+   "status": "scheduled"
+  },
+  {
+   "t": "2027-01-05T12:00",
+   "slug": "109_mini-app-dokon",
+   "status": "scheduled",
+   "file": "Mini_App_prompt.txt 12:01"
+  },
+  {
+   "t": "2027-01-05T15:00",
+   "slug": "115_savdo-paneli",
+   "status": "scheduled",
+   "file": "savdo-paneli.html 15:01"
+  },
+  {
+   "t": "2027-01-05T18:00",
+   "slug": "110_ovoz-firibgarlik",
+   "status": "scheduled"
+  },
+  {
+   "t": "2027-01-06T12:00",
+   "slug": "111_ai-seriya-reklama",
+   "status": "scheduled"
+  },
+  {
+   "t": "2027-01-06T15:00",
+   "slug": "113_sorovnoma-natija-sop",
+   "status": "scheduled",
+   "file": "SOP_prompt.txt 15:01"
+  },
+  {
+   "t": "2027-01-06T18:00",
+   "slug": "112_halol-baho-prompt",
+   "status": "scheduled"
+  },
+  {
+   "t": "2027-01-07T12:00",
+   "slug": "116_sotuv-voronkasi",
+   "n": 6,
+   "status": "scheduled"
+  },
+  {
+   "t": "2027-01-07T18:00",
+   "slug": "117_mahsulot-videosi",
+   "n": 6,
+   "status": "scheduled"
+  },
+  {
+   "t": "2027-01-08T12:00",
+   "slug": "118_shartnoma-tekshiruv",
+   "n": 6,
+   "status": "ready"
+  },
+  {
+   "t": "2027-01-08T18:00",
+   "slug": "119_birinchi-10-mijoz",
+   "n": 6,
+   "status": "ready"
+  },
+  {
+   "t": "2027-01-09T12:00",
+   "slug": "120_kalit-soz-voronka",
+   "n": 6,
+   "status": "ready"
+  },
+  {
+   "t": "2027-01-09T18:00",
+   "slug": "121_xodim-kpi",
+   "n": 6,
+   "status": "ready"
+  },
+  {
+   "t": "2027-01-10T12:00",
+   "slug": "122_shikoyatga-javob",
+   "n": 6,
+   "status": "ready"
+  },
+  {
+   "t": "2027-01-10T18:00",
+   "slug": "123_claude-sheets-moliya",
+   "n": 6,
+   "status": "ready"
+  },
+  {
+   "t": "2027-01-11T12:00",
+   "slug": "HAFTALIK_DAYJEST",
+   "status": "todo",
+   "brief": "YANGILIK: 5–11-yanvar haftalik dayjest — rasmiy manbalardan tekshirilgan 4–6 ta Claude/AI yangiligi, har biriga 'biznesga nima beradi' qatori; rasmli muqova (vis.vcover). 10-yanvar run'ida tayyorlanadi."
+  },
+  {
+   "t": "2027-01-11T18:00",
+   "slug": "124_muqova-qoidalari",
+   "n": 6,
+   "status": "ready"
+  }
  ]
 }
